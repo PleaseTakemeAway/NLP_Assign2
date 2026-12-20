@@ -1,0 +1,14 @@
+exp_id: A-ose-mlp1-fv0-f1-s4
+dataset: onestop
+model: mlp
+params:
+  layers: 1
+  width: 16
+  lr: 0.001
+  weight_decay: 0.0001
+fold: 1
+seed: 4
+feature_spec: configs/phase_a/features/onestop_v0.yaml
+split: split_f1
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

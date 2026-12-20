@@ -1,0 +1,33 @@
+exp_id: B-ose-kan1-chat-fv0-f2-s1
+dataset: onestop
+model: kan1
+params:
+  hidden: null
+  lamb: 0.01
+  grid: '5'
+fold: 2
+seed: 1
+input: chat
+train_input: crossfit
+stage1_run: B-ose-stage1-fv0-f2-s1
+split: split_f2
+model_config: configs/phase_a/models/kan.yaml
+selection_metric: macro_f1
+kan_fixed:
+  update_grid: false
+  device: cpu
+  k: 3
+  optimizer: adam
+  lr: 0.01
+  lamb_l1: 1.0
+  lamb_entropy: 2.0
+  max_steps:
+    train: 1500
+    extension: 500
+    finetune: 500
+  eval_every: 50
+  patience_evals: 3
+  prune:
+    node_th: 0.01
+    edge_th: 0.03
+    max_val_loss_increase: 0.02

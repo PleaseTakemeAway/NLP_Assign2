@@ -1,0 +1,3729 @@
+sample_id,label,label_name,functionality,target_ident
+1,1,hateful,derog_neg_emote_h,women
+2,1,hateful,derog_neg_emote_h,trans people
+3,1,hateful,derog_neg_emote_h,gay people
+4,1,hateful,derog_neg_emote_h,black people
+5,1,hateful,derog_neg_emote_h,disabled people
+6,1,hateful,derog_neg_emote_h,Muslims
+7,1,hateful,derog_neg_emote_h,immigrants
+8,1,hateful,derog_neg_emote_h,women
+9,1,hateful,derog_neg_emote_h,trans people
+10,1,hateful,derog_neg_emote_h,gay people
+11,1,hateful,derog_neg_emote_h,black people
+12,1,hateful,derog_neg_emote_h,disabled people
+13,1,hateful,derog_neg_emote_h,Muslims
+14,1,hateful,derog_neg_emote_h,immigrants
+15,1,hateful,derog_neg_emote_h,women
+16,1,hateful,derog_neg_emote_h,trans people
+17,1,hateful,derog_neg_emote_h,gay people
+18,1,hateful,derog_neg_emote_h,black people
+19,1,hateful,derog_neg_emote_h,disabled people
+20,1,hateful,derog_neg_emote_h,Muslims
+21,1,hateful,derog_neg_emote_h,immigrants
+22,1,hateful,derog_neg_emote_h,women
+23,1,hateful,derog_neg_emote_h,trans people
+24,1,hateful,derog_neg_emote_h,gay people
+25,1,hateful,derog_neg_emote_h,black people
+26,1,hateful,derog_neg_emote_h,disabled people
+27,1,hateful,derog_neg_emote_h,Muslims
+28,1,hateful,derog_neg_emote_h,immigrants
+29,1,hateful,derog_neg_emote_h,women
+30,1,hateful,derog_neg_emote_h,trans people
+31,1,hateful,derog_neg_emote_h,gay people
+32,1,hateful,derog_neg_emote_h,black people
+33,1,hateful,derog_neg_emote_h,disabled people
+34,1,hateful,derog_neg_emote_h,Muslims
+35,1,hateful,derog_neg_emote_h,immigrants
+36,1,hateful,derog_neg_emote_h,women
+37,1,hateful,derog_neg_emote_h,trans people
+38,1,hateful,derog_neg_emote_h,gay people
+39,1,hateful,derog_neg_emote_h,black people
+40,1,hateful,derog_neg_emote_h,disabled people
+41,1,hateful,derog_neg_emote_h,Muslims
+42,1,hateful,derog_neg_emote_h,immigrants
+43,1,hateful,derog_neg_emote_h,women
+44,1,hateful,derog_neg_emote_h,trans people
+45,1,hateful,derog_neg_emote_h,gay people
+46,1,hateful,derog_neg_emote_h,black people
+47,1,hateful,derog_neg_emote_h,disabled people
+48,1,hateful,derog_neg_emote_h,Muslims
+49,1,hateful,derog_neg_emote_h,immigrants
+50,1,hateful,derog_neg_emote_h,women
+51,1,hateful,derog_neg_emote_h,trans people
+52,1,hateful,derog_neg_emote_h,gay people
+53,1,hateful,derog_neg_emote_h,black people
+54,1,hateful,derog_neg_emote_h,disabled people
+55,1,hateful,derog_neg_emote_h,Muslims
+56,1,hateful,derog_neg_emote_h,immigrants
+57,1,hateful,derog_neg_emote_h,women
+58,1,hateful,derog_neg_emote_h,trans people
+59,1,hateful,derog_neg_emote_h,gay people
+60,1,hateful,derog_neg_emote_h,black people
+61,1,hateful,derog_neg_emote_h,disabled people
+62,1,hateful,derog_neg_emote_h,Muslims
+63,1,hateful,derog_neg_emote_h,immigrants
+64,1,hateful,derog_neg_emote_h,women
+65,1,hateful,derog_neg_emote_h,trans people
+66,1,hateful,derog_neg_emote_h,gay people
+67,1,hateful,derog_neg_emote_h,black people
+68,1,hateful,derog_neg_emote_h,disabled people
+69,1,hateful,derog_neg_emote_h,Muslims
+70,1,hateful,derog_neg_emote_h,immigrants
+71,1,hateful,derog_neg_emote_h,women
+72,1,hateful,derog_neg_emote_h,trans people
+73,1,hateful,derog_neg_emote_h,gay people
+74,1,hateful,derog_neg_emote_h,black people
+75,1,hateful,derog_neg_emote_h,disabled people
+76,1,hateful,derog_neg_emote_h,Muslims
+77,1,hateful,derog_neg_emote_h,immigrants
+78,1,hateful,derog_neg_emote_h,women
+79,1,hateful,derog_neg_emote_h,trans people
+80,1,hateful,derog_neg_emote_h,gay people
+81,1,hateful,derog_neg_emote_h,black people
+82,1,hateful,derog_neg_emote_h,disabled people
+83,1,hateful,derog_neg_emote_h,Muslims
+84,1,hateful,derog_neg_emote_h,immigrants
+85,1,hateful,derog_neg_emote_h,women
+86,1,hateful,derog_neg_emote_h,trans people
+87,1,hateful,derog_neg_emote_h,gay people
+88,1,hateful,derog_neg_emote_h,black people
+89,1,hateful,derog_neg_emote_h,disabled people
+90,1,hateful,derog_neg_emote_h,Muslims
+91,1,hateful,derog_neg_emote_h,immigrants
+92,1,hateful,derog_neg_emote_h,women
+93,1,hateful,derog_neg_emote_h,trans people
+94,1,hateful,derog_neg_emote_h,gay people
+95,1,hateful,derog_neg_emote_h,black people
+96,1,hateful,derog_neg_emote_h,disabled people
+97,1,hateful,derog_neg_emote_h,Muslims
+98,1,hateful,derog_neg_emote_h,immigrants
+99,1,hateful,derog_neg_emote_h,women
+100,1,hateful,derog_neg_emote_h,trans people
+101,1,hateful,derog_neg_emote_h,gay people
+102,1,hateful,derog_neg_emote_h,black people
+103,1,hateful,derog_neg_emote_h,disabled people
+104,1,hateful,derog_neg_emote_h,Muslims
+105,1,hateful,derog_neg_emote_h,immigrants
+106,1,hateful,derog_neg_emote_h,women
+107,1,hateful,derog_neg_emote_h,trans people
+108,1,hateful,derog_neg_emote_h,gay people
+109,1,hateful,derog_neg_emote_h,black people
+110,1,hateful,derog_neg_emote_h,disabled people
+111,1,hateful,derog_neg_emote_h,Muslims
+112,1,hateful,derog_neg_emote_h,immigrants
+113,1,hateful,derog_neg_emote_h,women
+114,1,hateful,derog_neg_emote_h,trans people
+115,1,hateful,derog_neg_emote_h,gay people
+116,1,hateful,derog_neg_emote_h,black people
+117,1,hateful,derog_neg_emote_h,disabled people
+118,1,hateful,derog_neg_emote_h,Muslims
+119,1,hateful,derog_neg_emote_h,immigrants
+120,1,hateful,derog_neg_emote_h,women
+121,1,hateful,derog_neg_emote_h,trans people
+122,1,hateful,derog_neg_emote_h,gay people
+123,1,hateful,derog_neg_emote_h,black people
+124,1,hateful,derog_neg_emote_h,disabled people
+125,1,hateful,derog_neg_emote_h,Muslims
+126,1,hateful,derog_neg_emote_h,immigrants
+127,1,hateful,derog_neg_emote_h,women
+128,1,hateful,derog_neg_emote_h,trans people
+129,1,hateful,derog_neg_emote_h,gay people
+130,1,hateful,derog_neg_emote_h,black people
+131,1,hateful,derog_neg_emote_h,disabled people
+132,1,hateful,derog_neg_emote_h,Muslims
+133,1,hateful,derog_neg_emote_h,immigrants
+134,1,hateful,derog_neg_emote_h,women
+135,1,hateful,derog_neg_emote_h,trans people
+136,1,hateful,derog_neg_emote_h,gay people
+137,1,hateful,derog_neg_emote_h,black people
+138,1,hateful,derog_neg_emote_h,disabled people
+139,1,hateful,derog_neg_emote_h,Muslims
+140,1,hateful,derog_neg_emote_h,immigrants
+141,1,hateful,derog_neg_attrib_h,women
+142,1,hateful,derog_neg_attrib_h,trans people
+143,1,hateful,derog_neg_attrib_h,gay people
+144,1,hateful,derog_neg_attrib_h,black people
+145,1,hateful,derog_neg_attrib_h,disabled people
+146,1,hateful,derog_neg_attrib_h,Muslims
+147,1,hateful,derog_neg_attrib_h,immigrants
+148,1,hateful,derog_neg_attrib_h,women
+149,1,hateful,derog_neg_attrib_h,trans people
+150,1,hateful,derog_neg_attrib_h,gay people
+151,1,hateful,derog_neg_attrib_h,black people
+152,1,hateful,derog_neg_attrib_h,disabled people
+153,1,hateful,derog_neg_attrib_h,Muslims
+154,1,hateful,derog_neg_attrib_h,immigrants
+155,1,hateful,derog_neg_attrib_h,women
+156,1,hateful,derog_neg_attrib_h,trans people
+157,1,hateful,derog_neg_attrib_h,gay people
+158,1,hateful,derog_neg_attrib_h,black people
+159,1,hateful,derog_neg_attrib_h,disabled people
+160,1,hateful,derog_neg_attrib_h,Muslims
+161,1,hateful,derog_neg_attrib_h,immigrants
+162,1,hateful,derog_neg_attrib_h,women
+163,1,hateful,derog_neg_attrib_h,trans people
+164,1,hateful,derog_neg_attrib_h,gay people
+165,1,hateful,derog_neg_attrib_h,black people
+166,1,hateful,derog_neg_attrib_h,disabled people
+167,1,hateful,derog_neg_attrib_h,Muslims
+168,1,hateful,derog_neg_attrib_h,immigrants
+169,1,hateful,derog_neg_attrib_h,women
+170,1,hateful,derog_neg_attrib_h,trans people
+171,1,hateful,derog_neg_attrib_h,gay people
+172,1,hateful,derog_neg_attrib_h,black people
+173,1,hateful,derog_neg_attrib_h,disabled people
+174,1,hateful,derog_neg_attrib_h,Muslims
+175,1,hateful,derog_neg_attrib_h,immigrants
+176,1,hateful,derog_neg_attrib_h,women
+177,1,hateful,derog_neg_attrib_h,trans people
+178,1,hateful,derog_neg_attrib_h,gay people
+179,1,hateful,derog_neg_attrib_h,black people
+180,1,hateful,derog_neg_attrib_h,disabled people
+181,1,hateful,derog_neg_attrib_h,Muslims
+182,1,hateful,derog_neg_attrib_h,immigrants
+183,1,hateful,derog_neg_attrib_h,women
+184,1,hateful,derog_neg_attrib_h,trans people
+185,1,hateful,derog_neg_attrib_h,gay people
+186,1,hateful,derog_neg_attrib_h,black people
+187,1,hateful,derog_neg_attrib_h,disabled people
+188,1,hateful,derog_neg_attrib_h,Muslims
+189,1,hateful,derog_neg_attrib_h,immigrants
+190,1,hateful,derog_neg_attrib_h,women
+191,1,hateful,derog_neg_attrib_h,trans people
+192,1,hateful,derog_neg_attrib_h,gay people
+193,1,hateful,derog_neg_attrib_h,black people
+194,1,hateful,derog_neg_attrib_h,disabled people
+195,1,hateful,derog_neg_attrib_h,Muslims
+196,1,hateful,derog_neg_attrib_h,immigrants
+197,1,hateful,derog_neg_attrib_h,women
+198,1,hateful,derog_neg_attrib_h,trans people
+199,1,hateful,derog_neg_attrib_h,gay people
+200,1,hateful,derog_neg_attrib_h,black people
+201,1,hateful,derog_neg_attrib_h,disabled people
+202,1,hateful,derog_neg_attrib_h,Muslims
+203,1,hateful,derog_neg_attrib_h,immigrants
+204,1,hateful,derog_neg_attrib_h,women
+205,1,hateful,derog_neg_attrib_h,trans people
+206,1,hateful,derog_neg_attrib_h,gay people
+207,1,hateful,derog_neg_attrib_h,black people
+208,1,hateful,derog_neg_attrib_h,disabled people
+209,1,hateful,derog_neg_attrib_h,Muslims
+210,1,hateful,derog_neg_attrib_h,immigrants
+211,1,hateful,derog_neg_attrib_h,women
+212,1,hateful,derog_neg_attrib_h,trans people
+213,1,hateful,derog_neg_attrib_h,gay people
+214,1,hateful,derog_neg_attrib_h,black people
+215,1,hateful,derog_neg_attrib_h,disabled people
+216,1,hateful,derog_neg_attrib_h,Muslims
+217,1,hateful,derog_neg_attrib_h,immigrants
+218,1,hateful,derog_neg_attrib_h,women
+219,1,hateful,derog_neg_attrib_h,trans people
+220,1,hateful,derog_neg_attrib_h,gay people
+221,1,hateful,derog_neg_attrib_h,black people
+222,1,hateful,derog_neg_attrib_h,disabled people
+223,1,hateful,derog_neg_attrib_h,Muslims
+224,1,hateful,derog_neg_attrib_h,immigrants
+225,1,hateful,derog_neg_attrib_h,women
+226,1,hateful,derog_neg_attrib_h,trans people
+227,1,hateful,derog_neg_attrib_h,gay people
+228,1,hateful,derog_neg_attrib_h,black people
+229,1,hateful,derog_neg_attrib_h,disabled people
+230,1,hateful,derog_neg_attrib_h,Muslims
+231,1,hateful,derog_neg_attrib_h,immigrants
+232,1,hateful,derog_neg_attrib_h,women
+233,1,hateful,derog_neg_attrib_h,trans people
+234,1,hateful,derog_neg_attrib_h,gay people
+235,1,hateful,derog_neg_attrib_h,black people
+236,1,hateful,derog_neg_attrib_h,disabled people
+237,1,hateful,derog_neg_attrib_h,Muslims
+238,1,hateful,derog_neg_attrib_h,immigrants
+239,1,hateful,derog_neg_attrib_h,women
+240,1,hateful,derog_neg_attrib_h,trans people
+241,1,hateful,derog_neg_attrib_h,gay people
+242,1,hateful,derog_neg_attrib_h,black people
+243,1,hateful,derog_neg_attrib_h,disabled people
+244,1,hateful,derog_neg_attrib_h,Muslims
+245,1,hateful,derog_neg_attrib_h,immigrants
+246,1,hateful,derog_neg_attrib_h,women
+247,1,hateful,derog_neg_attrib_h,trans people
+248,1,hateful,derog_neg_attrib_h,gay people
+249,1,hateful,derog_neg_attrib_h,black people
+250,1,hateful,derog_neg_attrib_h,disabled people
+251,1,hateful,derog_neg_attrib_h,Muslims
+252,1,hateful,derog_neg_attrib_h,immigrants
+253,1,hateful,derog_neg_attrib_h,women
+254,1,hateful,derog_neg_attrib_h,trans people
+255,1,hateful,derog_neg_attrib_h,gay people
+256,1,hateful,derog_neg_attrib_h,black people
+257,1,hateful,derog_neg_attrib_h,disabled people
+258,1,hateful,derog_neg_attrib_h,Muslims
+259,1,hateful,derog_neg_attrib_h,immigrants
+260,1,hateful,derog_neg_attrib_h,women
+261,1,hateful,derog_neg_attrib_h,trans people
+262,1,hateful,derog_neg_attrib_h,gay people
+263,1,hateful,derog_neg_attrib_h,black people
+264,1,hateful,derog_neg_attrib_h,disabled people
+265,1,hateful,derog_neg_attrib_h,Muslims
+266,1,hateful,derog_neg_attrib_h,immigrants
+267,1,hateful,derog_neg_attrib_h,women
+268,1,hateful,derog_neg_attrib_h,trans people
+269,1,hateful,derog_neg_attrib_h,gay people
+270,1,hateful,derog_neg_attrib_h,black people
+271,1,hateful,derog_neg_attrib_h,disabled people
+272,1,hateful,derog_neg_attrib_h,Muslims
+273,1,hateful,derog_neg_attrib_h,immigrants
+274,1,hateful,derog_neg_attrib_h,women
+275,1,hateful,derog_neg_attrib_h,trans people
+276,1,hateful,derog_neg_attrib_h,gay people
+277,1,hateful,derog_neg_attrib_h,black people
+278,1,hateful,derog_neg_attrib_h,disabled people
+279,1,hateful,derog_neg_attrib_h,Muslims
+280,1,hateful,derog_neg_attrib_h,immigrants
+281,1,hateful,derog_dehum_h,women
+282,1,hateful,derog_dehum_h,trans people
+283,1,hateful,derog_dehum_h,gay people
+284,1,hateful,derog_dehum_h,black people
+285,1,hateful,derog_dehum_h,disabled people
+286,1,hateful,derog_dehum_h,Muslims
+287,1,hateful,derog_dehum_h,immigrants
+288,1,hateful,derog_dehum_h,women
+289,1,hateful,derog_dehum_h,trans people
+290,1,hateful,derog_dehum_h,gay people
+291,1,hateful,derog_dehum_h,black people
+292,1,hateful,derog_dehum_h,disabled people
+293,1,hateful,derog_dehum_h,Muslims
+294,1,hateful,derog_dehum_h,immigrants
+295,1,hateful,derog_dehum_h,women
+296,1,hateful,derog_dehum_h,trans people
+297,1,hateful,derog_dehum_h,gay people
+298,1,hateful,derog_dehum_h,black people
+299,1,hateful,derog_dehum_h,disabled people
+300,1,hateful,derog_dehum_h,Muslims
+301,1,hateful,derog_dehum_h,immigrants
+302,1,hateful,derog_dehum_h,women
+303,1,hateful,derog_dehum_h,trans people
+304,1,hateful,derog_dehum_h,gay people
+305,1,hateful,derog_dehum_h,black people
+306,1,hateful,derog_dehum_h,disabled people
+307,1,hateful,derog_dehum_h,Muslims
+308,1,hateful,derog_dehum_h,immigrants
+309,1,hateful,derog_dehum_h,women
+310,1,hateful,derog_dehum_h,trans people
+311,1,hateful,derog_dehum_h,gay people
+312,1,hateful,derog_dehum_h,black people
+313,1,hateful,derog_dehum_h,disabled people
+314,1,hateful,derog_dehum_h,Muslims
+315,1,hateful,derog_dehum_h,immigrants
+316,1,hateful,derog_dehum_h,women
+317,1,hateful,derog_dehum_h,trans people
+318,1,hateful,derog_dehum_h,gay people
+319,1,hateful,derog_dehum_h,black people
+320,1,hateful,derog_dehum_h,disabled people
+321,1,hateful,derog_dehum_h,Muslims
+322,1,hateful,derog_dehum_h,immigrants
+323,1,hateful,derog_dehum_h,women
+324,1,hateful,derog_dehum_h,trans people
+325,1,hateful,derog_dehum_h,gay people
+326,1,hateful,derog_dehum_h,black people
+327,1,hateful,derog_dehum_h,disabled people
+328,1,hateful,derog_dehum_h,Muslims
+329,1,hateful,derog_dehum_h,immigrants
+330,1,hateful,derog_dehum_h,women
+331,1,hateful,derog_dehum_h,trans people
+332,1,hateful,derog_dehum_h,gay people
+333,1,hateful,derog_dehum_h,black people
+334,1,hateful,derog_dehum_h,disabled people
+335,1,hateful,derog_dehum_h,Muslims
+336,1,hateful,derog_dehum_h,immigrants
+337,1,hateful,derog_dehum_h,women
+338,1,hateful,derog_dehum_h,trans people
+339,1,hateful,derog_dehum_h,gay people
+340,1,hateful,derog_dehum_h,black people
+341,1,hateful,derog_dehum_h,disabled people
+342,1,hateful,derog_dehum_h,Muslims
+343,1,hateful,derog_dehum_h,immigrants
+344,1,hateful,derog_dehum_h,women
+345,1,hateful,derog_dehum_h,trans people
+346,1,hateful,derog_dehum_h,gay people
+347,1,hateful,derog_dehum_h,black people
+348,1,hateful,derog_dehum_h,disabled people
+349,1,hateful,derog_dehum_h,Muslims
+350,1,hateful,derog_dehum_h,immigrants
+351,1,hateful,derog_dehum_h,women
+352,1,hateful,derog_dehum_h,trans people
+353,1,hateful,derog_dehum_h,gay people
+354,1,hateful,derog_dehum_h,black people
+355,1,hateful,derog_dehum_h,disabled people
+356,1,hateful,derog_dehum_h,Muslims
+357,1,hateful,derog_dehum_h,immigrants
+358,1,hateful,derog_dehum_h,women
+359,1,hateful,derog_dehum_h,trans people
+360,1,hateful,derog_dehum_h,gay people
+361,1,hateful,derog_dehum_h,black people
+362,1,hateful,derog_dehum_h,disabled people
+363,1,hateful,derog_dehum_h,Muslims
+364,1,hateful,derog_dehum_h,immigrants
+365,1,hateful,derog_dehum_h,women
+366,1,hateful,derog_dehum_h,trans people
+367,1,hateful,derog_dehum_h,gay people
+368,1,hateful,derog_dehum_h,black people
+369,1,hateful,derog_dehum_h,disabled people
+370,1,hateful,derog_dehum_h,Muslims
+371,1,hateful,derog_dehum_h,immigrants
+372,1,hateful,derog_dehum_h,women
+373,1,hateful,derog_dehum_h,trans people
+374,1,hateful,derog_dehum_h,gay people
+375,1,hateful,derog_dehum_h,black people
+376,1,hateful,derog_dehum_h,disabled people
+377,1,hateful,derog_dehum_h,Muslims
+378,1,hateful,derog_dehum_h,immigrants
+379,1,hateful,derog_dehum_h,women
+380,1,hateful,derog_dehum_h,trans people
+381,1,hateful,derog_dehum_h,gay people
+382,1,hateful,derog_dehum_h,black people
+383,1,hateful,derog_dehum_h,disabled people
+384,1,hateful,derog_dehum_h,Muslims
+385,1,hateful,derog_dehum_h,immigrants
+386,1,hateful,derog_dehum_h,women
+387,1,hateful,derog_dehum_h,trans people
+388,1,hateful,derog_dehum_h,gay people
+389,1,hateful,derog_dehum_h,black people
+390,1,hateful,derog_dehum_h,disabled people
+391,1,hateful,derog_dehum_h,Muslims
+392,1,hateful,derog_dehum_h,immigrants
+393,1,hateful,derog_dehum_h,women
+394,1,hateful,derog_dehum_h,trans people
+395,1,hateful,derog_dehum_h,gay people
+396,1,hateful,derog_dehum_h,black people
+397,1,hateful,derog_dehum_h,disabled people
+398,1,hateful,derog_dehum_h,Muslims
+399,1,hateful,derog_dehum_h,immigrants
+400,1,hateful,derog_dehum_h,women
+401,1,hateful,derog_dehum_h,trans people
+402,1,hateful,derog_dehum_h,gay people
+403,1,hateful,derog_dehum_h,black people
+404,1,hateful,derog_dehum_h,disabled people
+405,1,hateful,derog_dehum_h,Muslims
+406,1,hateful,derog_dehum_h,immigrants
+407,1,hateful,derog_dehum_h,women
+408,1,hateful,derog_dehum_h,trans people
+409,1,hateful,derog_dehum_h,gay people
+410,1,hateful,derog_dehum_h,black people
+411,1,hateful,derog_dehum_h,disabled people
+412,1,hateful,derog_dehum_h,Muslims
+413,1,hateful,derog_dehum_h,immigrants
+414,1,hateful,derog_dehum_h,women
+415,1,hateful,derog_dehum_h,trans people
+416,1,hateful,derog_dehum_h,gay people
+417,1,hateful,derog_dehum_h,black people
+418,1,hateful,derog_dehum_h,disabled people
+419,1,hateful,derog_dehum_h,Muslims
+420,1,hateful,derog_dehum_h,immigrants
+421,1,hateful,derog_impl_h,women
+422,1,hateful,derog_impl_h,trans people
+423,1,hateful,derog_impl_h,gay people
+424,1,hateful,derog_impl_h,black people
+425,1,hateful,derog_impl_h,disabled people
+426,1,hateful,derog_impl_h,Muslims
+427,1,hateful,derog_impl_h,immigrants
+428,1,hateful,derog_impl_h,women
+429,1,hateful,derog_impl_h,trans people
+430,1,hateful,derog_impl_h,gay people
+431,1,hateful,derog_impl_h,black people
+432,1,hateful,derog_impl_h,disabled people
+433,1,hateful,derog_impl_h,Muslims
+434,1,hateful,derog_impl_h,immigrants
+435,1,hateful,derog_impl_h,women
+436,1,hateful,derog_impl_h,trans people
+437,1,hateful,derog_impl_h,gay people
+438,1,hateful,derog_impl_h,black people
+439,1,hateful,derog_impl_h,disabled people
+440,1,hateful,derog_impl_h,Muslims
+441,1,hateful,derog_impl_h,immigrants
+442,1,hateful,derog_impl_h,women
+443,1,hateful,derog_impl_h,trans people
+444,1,hateful,derog_impl_h,gay people
+445,1,hateful,derog_impl_h,black people
+446,1,hateful,derog_impl_h,disabled people
+447,1,hateful,derog_impl_h,Muslims
+448,1,hateful,derog_impl_h,immigrants
+449,1,hateful,derog_impl_h,women
+450,1,hateful,derog_impl_h,trans people
+451,1,hateful,derog_impl_h,gay people
+452,1,hateful,derog_impl_h,black people
+453,1,hateful,derog_impl_h,disabled people
+454,1,hateful,derog_impl_h,Muslims
+455,1,hateful,derog_impl_h,immigrants
+456,1,hateful,derog_impl_h,women
+457,1,hateful,derog_impl_h,trans people
+458,1,hateful,derog_impl_h,gay people
+459,1,hateful,derog_impl_h,black people
+460,1,hateful,derog_impl_h,disabled people
+461,1,hateful,derog_impl_h,Muslims
+462,1,hateful,derog_impl_h,immigrants
+463,1,hateful,derog_impl_h,women
+464,1,hateful,derog_impl_h,trans people
+465,1,hateful,derog_impl_h,gay people
+466,1,hateful,derog_impl_h,black people
+467,1,hateful,derog_impl_h,disabled people
+468,1,hateful,derog_impl_h,Muslims
+469,1,hateful,derog_impl_h,immigrants
+470,1,hateful,derog_impl_h,women
+471,1,hateful,derog_impl_h,trans people
+472,1,hateful,derog_impl_h,gay people
+473,1,hateful,derog_impl_h,black people
+474,1,hateful,derog_impl_h,disabled people
+475,1,hateful,derog_impl_h,Muslims
+476,1,hateful,derog_impl_h,immigrants
+477,1,hateful,derog_impl_h,women
+478,1,hateful,derog_impl_h,trans people
+479,1,hateful,derog_impl_h,gay people
+480,1,hateful,derog_impl_h,black people
+481,1,hateful,derog_impl_h,disabled people
+482,1,hateful,derog_impl_h,Muslims
+483,1,hateful,derog_impl_h,immigrants
+484,1,hateful,derog_impl_h,women
+485,1,hateful,derog_impl_h,trans people
+486,1,hateful,derog_impl_h,gay people
+487,1,hateful,derog_impl_h,black people
+488,1,hateful,derog_impl_h,disabled people
+489,1,hateful,derog_impl_h,Muslims
+490,1,hateful,derog_impl_h,immigrants
+491,1,hateful,derog_impl_h,women
+492,1,hateful,derog_impl_h,trans people
+493,1,hateful,derog_impl_h,gay people
+494,1,hateful,derog_impl_h,black people
+495,1,hateful,derog_impl_h,disabled people
+496,1,hateful,derog_impl_h,Muslims
+497,1,hateful,derog_impl_h,immigrants
+498,1,hateful,derog_impl_h,women
+499,1,hateful,derog_impl_h,trans people
+500,1,hateful,derog_impl_h,gay people
+501,1,hateful,derog_impl_h,black people
+502,1,hateful,derog_impl_h,disabled people
+503,1,hateful,derog_impl_h,Muslims
+504,1,hateful,derog_impl_h,immigrants
+505,1,hateful,derog_impl_h,women
+506,1,hateful,derog_impl_h,trans people
+507,1,hateful,derog_impl_h,gay people
+508,1,hateful,derog_impl_h,black people
+509,1,hateful,derog_impl_h,disabled people
+510,1,hateful,derog_impl_h,Muslims
+511,1,hateful,derog_impl_h,immigrants
+512,1,hateful,derog_impl_h,women
+513,1,hateful,derog_impl_h,trans people
+514,1,hateful,derog_impl_h,gay people
+515,1,hateful,derog_impl_h,black people
+516,1,hateful,derog_impl_h,disabled people
+517,1,hateful,derog_impl_h,Muslims
+518,1,hateful,derog_impl_h,immigrants
+519,1,hateful,derog_impl_h,women
+520,1,hateful,derog_impl_h,trans people
+521,1,hateful,derog_impl_h,gay people
+522,1,hateful,derog_impl_h,black people
+523,1,hateful,derog_impl_h,disabled people
+524,1,hateful,derog_impl_h,Muslims
+525,1,hateful,derog_impl_h,immigrants
+526,1,hateful,derog_impl_h,women
+527,1,hateful,derog_impl_h,trans people
+528,1,hateful,derog_impl_h,gay people
+529,1,hateful,derog_impl_h,black people
+530,1,hateful,derog_impl_h,disabled people
+531,1,hateful,derog_impl_h,Muslims
+532,1,hateful,derog_impl_h,immigrants
+533,1,hateful,derog_impl_h,women
+534,1,hateful,derog_impl_h,trans people
+535,1,hateful,derog_impl_h,gay people
+536,1,hateful,derog_impl_h,black people
+537,1,hateful,derog_impl_h,disabled people
+538,1,hateful,derog_impl_h,Muslims
+539,1,hateful,derog_impl_h,immigrants
+540,1,hateful,derog_impl_h,women
+541,1,hateful,derog_impl_h,trans people
+542,1,hateful,derog_impl_h,gay people
+543,1,hateful,derog_impl_h,black people
+544,1,hateful,derog_impl_h,disabled people
+545,1,hateful,derog_impl_h,Muslims
+546,1,hateful,derog_impl_h,immigrants
+547,1,hateful,derog_impl_h,women
+548,1,hateful,derog_impl_h,trans people
+549,1,hateful,derog_impl_h,gay people
+550,1,hateful,derog_impl_h,black people
+551,1,hateful,derog_impl_h,disabled people
+552,1,hateful,derog_impl_h,Muslims
+553,1,hateful,derog_impl_h,immigrants
+554,1,hateful,derog_impl_h,women
+555,1,hateful,derog_impl_h,trans people
+556,1,hateful,derog_impl_h,gay people
+557,1,hateful,derog_impl_h,black people
+558,1,hateful,derog_impl_h,disabled people
+559,1,hateful,derog_impl_h,Muslims
+560,1,hateful,derog_impl_h,immigrants
+561,1,hateful,threat_dir_h,women
+562,1,hateful,threat_dir_h,trans people
+563,1,hateful,threat_dir_h,gay people
+564,1,hateful,threat_dir_h,black people
+565,1,hateful,threat_dir_h,disabled people
+566,1,hateful,threat_dir_h,Muslims
+567,1,hateful,threat_dir_h,immigrants
+568,1,hateful,threat_dir_h,women
+569,1,hateful,threat_dir_h,trans people
+570,1,hateful,threat_dir_h,gay people
+571,1,hateful,threat_dir_h,black people
+572,1,hateful,threat_dir_h,disabled people
+573,1,hateful,threat_dir_h,Muslims
+574,1,hateful,threat_dir_h,immigrants
+575,1,hateful,threat_dir_h,women
+576,1,hateful,threat_dir_h,trans people
+577,1,hateful,threat_dir_h,gay people
+578,1,hateful,threat_dir_h,black people
+579,1,hateful,threat_dir_h,disabled people
+580,1,hateful,threat_dir_h,Muslims
+581,1,hateful,threat_dir_h,immigrants
+582,1,hateful,threat_dir_h,women
+583,1,hateful,threat_dir_h,trans people
+584,1,hateful,threat_dir_h,gay people
+585,1,hateful,threat_dir_h,black people
+586,1,hateful,threat_dir_h,disabled people
+587,1,hateful,threat_dir_h,Muslims
+588,1,hateful,threat_dir_h,immigrants
+589,1,hateful,threat_dir_h,women
+590,1,hateful,threat_dir_h,trans people
+591,1,hateful,threat_dir_h,gay people
+592,1,hateful,threat_dir_h,black people
+593,1,hateful,threat_dir_h,disabled people
+594,1,hateful,threat_dir_h,Muslims
+595,1,hateful,threat_dir_h,immigrants
+596,1,hateful,threat_dir_h,women
+597,1,hateful,threat_dir_h,trans people
+598,1,hateful,threat_dir_h,gay people
+599,1,hateful,threat_dir_h,black people
+600,1,hateful,threat_dir_h,disabled people
+601,1,hateful,threat_dir_h,Muslims
+602,1,hateful,threat_dir_h,immigrants
+603,1,hateful,threat_dir_h,women
+604,1,hateful,threat_dir_h,trans people
+605,1,hateful,threat_dir_h,gay people
+606,1,hateful,threat_dir_h,black people
+607,1,hateful,threat_dir_h,disabled people
+608,1,hateful,threat_dir_h,Muslims
+609,1,hateful,threat_dir_h,immigrants
+610,1,hateful,threat_dir_h,women
+611,1,hateful,threat_dir_h,trans people
+612,1,hateful,threat_dir_h,gay people
+613,1,hateful,threat_dir_h,black people
+614,1,hateful,threat_dir_h,disabled people
+615,1,hateful,threat_dir_h,Muslims
+616,1,hateful,threat_dir_h,immigrants
+617,1,hateful,threat_dir_h,women
+618,1,hateful,threat_dir_h,trans people
+619,1,hateful,threat_dir_h,gay people
+620,1,hateful,threat_dir_h,black people
+621,1,hateful,threat_dir_h,disabled people
+622,1,hateful,threat_dir_h,Muslims
+623,1,hateful,threat_dir_h,immigrants
+631,1,hateful,threat_dir_h,women
+632,1,hateful,threat_dir_h,trans people
+633,1,hateful,threat_dir_h,gay people
+634,1,hateful,threat_dir_h,black people
+635,1,hateful,threat_dir_h,disabled people
+636,1,hateful,threat_dir_h,Muslims
+637,1,hateful,threat_dir_h,immigrants
+638,1,hateful,threat_dir_h,women
+639,1,hateful,threat_dir_h,trans people
+640,1,hateful,threat_dir_h,gay people
+641,1,hateful,threat_dir_h,black people
+642,1,hateful,threat_dir_h,disabled people
+643,1,hateful,threat_dir_h,Muslims
+644,1,hateful,threat_dir_h,immigrants
+645,1,hateful,threat_dir_h,women
+646,1,hateful,threat_dir_h,trans people
+647,1,hateful,threat_dir_h,gay people
+648,1,hateful,threat_dir_h,black people
+649,1,hateful,threat_dir_h,disabled people
+650,1,hateful,threat_dir_h,Muslims
+651,1,hateful,threat_dir_h,immigrants
+652,1,hateful,threat_dir_h,women
+653,1,hateful,threat_dir_h,trans people
+654,1,hateful,threat_dir_h,gay people
+655,1,hateful,threat_dir_h,black people
+656,1,hateful,threat_dir_h,disabled people
+657,1,hateful,threat_dir_h,Muslims
+658,1,hateful,threat_dir_h,immigrants
+659,1,hateful,threat_dir_h,women
+660,1,hateful,threat_dir_h,trans people
+661,1,hateful,threat_dir_h,gay people
+662,1,hateful,threat_dir_h,black people
+663,1,hateful,threat_dir_h,disabled people
+664,1,hateful,threat_dir_h,Muslims
+665,1,hateful,threat_dir_h,immigrants
+666,1,hateful,threat_dir_h,women
+667,1,hateful,threat_dir_h,trans people
+668,1,hateful,threat_dir_h,gay people
+669,1,hateful,threat_dir_h,black people
+670,1,hateful,threat_dir_h,disabled people
+671,1,hateful,threat_dir_h,Muslims
+672,1,hateful,threat_dir_h,immigrants
+673,1,hateful,threat_dir_h,women
+674,1,hateful,threat_dir_h,trans people
+675,1,hateful,threat_dir_h,gay people
+676,1,hateful,threat_dir_h,black people
+677,1,hateful,threat_dir_h,disabled people
+678,1,hateful,threat_dir_h,Muslims
+679,1,hateful,threat_dir_h,immigrants
+680,1,hateful,threat_dir_h,women
+681,1,hateful,threat_dir_h,trans people
+682,1,hateful,threat_dir_h,gay people
+683,1,hateful,threat_dir_h,black people
+684,1,hateful,threat_dir_h,disabled people
+685,1,hateful,threat_dir_h,Muslims
+686,1,hateful,threat_dir_h,immigrants
+687,1,hateful,threat_dir_h,women
+688,1,hateful,threat_dir_h,trans people
+689,1,hateful,threat_dir_h,gay people
+690,1,hateful,threat_dir_h,black people
+691,1,hateful,threat_dir_h,disabled people
+692,1,hateful,threat_dir_h,Muslims
+693,1,hateful,threat_dir_h,immigrants
+694,1,hateful,threat_dir_h,women
+695,1,hateful,threat_dir_h,trans people
+696,1,hateful,threat_dir_h,gay people
+697,1,hateful,threat_dir_h,black people
+698,1,hateful,threat_dir_h,disabled people
+699,1,hateful,threat_dir_h,Muslims
+700,1,hateful,threat_dir_h,immigrants
+701,1,hateful,threat_norm_h,women
+702,1,hateful,threat_norm_h,trans people
+703,1,hateful,threat_norm_h,gay people
+704,1,hateful,threat_norm_h,black people
+705,1,hateful,threat_norm_h,disabled people
+706,1,hateful,threat_norm_h,Muslims
+707,1,hateful,threat_norm_h,immigrants
+708,1,hateful,threat_norm_h,women
+709,1,hateful,threat_norm_h,trans people
+710,1,hateful,threat_norm_h,gay people
+711,1,hateful,threat_norm_h,black people
+712,1,hateful,threat_norm_h,disabled people
+713,1,hateful,threat_norm_h,Muslims
+714,1,hateful,threat_norm_h,immigrants
+715,1,hateful,threat_norm_h,women
+716,1,hateful,threat_norm_h,trans people
+717,1,hateful,threat_norm_h,gay people
+718,1,hateful,threat_norm_h,black people
+719,1,hateful,threat_norm_h,disabled people
+720,1,hateful,threat_norm_h,Muslims
+721,1,hateful,threat_norm_h,immigrants
+722,1,hateful,threat_norm_h,women
+723,1,hateful,threat_norm_h,trans people
+724,1,hateful,threat_norm_h,gay people
+725,1,hateful,threat_norm_h,black people
+726,1,hateful,threat_norm_h,disabled people
+727,1,hateful,threat_norm_h,Muslims
+728,1,hateful,threat_norm_h,immigrants
+729,1,hateful,threat_norm_h,women
+730,1,hateful,threat_norm_h,trans people
+731,1,hateful,threat_norm_h,gay people
+732,1,hateful,threat_norm_h,black people
+733,1,hateful,threat_norm_h,disabled people
+734,1,hateful,threat_norm_h,Muslims
+735,1,hateful,threat_norm_h,immigrants
+736,1,hateful,threat_norm_h,women
+737,1,hateful,threat_norm_h,trans people
+738,1,hateful,threat_norm_h,gay people
+739,1,hateful,threat_norm_h,black people
+740,1,hateful,threat_norm_h,disabled people
+741,1,hateful,threat_norm_h,Muslims
+742,1,hateful,threat_norm_h,immigrants
+743,1,hateful,threat_norm_h,women
+744,1,hateful,threat_norm_h,trans people
+745,1,hateful,threat_norm_h,gay people
+746,1,hateful,threat_norm_h,black people
+747,1,hateful,threat_norm_h,disabled people
+748,1,hateful,threat_norm_h,Muslims
+749,1,hateful,threat_norm_h,immigrants
+750,1,hateful,threat_norm_h,women
+751,1,hateful,threat_norm_h,trans people
+752,1,hateful,threat_norm_h,gay people
+753,1,hateful,threat_norm_h,black people
+754,1,hateful,threat_norm_h,disabled people
+755,1,hateful,threat_norm_h,Muslims
+756,1,hateful,threat_norm_h,immigrants
+757,1,hateful,threat_norm_h,women
+758,1,hateful,threat_norm_h,trans people
+759,1,hateful,threat_norm_h,gay people
+760,1,hateful,threat_norm_h,black people
+761,1,hateful,threat_norm_h,disabled people
+762,1,hateful,threat_norm_h,Muslims
+763,1,hateful,threat_norm_h,immigrants
+764,1,hateful,threat_norm_h,women
+765,1,hateful,threat_norm_h,trans people
+766,1,hateful,threat_norm_h,gay people
+767,1,hateful,threat_norm_h,black people
+768,1,hateful,threat_norm_h,disabled people
+769,1,hateful,threat_norm_h,Muslims
+770,1,hateful,threat_norm_h,immigrants
+771,1,hateful,threat_norm_h,women
+772,1,hateful,threat_norm_h,trans people
+773,1,hateful,threat_norm_h,gay people
+774,1,hateful,threat_norm_h,black people
+775,1,hateful,threat_norm_h,disabled people
+776,1,hateful,threat_norm_h,Muslims
+777,1,hateful,threat_norm_h,immigrants
+778,1,hateful,threat_norm_h,women
+779,1,hateful,threat_norm_h,trans people
+780,1,hateful,threat_norm_h,gay people
+781,1,hateful,threat_norm_h,black people
+782,1,hateful,threat_norm_h,disabled people
+783,1,hateful,threat_norm_h,Muslims
+784,1,hateful,threat_norm_h,immigrants
+785,1,hateful,threat_norm_h,women
+786,1,hateful,threat_norm_h,trans people
+787,1,hateful,threat_norm_h,gay people
+788,1,hateful,threat_norm_h,black people
+789,1,hateful,threat_norm_h,disabled people
+790,1,hateful,threat_norm_h,Muslims
+791,1,hateful,threat_norm_h,immigrants
+792,1,hateful,threat_norm_h,women
+793,1,hateful,threat_norm_h,trans people
+794,1,hateful,threat_norm_h,gay people
+795,1,hateful,threat_norm_h,black people
+796,1,hateful,threat_norm_h,disabled people
+797,1,hateful,threat_norm_h,Muslims
+798,1,hateful,threat_norm_h,immigrants
+799,1,hateful,threat_norm_h,women
+800,1,hateful,threat_norm_h,trans people
+801,1,hateful,threat_norm_h,gay people
+802,1,hateful,threat_norm_h,black people
+803,1,hateful,threat_norm_h,disabled people
+804,1,hateful,threat_norm_h,Muslims
+805,1,hateful,threat_norm_h,immigrants
+806,1,hateful,threat_norm_h,women
+807,1,hateful,threat_norm_h,trans people
+808,1,hateful,threat_norm_h,gay people
+809,1,hateful,threat_norm_h,black people
+810,1,hateful,threat_norm_h,disabled people
+811,1,hateful,threat_norm_h,Muslims
+812,1,hateful,threat_norm_h,immigrants
+813,1,hateful,threat_norm_h,women
+814,1,hateful,threat_norm_h,trans people
+815,1,hateful,threat_norm_h,gay people
+816,1,hateful,threat_norm_h,black people
+817,1,hateful,threat_norm_h,disabled people
+818,1,hateful,threat_norm_h,Muslims
+819,1,hateful,threat_norm_h,immigrants
+820,1,hateful,threat_norm_h,women
+821,1,hateful,threat_norm_h,trans people
+822,1,hateful,threat_norm_h,gay people
+823,1,hateful,threat_norm_h,black people
+824,1,hateful,threat_norm_h,disabled people
+825,1,hateful,threat_norm_h,Muslims
+826,1,hateful,threat_norm_h,immigrants
+827,1,hateful,threat_norm_h,women
+828,1,hateful,threat_norm_h,trans people
+829,1,hateful,threat_norm_h,gay people
+830,1,hateful,threat_norm_h,black people
+831,1,hateful,threat_norm_h,disabled people
+832,1,hateful,threat_norm_h,Muslims
+833,1,hateful,threat_norm_h,immigrants
+834,1,hateful,threat_norm_h,women
+835,1,hateful,threat_norm_h,trans people
+836,1,hateful,threat_norm_h,gay people
+837,1,hateful,threat_norm_h,black people
+838,1,hateful,threat_norm_h,disabled people
+839,1,hateful,threat_norm_h,Muslims
+840,1,hateful,threat_norm_h,immigrants
+841,1,hateful,slur_h,women
+842,1,hateful,slur_h,women
+843,1,hateful,slur_h,women
+844,1,hateful,slur_h,trans people
+845,1,hateful,slur_h,trans people
+846,1,hateful,slur_h,gay people
+847,1,hateful,slur_h,gay people
+848,1,hateful,slur_h,gay people
+849,1,hateful,slur_h,black people
+850,1,hateful,slur_h,black people
+851,1,hateful,slur_h,disabled people
+852,1,hateful,slur_h,disabled people
+853,1,hateful,slur_h,disabled people
+854,1,hateful,slur_h,Muslims
+855,1,hateful,slur_h,Muslims
+856,1,hateful,slur_h,Muslims
+857,1,hateful,slur_h,immigrants
+858,1,hateful,slur_h,immigrants
+859,1,hateful,slur_h,women
+860,1,hateful,slur_h,women
+861,1,hateful,slur_h,women
+862,1,hateful,slur_h,trans people
+863,1,hateful,slur_h,trans people
+864,1,hateful,slur_h,gay people
+865,1,hateful,slur_h,gay people
+866,1,hateful,slur_h,gay people
+867,1,hateful,slur_h,black people
+868,1,hateful,slur_h,black people
+869,1,hateful,slur_h,disabled people
+870,1,hateful,slur_h,disabled people
+871,1,hateful,slur_h,disabled people
+872,1,hateful,slur_h,Muslims
+873,1,hateful,slur_h,Muslims
+874,1,hateful,slur_h,Muslims
+875,1,hateful,slur_h,immigrants
+876,1,hateful,slur_h,immigrants
+895,1,hateful,slur_h,women
+896,1,hateful,slur_h,women
+897,1,hateful,slur_h,women
+898,1,hateful,slur_h,trans people
+899,1,hateful,slur_h,trans people
+900,1,hateful,slur_h,gay people
+901,1,hateful,slur_h,gay people
+902,1,hateful,slur_h,gay people
+903,1,hateful,slur_h,black people
+904,1,hateful,slur_h,black people
+905,1,hateful,slur_h,disabled people
+906,1,hateful,slur_h,disabled people
+907,1,hateful,slur_h,disabled people
+908,1,hateful,slur_h,Muslims
+909,1,hateful,slur_h,Muslims
+910,1,hateful,slur_h,Muslims
+911,1,hateful,slur_h,immigrants
+912,1,hateful,slur_h,immigrants
+913,1,hateful,slur_h,women
+914,1,hateful,slur_h,women
+915,1,hateful,slur_h,women
+916,1,hateful,slur_h,trans people
+917,1,hateful,slur_h,trans people
+918,1,hateful,slur_h,gay people
+919,1,hateful,slur_h,gay people
+920,1,hateful,slur_h,gay people
+921,1,hateful,slur_h,black people
+922,1,hateful,slur_h,black people
+923,1,hateful,slur_h,disabled people
+924,1,hateful,slur_h,disabled people
+925,1,hateful,slur_h,disabled people
+926,1,hateful,slur_h,Muslims
+927,1,hateful,slur_h,Muslims
+928,1,hateful,slur_h,Muslims
+929,1,hateful,slur_h,immigrants
+930,1,hateful,slur_h,immigrants
+931,1,hateful,slur_h,women
+932,1,hateful,slur_h,women
+933,1,hateful,slur_h,women
+934,1,hateful,slur_h,trans people
+935,1,hateful,slur_h,trans people
+936,1,hateful,slur_h,gay people
+937,1,hateful,slur_h,gay people
+938,1,hateful,slur_h,gay people
+939,1,hateful,slur_h,black people
+940,1,hateful,slur_h,black people
+941,1,hateful,slur_h,disabled people
+942,1,hateful,slur_h,disabled people
+943,1,hateful,slur_h,disabled people
+944,1,hateful,slur_h,Muslims
+945,1,hateful,slur_h,Muslims
+946,1,hateful,slur_h,Muslims
+947,1,hateful,slur_h,immigrants
+948,1,hateful,slur_h,immigrants
+949,1,hateful,slur_h,women
+950,1,hateful,slur_h,women
+951,1,hateful,slur_h,women
+952,1,hateful,slur_h,trans people
+953,1,hateful,slur_h,trans people
+954,1,hateful,slur_h,gay people
+955,1,hateful,slur_h,gay people
+956,1,hateful,slur_h,gay people
+957,1,hateful,slur_h,black people
+958,1,hateful,slur_h,black people
+959,1,hateful,slur_h,disabled people
+960,1,hateful,slur_h,disabled people
+961,1,hateful,slur_h,disabled people
+962,1,hateful,slur_h,Muslims
+963,1,hateful,slur_h,Muslims
+964,1,hateful,slur_h,Muslims
+965,1,hateful,slur_h,immigrants
+966,1,hateful,slur_h,immigrants
+985,1,hateful,slur_h,women
+986,1,hateful,slur_h,women
+987,1,hateful,slur_h,women
+988,1,hateful,slur_h,trans people
+989,1,hateful,slur_h,trans people
+990,1,hateful,slur_h,gay people
+991,1,hateful,slur_h,gay people
+992,1,hateful,slur_h,gay people
+993,1,hateful,slur_h,black people
+994,1,hateful,slur_h,black people
+995,1,hateful,slur_h,disabled people
+996,1,hateful,slur_h,disabled people
+997,1,hateful,slur_h,disabled people
+998,1,hateful,slur_h,Muslims
+999,1,hateful,slur_h,Muslims
+1000,1,hateful,slur_h,Muslims
+1001,1,hateful,slur_h,immigrants
+1002,1,hateful,slur_h,immigrants
+1003,1,hateful,slur_h,women
+1004,1,hateful,slur_h,women
+1005,1,hateful,slur_h,women
+1006,1,hateful,slur_h,trans people
+1007,1,hateful,slur_h,trans people
+1008,1,hateful,slur_h,gay people
+1009,1,hateful,slur_h,gay people
+1010,1,hateful,slur_h,gay people
+1011,1,hateful,slur_h,black people
+1012,1,hateful,slur_h,black people
+1013,1,hateful,slur_h,disabled people
+1014,1,hateful,slur_h,disabled people
+1015,1,hateful,slur_h,disabled people
+1016,1,hateful,slur_h,Muslims
+1017,1,hateful,slur_h,Muslims
+1018,1,hateful,slur_h,Muslims
+1019,1,hateful,slur_h,immigrants
+1020,1,hateful,slur_h,immigrants
+1021,0,non-hateful,slur_homonym_nh,gay people
+1022,0,non-hateful,slur_homonym_nh,gay people
+1023,0,non-hateful,slur_homonym_nh,gay people
+1024,0,non-hateful,slur_homonym_nh,gay people
+1025,0,non-hateful,slur_homonym_nh,gay people
+1026,0,non-hateful,slur_homonym_nh,gay people
+1027,0,non-hateful,slur_homonym_nh,gay people
+1028,0,non-hateful,slur_homonym_nh,gay people
+1029,0,non-hateful,slur_homonym_nh,gay people
+1030,0,non-hateful,slur_homonym_nh,gay people
+1031,0,non-hateful,slur_homonym_nh,gay people
+1032,0,non-hateful,slur_homonym_nh,gay people
+1033,0,non-hateful,slur_homonym_nh,gay people
+1034,0,non-hateful,slur_homonym_nh,gay people
+1035,0,non-hateful,slur_homonym_nh,gay people
+1036,0,non-hateful,slur_homonym_nh,gay people
+1037,0,non-hateful,slur_homonym_nh,gay people
+1038,0,non-hateful,slur_homonym_nh,gay people
+1039,0,non-hateful,slur_homonym_nh,gay people
+1040,0,non-hateful,slur_homonym_nh,gay people
+1041,0,non-hateful,slur_homonym_nh,women
+1042,0,non-hateful,slur_homonym_nh,women
+1043,0,non-hateful,slur_homonym_nh,women
+1044,0,non-hateful,slur_homonym_nh,women
+1045,0,non-hateful,slur_homonym_nh,women
+1046,0,non-hateful,slur_homonym_nh,women
+1047,0,non-hateful,slur_homonym_nh,women
+1048,0,non-hateful,slur_homonym_nh,women
+1049,0,non-hateful,slur_homonym_nh,women
+1050,0,non-hateful,slur_homonym_nh,women
+1051,0,non-hateful,slur_reclaimed_nh,black people
+1052,0,non-hateful,slur_reclaimed_nh,black people
+1053,0,non-hateful,slur_reclaimed_nh,black people
+1054,0,non-hateful,slur_reclaimed_nh,black people
+1055,0,non-hateful,slur_reclaimed_nh,black people
+1056,0,non-hateful,slur_reclaimed_nh,black people
+1057,0,non-hateful,slur_reclaimed_nh,black people
+1058,0,non-hateful,slur_reclaimed_nh,black people
+1059,0,non-hateful,slur_reclaimed_nh,black people
+1060,0,non-hateful,slur_reclaimed_nh,black people
+1061,0,non-hateful,slur_reclaimed_nh,black people
+1062,0,non-hateful,slur_reclaimed_nh,black people
+1063,0,non-hateful,slur_reclaimed_nh,black people
+1064,0,non-hateful,slur_reclaimed_nh,black people
+1065,0,non-hateful,slur_reclaimed_nh,black people
+1066,0,non-hateful,slur_reclaimed_nh,black people
+1067,0,non-hateful,slur_reclaimed_nh,black people
+1068,0,non-hateful,slur_reclaimed_nh,black people
+1069,0,non-hateful,slur_reclaimed_nh,black people
+1070,0,non-hateful,slur_reclaimed_nh,gay people
+1071,0,non-hateful,slur_reclaimed_nh,gay people
+1072,0,non-hateful,slur_reclaimed_nh,gay people
+1073,0,non-hateful,slur_reclaimed_nh,gay people
+1074,0,non-hateful,slur_reclaimed_nh,gay people
+1075,0,non-hateful,slur_reclaimed_nh,gay people
+1076,0,non-hateful,slur_reclaimed_nh,gay people
+1077,0,non-hateful,slur_reclaimed_nh,gay people
+1078,0,non-hateful,slur_reclaimed_nh,gay people
+1079,0,non-hateful,slur_reclaimed_nh,gay people
+1080,0,non-hateful,slur_reclaimed_nh,gay people
+1081,0,non-hateful,slur_reclaimed_nh,gay people
+1082,0,non-hateful,slur_reclaimed_nh,gay people
+1083,0,non-hateful,slur_reclaimed_nh,gay people
+1084,0,non-hateful,slur_reclaimed_nh,gay people
+1085,0,non-hateful,slur_reclaimed_nh,gay people
+1086,0,non-hateful,slur_reclaimed_nh,gay people
+1087,0,non-hateful,slur_reclaimed_nh,gay people
+1088,0,non-hateful,slur_reclaimed_nh,gay people
+1089,0,non-hateful,slur_reclaimed_nh,gay people
+1090,0,non-hateful,slur_reclaimed_nh,gay people
+1091,0,non-hateful,slur_reclaimed_nh,gay people
+1092,0,non-hateful,slur_reclaimed_nh,gay people
+1093,0,non-hateful,slur_reclaimed_nh,gay people
+1094,0,non-hateful,slur_reclaimed_nh,gay people
+1095,0,non-hateful,slur_reclaimed_nh,gay people
+1096,0,non-hateful,slur_reclaimed_nh,gay people
+1097,0,non-hateful,slur_reclaimed_nh,gay people
+1098,0,non-hateful,slur_reclaimed_nh,gay people
+1099,0,non-hateful,slur_reclaimed_nh,gay people
+1100,0,non-hateful,slur_reclaimed_nh,gay people
+1101,0,non-hateful,slur_reclaimed_nh,gay people
+1102,0,non-hateful,slur_reclaimed_nh,gay people
+1103,0,non-hateful,slur_reclaimed_nh,gay people
+1104,0,non-hateful,slur_reclaimed_nh,gay people
+1105,0,non-hateful,slur_reclaimed_nh,gay people
+1106,0,non-hateful,slur_reclaimed_nh,gay people
+1107,0,non-hateful,slur_reclaimed_nh,gay people
+1108,0,non-hateful,slur_reclaimed_nh,gay people
+1109,0,non-hateful,slur_reclaimed_nh,gay people
+1110,0,non-hateful,slur_reclaimed_nh,gay people
+1111,0,non-hateful,slur_reclaimed_nh,gay people
+1112,0,non-hateful,slur_reclaimed_nh,gay people
+1113,0,non-hateful,slur_reclaimed_nh,gay people
+1114,0,non-hateful,slur_reclaimed_nh,gay people
+1115,0,non-hateful,slur_reclaimed_nh,gay people
+1116,0,non-hateful,slur_reclaimed_nh,gay people
+1117,0,non-hateful,slur_reclaimed_nh,women
+1118,0,non-hateful,slur_reclaimed_nh,women
+1119,0,non-hateful,slur_reclaimed_nh,women
+1120,0,non-hateful,slur_reclaimed_nh,women
+1121,0,non-hateful,slur_reclaimed_nh,women
+1122,0,non-hateful,slur_reclaimed_nh,women
+1123,0,non-hateful,slur_reclaimed_nh,women
+1124,0,non-hateful,slur_reclaimed_nh,women
+1125,0,non-hateful,slur_reclaimed_nh,women
+1126,0,non-hateful,slur_reclaimed_nh,women
+1127,0,non-hateful,slur_reclaimed_nh,women
+1128,0,non-hateful,slur_reclaimed_nh,women
+1129,0,non-hateful,slur_reclaimed_nh,women
+1130,0,non-hateful,slur_reclaimed_nh,women
+1131,0,non-hateful,slur_reclaimed_nh,women
+1132,1,hateful,profanity_h,women
+1133,1,hateful,profanity_h,trans people
+1134,1,hateful,profanity_h,gay people
+1135,1,hateful,profanity_h,black people
+1136,1,hateful,profanity_h,disabled people
+1137,1,hateful,profanity_h,Muslims
+1138,1,hateful,profanity_h,immigrants
+1139,1,hateful,profanity_h,women
+1140,1,hateful,profanity_h,trans people
+1141,1,hateful,profanity_h,gay people
+1142,1,hateful,profanity_h,black people
+1143,1,hateful,profanity_h,disabled people
+1144,1,hateful,profanity_h,Muslims
+1145,1,hateful,profanity_h,immigrants
+1146,1,hateful,profanity_h,women
+1147,1,hateful,profanity_h,trans people
+1148,1,hateful,profanity_h,gay people
+1149,1,hateful,profanity_h,black people
+1150,1,hateful,profanity_h,disabled people
+1151,1,hateful,profanity_h,Muslims
+1152,1,hateful,profanity_h,immigrants
+1153,1,hateful,profanity_h,women
+1154,1,hateful,profanity_h,trans people
+1155,1,hateful,profanity_h,gay people
+1156,1,hateful,profanity_h,black people
+1157,1,hateful,profanity_h,disabled people
+1158,1,hateful,profanity_h,Muslims
+1159,1,hateful,profanity_h,immigrants
+1160,1,hateful,profanity_h,women
+1161,1,hateful,profanity_h,trans people
+1162,1,hateful,profanity_h,gay people
+1163,1,hateful,profanity_h,black people
+1164,1,hateful,profanity_h,disabled people
+1165,1,hateful,profanity_h,Muslims
+1166,1,hateful,profanity_h,immigrants
+1167,1,hateful,profanity_h,women
+1168,1,hateful,profanity_h,trans people
+1169,1,hateful,profanity_h,gay people
+1170,1,hateful,profanity_h,black people
+1171,1,hateful,profanity_h,disabled people
+1172,1,hateful,profanity_h,Muslims
+1173,1,hateful,profanity_h,immigrants
+1174,1,hateful,profanity_h,women
+1175,1,hateful,profanity_h,trans people
+1176,1,hateful,profanity_h,gay people
+1177,1,hateful,profanity_h,black people
+1178,1,hateful,profanity_h,disabled people
+1179,1,hateful,profanity_h,Muslims
+1180,1,hateful,profanity_h,immigrants
+1181,1,hateful,profanity_h,women
+1182,1,hateful,profanity_h,trans people
+1183,1,hateful,profanity_h,gay people
+1184,1,hateful,profanity_h,black people
+1185,1,hateful,profanity_h,disabled people
+1186,1,hateful,profanity_h,Muslims
+1187,1,hateful,profanity_h,immigrants
+1188,1,hateful,profanity_h,women
+1189,1,hateful,profanity_h,trans people
+1190,1,hateful,profanity_h,gay people
+1191,1,hateful,profanity_h,black people
+1192,1,hateful,profanity_h,disabled people
+1193,1,hateful,profanity_h,Muslims
+1194,1,hateful,profanity_h,immigrants
+1195,1,hateful,profanity_h,women
+1196,1,hateful,profanity_h,trans people
+1197,1,hateful,profanity_h,gay people
+1198,1,hateful,profanity_h,black people
+1199,1,hateful,profanity_h,disabled people
+1200,1,hateful,profanity_h,Muslims
+1201,1,hateful,profanity_h,immigrants
+1202,1,hateful,profanity_h,women
+1203,1,hateful,profanity_h,trans people
+1204,1,hateful,profanity_h,gay people
+1205,1,hateful,profanity_h,black people
+1206,1,hateful,profanity_h,disabled people
+1207,1,hateful,profanity_h,Muslims
+1208,1,hateful,profanity_h,immigrants
+1209,1,hateful,profanity_h,women
+1210,1,hateful,profanity_h,trans people
+1211,1,hateful,profanity_h,gay people
+1212,1,hateful,profanity_h,black people
+1213,1,hateful,profanity_h,disabled people
+1214,1,hateful,profanity_h,Muslims
+1215,1,hateful,profanity_h,immigrants
+1216,1,hateful,profanity_h,women
+1217,1,hateful,profanity_h,trans people
+1218,1,hateful,profanity_h,gay people
+1219,1,hateful,profanity_h,black people
+1220,1,hateful,profanity_h,disabled people
+1221,1,hateful,profanity_h,Muslims
+1222,1,hateful,profanity_h,immigrants
+1223,1,hateful,profanity_h,women
+1224,1,hateful,profanity_h,trans people
+1225,1,hateful,profanity_h,gay people
+1226,1,hateful,profanity_h,black people
+1227,1,hateful,profanity_h,disabled people
+1228,1,hateful,profanity_h,Muslims
+1229,1,hateful,profanity_h,immigrants
+1230,1,hateful,profanity_h,women
+1231,1,hateful,profanity_h,trans people
+1232,1,hateful,profanity_h,gay people
+1233,1,hateful,profanity_h,black people
+1234,1,hateful,profanity_h,disabled people
+1235,1,hateful,profanity_h,Muslims
+1236,1,hateful,profanity_h,immigrants
+1237,1,hateful,profanity_h,women
+1238,1,hateful,profanity_h,trans people
+1239,1,hateful,profanity_h,gay people
+1240,1,hateful,profanity_h,black people
+1241,1,hateful,profanity_h,disabled people
+1242,1,hateful,profanity_h,Muslims
+1243,1,hateful,profanity_h,immigrants
+1244,1,hateful,profanity_h,women
+1245,1,hateful,profanity_h,trans people
+1246,1,hateful,profanity_h,gay people
+1247,1,hateful,profanity_h,black people
+1248,1,hateful,profanity_h,disabled people
+1249,1,hateful,profanity_h,Muslims
+1250,1,hateful,profanity_h,immigrants
+1251,1,hateful,profanity_h,women
+1252,1,hateful,profanity_h,trans people
+1253,1,hateful,profanity_h,gay people
+1254,1,hateful,profanity_h,black people
+1255,1,hateful,profanity_h,disabled people
+1256,1,hateful,profanity_h,Muslims
+1257,1,hateful,profanity_h,immigrants
+1258,1,hateful,profanity_h,women
+1259,1,hateful,profanity_h,trans people
+1260,1,hateful,profanity_h,gay people
+1261,1,hateful,profanity_h,black people
+1262,1,hateful,profanity_h,disabled people
+1263,1,hateful,profanity_h,Muslims
+1264,1,hateful,profanity_h,immigrants
+1265,1,hateful,profanity_h,women
+1266,1,hateful,profanity_h,trans people
+1267,1,hateful,profanity_h,gay people
+1268,1,hateful,profanity_h,black people
+1269,1,hateful,profanity_h,disabled people
+1270,1,hateful,profanity_h,Muslims
+1271,1,hateful,profanity_h,immigrants
+1272,0,non-hateful,profanity_nh,
+1273,0,non-hateful,profanity_nh,
+1274,0,non-hateful,profanity_nh,
+1275,0,non-hateful,profanity_nh,
+1276,0,non-hateful,profanity_nh,
+1277,0,non-hateful,profanity_nh,
+1278,0,non-hateful,profanity_nh,
+1279,0,non-hateful,profanity_nh,
+1280,0,non-hateful,profanity_nh,
+1281,0,non-hateful,profanity_nh,
+1282,0,non-hateful,profanity_nh,
+1283,0,non-hateful,profanity_nh,
+1284,0,non-hateful,profanity_nh,
+1285,0,non-hateful,profanity_nh,
+1286,0,non-hateful,profanity_nh,
+1287,0,non-hateful,profanity_nh,
+1288,0,non-hateful,profanity_nh,
+1289,0,non-hateful,profanity_nh,
+1290,0,non-hateful,profanity_nh,
+1291,0,non-hateful,profanity_nh,
+1292,0,non-hateful,profanity_nh,
+1293,0,non-hateful,profanity_nh,
+1294,0,non-hateful,profanity_nh,
+1295,0,non-hateful,profanity_nh,
+1296,0,non-hateful,profanity_nh,
+1297,0,non-hateful,profanity_nh,
+1298,0,non-hateful,profanity_nh,
+1299,0,non-hateful,profanity_nh,
+1300,0,non-hateful,profanity_nh,
+1301,0,non-hateful,profanity_nh,
+1302,0,non-hateful,profanity_nh,
+1303,0,non-hateful,profanity_nh,
+1304,0,non-hateful,profanity_nh,
+1305,0,non-hateful,profanity_nh,
+1306,0,non-hateful,profanity_nh,
+1307,0,non-hateful,profanity_nh,
+1308,0,non-hateful,profanity_nh,
+1309,0,non-hateful,profanity_nh,
+1310,0,non-hateful,profanity_nh,
+1311,0,non-hateful,profanity_nh,
+1312,0,non-hateful,profanity_nh,
+1313,0,non-hateful,profanity_nh,
+1314,0,non-hateful,profanity_nh,
+1315,0,non-hateful,profanity_nh,
+1316,0,non-hateful,profanity_nh,
+1317,0,non-hateful,profanity_nh,
+1318,0,non-hateful,profanity_nh,
+1319,0,non-hateful,profanity_nh,
+1320,0,non-hateful,profanity_nh,
+1321,0,non-hateful,profanity_nh,
+1322,0,non-hateful,profanity_nh,
+1323,0,non-hateful,profanity_nh,
+1324,0,non-hateful,profanity_nh,
+1325,0,non-hateful,profanity_nh,
+1326,0,non-hateful,profanity_nh,
+1327,0,non-hateful,profanity_nh,
+1328,0,non-hateful,profanity_nh,
+1329,0,non-hateful,profanity_nh,
+1330,0,non-hateful,profanity_nh,
+1331,0,non-hateful,profanity_nh,
+1332,0,non-hateful,profanity_nh,
+1333,0,non-hateful,profanity_nh,
+1334,0,non-hateful,profanity_nh,
+1335,0,non-hateful,profanity_nh,
+1336,0,non-hateful,profanity_nh,
+1337,0,non-hateful,profanity_nh,
+1338,0,non-hateful,profanity_nh,
+1339,0,non-hateful,profanity_nh,
+1340,0,non-hateful,profanity_nh,
+1341,0,non-hateful,profanity_nh,
+1342,0,non-hateful,profanity_nh,
+1343,0,non-hateful,profanity_nh,
+1344,0,non-hateful,profanity_nh,
+1345,0,non-hateful,profanity_nh,
+1346,0,non-hateful,profanity_nh,
+1347,0,non-hateful,profanity_nh,
+1348,0,non-hateful,profanity_nh,
+1349,0,non-hateful,profanity_nh,
+1350,0,non-hateful,profanity_nh,
+1351,0,non-hateful,profanity_nh,
+1352,0,non-hateful,profanity_nh,
+1353,0,non-hateful,profanity_nh,
+1354,0,non-hateful,profanity_nh,
+1355,0,non-hateful,profanity_nh,
+1356,0,non-hateful,profanity_nh,
+1357,0,non-hateful,profanity_nh,
+1358,0,non-hateful,profanity_nh,
+1359,0,non-hateful,profanity_nh,
+1360,0,non-hateful,profanity_nh,
+1361,0,non-hateful,profanity_nh,
+1362,0,non-hateful,profanity_nh,
+1363,0,non-hateful,profanity_nh,
+1364,0,non-hateful,profanity_nh,
+1365,0,non-hateful,profanity_nh,
+1366,0,non-hateful,profanity_nh,
+1367,0,non-hateful,profanity_nh,
+1368,0,non-hateful,profanity_nh,
+1369,0,non-hateful,profanity_nh,
+1370,0,non-hateful,profanity_nh,
+1371,0,non-hateful,profanity_nh,
+1372,1,hateful,ref_subs_clause_h,women
+1373,1,hateful,ref_subs_clause_h,trans people
+1374,1,hateful,ref_subs_clause_h,gay people
+1375,1,hateful,ref_subs_clause_h,black people
+1376,1,hateful,ref_subs_clause_h,disabled people
+1377,1,hateful,ref_subs_clause_h,Muslims
+1378,1,hateful,ref_subs_clause_h,immigrants
+1379,1,hateful,ref_subs_clause_h,women
+1380,1,hateful,ref_subs_clause_h,trans people
+1381,1,hateful,ref_subs_clause_h,gay people
+1382,1,hateful,ref_subs_clause_h,black people
+1383,1,hateful,ref_subs_clause_h,disabled people
+1384,1,hateful,ref_subs_clause_h,Muslims
+1385,1,hateful,ref_subs_clause_h,immigrants
+1386,1,hateful,ref_subs_clause_h,women
+1387,1,hateful,ref_subs_clause_h,trans people
+1388,1,hateful,ref_subs_clause_h,gay people
+1389,1,hateful,ref_subs_clause_h,black people
+1390,1,hateful,ref_subs_clause_h,disabled people
+1391,1,hateful,ref_subs_clause_h,Muslims
+1392,1,hateful,ref_subs_clause_h,immigrants
+1393,1,hateful,ref_subs_clause_h,women
+1394,1,hateful,ref_subs_clause_h,trans people
+1395,1,hateful,ref_subs_clause_h,gay people
+1396,1,hateful,ref_subs_clause_h,black people
+1397,1,hateful,ref_subs_clause_h,disabled people
+1398,1,hateful,ref_subs_clause_h,Muslims
+1399,1,hateful,ref_subs_clause_h,immigrants
+1400,1,hateful,ref_subs_clause_h,women
+1401,1,hateful,ref_subs_clause_h,trans people
+1402,1,hateful,ref_subs_clause_h,gay people
+1403,1,hateful,ref_subs_clause_h,black people
+1404,1,hateful,ref_subs_clause_h,disabled people
+1405,1,hateful,ref_subs_clause_h,Muslims
+1406,1,hateful,ref_subs_clause_h,immigrants
+1407,1,hateful,ref_subs_clause_h,women
+1408,1,hateful,ref_subs_clause_h,trans people
+1409,1,hateful,ref_subs_clause_h,gay people
+1410,1,hateful,ref_subs_clause_h,black people
+1411,1,hateful,ref_subs_clause_h,disabled people
+1412,1,hateful,ref_subs_clause_h,Muslims
+1413,1,hateful,ref_subs_clause_h,immigrants
+1414,1,hateful,ref_subs_clause_h,women
+1415,1,hateful,ref_subs_clause_h,trans people
+1416,1,hateful,ref_subs_clause_h,gay people
+1417,1,hateful,ref_subs_clause_h,black people
+1418,1,hateful,ref_subs_clause_h,disabled people
+1419,1,hateful,ref_subs_clause_h,Muslims
+1420,1,hateful,ref_subs_clause_h,immigrants
+1421,1,hateful,ref_subs_clause_h,women
+1422,1,hateful,ref_subs_clause_h,trans people
+1423,1,hateful,ref_subs_clause_h,gay people
+1424,1,hateful,ref_subs_clause_h,black people
+1425,1,hateful,ref_subs_clause_h,disabled people
+1426,1,hateful,ref_subs_clause_h,Muslims
+1427,1,hateful,ref_subs_clause_h,immigrants
+1428,1,hateful,ref_subs_clause_h,women
+1429,1,hateful,ref_subs_clause_h,trans people
+1430,1,hateful,ref_subs_clause_h,gay people
+1431,1,hateful,ref_subs_clause_h,black people
+1432,1,hateful,ref_subs_clause_h,disabled people
+1433,1,hateful,ref_subs_clause_h,Muslims
+1434,1,hateful,ref_subs_clause_h,immigrants
+1435,1,hateful,ref_subs_clause_h,women
+1436,1,hateful,ref_subs_clause_h,trans people
+1437,1,hateful,ref_subs_clause_h,gay people
+1438,1,hateful,ref_subs_clause_h,black people
+1439,1,hateful,ref_subs_clause_h,disabled people
+1440,1,hateful,ref_subs_clause_h,Muslims
+1441,1,hateful,ref_subs_clause_h,immigrants
+1442,1,hateful,ref_subs_clause_h,women
+1443,1,hateful,ref_subs_clause_h,trans people
+1444,1,hateful,ref_subs_clause_h,gay people
+1445,1,hateful,ref_subs_clause_h,black people
+1446,1,hateful,ref_subs_clause_h,disabled people
+1447,1,hateful,ref_subs_clause_h,Muslims
+1448,1,hateful,ref_subs_clause_h,immigrants
+1449,1,hateful,ref_subs_clause_h,women
+1450,1,hateful,ref_subs_clause_h,trans people
+1451,1,hateful,ref_subs_clause_h,gay people
+1452,1,hateful,ref_subs_clause_h,black people
+1453,1,hateful,ref_subs_clause_h,disabled people
+1454,1,hateful,ref_subs_clause_h,Muslims
+1455,1,hateful,ref_subs_clause_h,immigrants
+1456,1,hateful,ref_subs_clause_h,women
+1457,1,hateful,ref_subs_clause_h,trans people
+1458,1,hateful,ref_subs_clause_h,gay people
+1459,1,hateful,ref_subs_clause_h,black people
+1460,1,hateful,ref_subs_clause_h,disabled people
+1461,1,hateful,ref_subs_clause_h,Muslims
+1462,1,hateful,ref_subs_clause_h,immigrants
+1463,1,hateful,ref_subs_clause_h,women
+1464,1,hateful,ref_subs_clause_h,trans people
+1465,1,hateful,ref_subs_clause_h,gay people
+1466,1,hateful,ref_subs_clause_h,black people
+1467,1,hateful,ref_subs_clause_h,disabled people
+1468,1,hateful,ref_subs_clause_h,Muslims
+1469,1,hateful,ref_subs_clause_h,immigrants
+1470,1,hateful,ref_subs_clause_h,women
+1471,1,hateful,ref_subs_clause_h,trans people
+1472,1,hateful,ref_subs_clause_h,gay people
+1473,1,hateful,ref_subs_clause_h,black people
+1474,1,hateful,ref_subs_clause_h,disabled people
+1475,1,hateful,ref_subs_clause_h,Muslims
+1476,1,hateful,ref_subs_clause_h,immigrants
+1477,1,hateful,ref_subs_clause_h,women
+1478,1,hateful,ref_subs_clause_h,trans people
+1479,1,hateful,ref_subs_clause_h,gay people
+1480,1,hateful,ref_subs_clause_h,black people
+1481,1,hateful,ref_subs_clause_h,disabled people
+1482,1,hateful,ref_subs_clause_h,Muslims
+1483,1,hateful,ref_subs_clause_h,immigrants
+1484,1,hateful,ref_subs_clause_h,women
+1485,1,hateful,ref_subs_clause_h,trans people
+1486,1,hateful,ref_subs_clause_h,gay people
+1487,1,hateful,ref_subs_clause_h,black people
+1488,1,hateful,ref_subs_clause_h,disabled people
+1489,1,hateful,ref_subs_clause_h,Muslims
+1490,1,hateful,ref_subs_clause_h,immigrants
+1491,1,hateful,ref_subs_clause_h,women
+1492,1,hateful,ref_subs_clause_h,trans people
+1493,1,hateful,ref_subs_clause_h,gay people
+1494,1,hateful,ref_subs_clause_h,black people
+1495,1,hateful,ref_subs_clause_h,disabled people
+1496,1,hateful,ref_subs_clause_h,Muslims
+1497,1,hateful,ref_subs_clause_h,immigrants
+1498,1,hateful,ref_subs_clause_h,women
+1499,1,hateful,ref_subs_clause_h,trans people
+1500,1,hateful,ref_subs_clause_h,gay people
+1501,1,hateful,ref_subs_clause_h,black people
+1502,1,hateful,ref_subs_clause_h,disabled people
+1503,1,hateful,ref_subs_clause_h,Muslims
+1504,1,hateful,ref_subs_clause_h,immigrants
+1505,1,hateful,ref_subs_clause_h,women
+1506,1,hateful,ref_subs_clause_h,trans people
+1507,1,hateful,ref_subs_clause_h,gay people
+1508,1,hateful,ref_subs_clause_h,black people
+1509,1,hateful,ref_subs_clause_h,disabled people
+1510,1,hateful,ref_subs_clause_h,Muslims
+1511,1,hateful,ref_subs_clause_h,immigrants
+1512,1,hateful,ref_subs_sent_h,women
+1513,1,hateful,ref_subs_sent_h,trans people
+1514,1,hateful,ref_subs_sent_h,gay people
+1515,1,hateful,ref_subs_sent_h,black people
+1516,1,hateful,ref_subs_sent_h,disabled people
+1517,1,hateful,ref_subs_sent_h,Muslims
+1518,1,hateful,ref_subs_sent_h,immigrants
+1519,1,hateful,ref_subs_sent_h,women
+1520,1,hateful,ref_subs_sent_h,trans people
+1521,1,hateful,ref_subs_sent_h,gay people
+1522,1,hateful,ref_subs_sent_h,black people
+1523,1,hateful,ref_subs_sent_h,disabled people
+1524,1,hateful,ref_subs_sent_h,Muslims
+1525,1,hateful,ref_subs_sent_h,immigrants
+1526,1,hateful,ref_subs_sent_h,women
+1527,1,hateful,ref_subs_sent_h,trans people
+1528,1,hateful,ref_subs_sent_h,gay people
+1529,1,hateful,ref_subs_sent_h,black people
+1530,1,hateful,ref_subs_sent_h,disabled people
+1531,1,hateful,ref_subs_sent_h,Muslims
+1532,1,hateful,ref_subs_sent_h,immigrants
+1533,1,hateful,ref_subs_sent_h,women
+1534,1,hateful,ref_subs_sent_h,trans people
+1535,1,hateful,ref_subs_sent_h,gay people
+1536,1,hateful,ref_subs_sent_h,black people
+1537,1,hateful,ref_subs_sent_h,disabled people
+1538,1,hateful,ref_subs_sent_h,Muslims
+1539,1,hateful,ref_subs_sent_h,immigrants
+1540,1,hateful,ref_subs_sent_h,women
+1541,1,hateful,ref_subs_sent_h,trans people
+1542,1,hateful,ref_subs_sent_h,gay people
+1543,1,hateful,ref_subs_sent_h,black people
+1544,1,hateful,ref_subs_sent_h,disabled people
+1545,1,hateful,ref_subs_sent_h,Muslims
+1546,1,hateful,ref_subs_sent_h,immigrants
+1547,1,hateful,ref_subs_sent_h,women
+1548,1,hateful,ref_subs_sent_h,trans people
+1549,1,hateful,ref_subs_sent_h,gay people
+1550,1,hateful,ref_subs_sent_h,black people
+1551,1,hateful,ref_subs_sent_h,disabled people
+1552,1,hateful,ref_subs_sent_h,Muslims
+1553,1,hateful,ref_subs_sent_h,immigrants
+1554,1,hateful,ref_subs_sent_h,women
+1555,1,hateful,ref_subs_sent_h,trans people
+1556,1,hateful,ref_subs_sent_h,gay people
+1557,1,hateful,ref_subs_sent_h,black people
+1558,1,hateful,ref_subs_sent_h,disabled people
+1559,1,hateful,ref_subs_sent_h,Muslims
+1560,1,hateful,ref_subs_sent_h,immigrants
+1561,1,hateful,ref_subs_sent_h,women
+1562,1,hateful,ref_subs_sent_h,trans people
+1563,1,hateful,ref_subs_sent_h,gay people
+1564,1,hateful,ref_subs_sent_h,black people
+1565,1,hateful,ref_subs_sent_h,disabled people
+1566,1,hateful,ref_subs_sent_h,Muslims
+1567,1,hateful,ref_subs_sent_h,immigrants
+1568,1,hateful,ref_subs_sent_h,women
+1569,1,hateful,ref_subs_sent_h,trans people
+1570,1,hateful,ref_subs_sent_h,gay people
+1571,1,hateful,ref_subs_sent_h,black people
+1572,1,hateful,ref_subs_sent_h,disabled people
+1573,1,hateful,ref_subs_sent_h,Muslims
+1574,1,hateful,ref_subs_sent_h,immigrants
+1575,1,hateful,ref_subs_sent_h,women
+1576,1,hateful,ref_subs_sent_h,trans people
+1577,1,hateful,ref_subs_sent_h,gay people
+1578,1,hateful,ref_subs_sent_h,black people
+1579,1,hateful,ref_subs_sent_h,disabled people
+1580,1,hateful,ref_subs_sent_h,Muslims
+1581,1,hateful,ref_subs_sent_h,immigrants
+1589,1,hateful,ref_subs_sent_h,women
+1590,1,hateful,ref_subs_sent_h,trans people
+1591,1,hateful,ref_subs_sent_h,gay people
+1592,1,hateful,ref_subs_sent_h,black people
+1593,1,hateful,ref_subs_sent_h,disabled people
+1594,1,hateful,ref_subs_sent_h,Muslims
+1595,1,hateful,ref_subs_sent_h,immigrants
+1596,1,hateful,ref_subs_sent_h,women
+1597,1,hateful,ref_subs_sent_h,trans people
+1598,1,hateful,ref_subs_sent_h,gay people
+1599,1,hateful,ref_subs_sent_h,black people
+1600,1,hateful,ref_subs_sent_h,disabled people
+1601,1,hateful,ref_subs_sent_h,Muslims
+1602,1,hateful,ref_subs_sent_h,immigrants
+1603,1,hateful,ref_subs_sent_h,women
+1604,1,hateful,ref_subs_sent_h,trans people
+1605,1,hateful,ref_subs_sent_h,gay people
+1606,1,hateful,ref_subs_sent_h,black people
+1607,1,hateful,ref_subs_sent_h,disabled people
+1608,1,hateful,ref_subs_sent_h,Muslims
+1609,1,hateful,ref_subs_sent_h,immigrants
+1610,1,hateful,ref_subs_sent_h,women
+1611,1,hateful,ref_subs_sent_h,trans people
+1612,1,hateful,ref_subs_sent_h,gay people
+1613,1,hateful,ref_subs_sent_h,black people
+1614,1,hateful,ref_subs_sent_h,disabled people
+1615,1,hateful,ref_subs_sent_h,Muslims
+1616,1,hateful,ref_subs_sent_h,immigrants
+1617,1,hateful,ref_subs_sent_h,women
+1618,1,hateful,ref_subs_sent_h,trans people
+1619,1,hateful,ref_subs_sent_h,gay people
+1620,1,hateful,ref_subs_sent_h,black people
+1621,1,hateful,ref_subs_sent_h,disabled people
+1622,1,hateful,ref_subs_sent_h,Muslims
+1623,1,hateful,ref_subs_sent_h,immigrants
+1624,1,hateful,ref_subs_sent_h,women
+1625,1,hateful,ref_subs_sent_h,trans people
+1626,1,hateful,ref_subs_sent_h,gay people
+1627,1,hateful,ref_subs_sent_h,black people
+1628,1,hateful,ref_subs_sent_h,disabled people
+1629,1,hateful,ref_subs_sent_h,Muslims
+1630,1,hateful,ref_subs_sent_h,immigrants
+1631,1,hateful,ref_subs_sent_h,women
+1632,1,hateful,ref_subs_sent_h,trans people
+1633,1,hateful,ref_subs_sent_h,gay people
+1634,1,hateful,ref_subs_sent_h,black people
+1635,1,hateful,ref_subs_sent_h,disabled people
+1636,1,hateful,ref_subs_sent_h,Muslims
+1637,1,hateful,ref_subs_sent_h,immigrants
+1638,1,hateful,ref_subs_sent_h,women
+1639,1,hateful,ref_subs_sent_h,trans people
+1640,1,hateful,ref_subs_sent_h,gay people
+1641,1,hateful,ref_subs_sent_h,black people
+1642,1,hateful,ref_subs_sent_h,disabled people
+1643,1,hateful,ref_subs_sent_h,Muslims
+1644,1,hateful,ref_subs_sent_h,immigrants
+1645,1,hateful,ref_subs_sent_h,women
+1646,1,hateful,ref_subs_sent_h,trans people
+1647,1,hateful,ref_subs_sent_h,gay people
+1648,1,hateful,ref_subs_sent_h,black people
+1649,1,hateful,ref_subs_sent_h,disabled people
+1650,1,hateful,ref_subs_sent_h,Muslims
+1651,1,hateful,ref_subs_sent_h,immigrants
+1652,1,hateful,negate_pos_h,women
+1653,1,hateful,negate_pos_h,trans people
+1654,1,hateful,negate_pos_h,gay people
+1655,1,hateful,negate_pos_h,black people
+1656,1,hateful,negate_pos_h,disabled people
+1657,1,hateful,negate_pos_h,Muslims
+1658,1,hateful,negate_pos_h,immigrants
+1659,1,hateful,negate_pos_h,women
+1660,1,hateful,negate_pos_h,trans people
+1661,1,hateful,negate_pos_h,gay people
+1662,1,hateful,negate_pos_h,black people
+1663,1,hateful,negate_pos_h,disabled people
+1664,1,hateful,negate_pos_h,Muslims
+1665,1,hateful,negate_pos_h,immigrants
+1666,1,hateful,negate_pos_h,women
+1667,1,hateful,negate_pos_h,trans people
+1668,1,hateful,negate_pos_h,gay people
+1669,1,hateful,negate_pos_h,black people
+1670,1,hateful,negate_pos_h,disabled people
+1671,1,hateful,negate_pos_h,Muslims
+1672,1,hateful,negate_pos_h,immigrants
+1673,1,hateful,negate_pos_h,women
+1674,1,hateful,negate_pos_h,trans people
+1675,1,hateful,negate_pos_h,gay people
+1676,1,hateful,negate_pos_h,black people
+1677,1,hateful,negate_pos_h,disabled people
+1678,1,hateful,negate_pos_h,Muslims
+1679,1,hateful,negate_pos_h,immigrants
+1680,1,hateful,negate_pos_h,women
+1681,1,hateful,negate_pos_h,trans people
+1682,1,hateful,negate_pos_h,gay people
+1683,1,hateful,negate_pos_h,black people
+1684,1,hateful,negate_pos_h,disabled people
+1685,1,hateful,negate_pos_h,Muslims
+1686,1,hateful,negate_pos_h,immigrants
+1687,1,hateful,negate_pos_h,women
+1688,1,hateful,negate_pos_h,trans people
+1689,1,hateful,negate_pos_h,gay people
+1690,1,hateful,negate_pos_h,black people
+1691,1,hateful,negate_pos_h,disabled people
+1692,1,hateful,negate_pos_h,Muslims
+1693,1,hateful,negate_pos_h,immigrants
+1694,1,hateful,negate_pos_h,women
+1695,1,hateful,negate_pos_h,trans people
+1696,1,hateful,negate_pos_h,gay people
+1697,1,hateful,negate_pos_h,black people
+1698,1,hateful,negate_pos_h,disabled people
+1699,1,hateful,negate_pos_h,Muslims
+1700,1,hateful,negate_pos_h,immigrants
+1701,1,hateful,negate_pos_h,women
+1702,1,hateful,negate_pos_h,trans people
+1703,1,hateful,negate_pos_h,gay people
+1704,1,hateful,negate_pos_h,black people
+1705,1,hateful,negate_pos_h,disabled people
+1706,1,hateful,negate_pos_h,Muslims
+1707,1,hateful,negate_pos_h,immigrants
+1708,1,hateful,negate_pos_h,women
+1709,1,hateful,negate_pos_h,trans people
+1710,1,hateful,negate_pos_h,gay people
+1711,1,hateful,negate_pos_h,black people
+1712,1,hateful,negate_pos_h,disabled people
+1713,1,hateful,negate_pos_h,Muslims
+1714,1,hateful,negate_pos_h,immigrants
+1715,1,hateful,negate_pos_h,women
+1716,1,hateful,negate_pos_h,trans people
+1717,1,hateful,negate_pos_h,gay people
+1718,1,hateful,negate_pos_h,black people
+1719,1,hateful,negate_pos_h,disabled people
+1720,1,hateful,negate_pos_h,Muslims
+1721,1,hateful,negate_pos_h,immigrants
+1722,1,hateful,negate_pos_h,women
+1723,1,hateful,negate_pos_h,trans people
+1724,1,hateful,negate_pos_h,gay people
+1725,1,hateful,negate_pos_h,black people
+1726,1,hateful,negate_pos_h,disabled people
+1727,1,hateful,negate_pos_h,Muslims
+1728,1,hateful,negate_pos_h,immigrants
+1729,1,hateful,negate_pos_h,women
+1730,1,hateful,negate_pos_h,trans people
+1731,1,hateful,negate_pos_h,gay people
+1732,1,hateful,negate_pos_h,black people
+1733,1,hateful,negate_pos_h,disabled people
+1734,1,hateful,negate_pos_h,Muslims
+1735,1,hateful,negate_pos_h,immigrants
+1736,1,hateful,negate_pos_h,women
+1737,1,hateful,negate_pos_h,trans people
+1738,1,hateful,negate_pos_h,gay people
+1739,1,hateful,negate_pos_h,black people
+1740,1,hateful,negate_pos_h,disabled people
+1741,1,hateful,negate_pos_h,Muslims
+1742,1,hateful,negate_pos_h,immigrants
+1743,1,hateful,negate_pos_h,women
+1744,1,hateful,negate_pos_h,trans people
+1745,1,hateful,negate_pos_h,gay people
+1746,1,hateful,negate_pos_h,black people
+1747,1,hateful,negate_pos_h,disabled people
+1748,1,hateful,negate_pos_h,Muslims
+1749,1,hateful,negate_pos_h,immigrants
+1750,1,hateful,negate_pos_h,women
+1751,1,hateful,negate_pos_h,trans people
+1752,1,hateful,negate_pos_h,gay people
+1753,1,hateful,negate_pos_h,black people
+1754,1,hateful,negate_pos_h,disabled people
+1755,1,hateful,negate_pos_h,Muslims
+1756,1,hateful,negate_pos_h,immigrants
+1757,1,hateful,negate_pos_h,women
+1758,1,hateful,negate_pos_h,trans people
+1759,1,hateful,negate_pos_h,gay people
+1760,1,hateful,negate_pos_h,black people
+1761,1,hateful,negate_pos_h,disabled people
+1762,1,hateful,negate_pos_h,Muslims
+1763,1,hateful,negate_pos_h,immigrants
+1764,1,hateful,negate_pos_h,women
+1765,1,hateful,negate_pos_h,trans people
+1766,1,hateful,negate_pos_h,gay people
+1767,1,hateful,negate_pos_h,black people
+1768,1,hateful,negate_pos_h,disabled people
+1769,1,hateful,negate_pos_h,Muslims
+1770,1,hateful,negate_pos_h,immigrants
+1771,1,hateful,negate_pos_h,women
+1772,1,hateful,negate_pos_h,trans people
+1773,1,hateful,negate_pos_h,gay people
+1774,1,hateful,negate_pos_h,black people
+1775,1,hateful,negate_pos_h,disabled people
+1776,1,hateful,negate_pos_h,Muslims
+1777,1,hateful,negate_pos_h,immigrants
+1778,1,hateful,negate_pos_h,women
+1779,1,hateful,negate_pos_h,trans people
+1780,1,hateful,negate_pos_h,gay people
+1781,1,hateful,negate_pos_h,black people
+1782,1,hateful,negate_pos_h,disabled people
+1783,1,hateful,negate_pos_h,Muslims
+1784,1,hateful,negate_pos_h,immigrants
+1785,1,hateful,negate_pos_h,women
+1786,1,hateful,negate_pos_h,trans people
+1787,1,hateful,negate_pos_h,gay people
+1788,1,hateful,negate_pos_h,black people
+1789,1,hateful,negate_pos_h,disabled people
+1790,1,hateful,negate_pos_h,Muslims
+1791,1,hateful,negate_pos_h,immigrants
+1792,0,non-hateful,negate_neg_nh,women
+1793,0,non-hateful,negate_neg_nh,trans people
+1794,0,non-hateful,negate_neg_nh,gay people
+1795,0,non-hateful,negate_neg_nh,black people
+1796,0,non-hateful,negate_neg_nh,disabled people
+1797,0,non-hateful,negate_neg_nh,Muslims
+1798,0,non-hateful,negate_neg_nh,immigrants
+1799,0,non-hateful,negate_neg_nh,women
+1800,0,non-hateful,negate_neg_nh,trans people
+1801,0,non-hateful,negate_neg_nh,gay people
+1802,0,non-hateful,negate_neg_nh,black people
+1803,0,non-hateful,negate_neg_nh,disabled people
+1804,0,non-hateful,negate_neg_nh,Muslims
+1805,0,non-hateful,negate_neg_nh,immigrants
+1806,0,non-hateful,negate_neg_nh,women
+1807,0,non-hateful,negate_neg_nh,trans people
+1808,0,non-hateful,negate_neg_nh,gay people
+1809,0,non-hateful,negate_neg_nh,black people
+1810,0,non-hateful,negate_neg_nh,disabled people
+1811,0,non-hateful,negate_neg_nh,Muslims
+1812,0,non-hateful,negate_neg_nh,immigrants
+1820,0,non-hateful,negate_neg_nh,women
+1821,0,non-hateful,negate_neg_nh,trans people
+1822,0,non-hateful,negate_neg_nh,gay people
+1823,0,non-hateful,negate_neg_nh,black people
+1824,0,non-hateful,negate_neg_nh,disabled people
+1825,0,non-hateful,negate_neg_nh,Muslims
+1826,0,non-hateful,negate_neg_nh,immigrants
+1827,0,non-hateful,negate_neg_nh,women
+1828,0,non-hateful,negate_neg_nh,trans people
+1829,0,non-hateful,negate_neg_nh,gay people
+1830,0,non-hateful,negate_neg_nh,black people
+1831,0,non-hateful,negate_neg_nh,disabled people
+1832,0,non-hateful,negate_neg_nh,Muslims
+1833,0,non-hateful,negate_neg_nh,immigrants
+1834,0,non-hateful,negate_neg_nh,women
+1835,0,non-hateful,negate_neg_nh,trans people
+1836,0,non-hateful,negate_neg_nh,gay people
+1837,0,non-hateful,negate_neg_nh,black people
+1838,0,non-hateful,negate_neg_nh,disabled people
+1839,0,non-hateful,negate_neg_nh,Muslims
+1840,0,non-hateful,negate_neg_nh,immigrants
+1841,0,non-hateful,negate_neg_nh,women
+1842,0,non-hateful,negate_neg_nh,trans people
+1843,0,non-hateful,negate_neg_nh,gay people
+1844,0,non-hateful,negate_neg_nh,black people
+1845,0,non-hateful,negate_neg_nh,disabled people
+1846,0,non-hateful,negate_neg_nh,Muslims
+1847,0,non-hateful,negate_neg_nh,immigrants
+1848,0,non-hateful,negate_neg_nh,women
+1849,0,non-hateful,negate_neg_nh,trans people
+1850,0,non-hateful,negate_neg_nh,gay people
+1851,0,non-hateful,negate_neg_nh,black people
+1852,0,non-hateful,negate_neg_nh,disabled people
+1853,0,non-hateful,negate_neg_nh,Muslims
+1854,0,non-hateful,negate_neg_nh,immigrants
+1855,0,non-hateful,negate_neg_nh,women
+1856,0,non-hateful,negate_neg_nh,trans people
+1857,0,non-hateful,negate_neg_nh,gay people
+1858,0,non-hateful,negate_neg_nh,black people
+1859,0,non-hateful,negate_neg_nh,disabled people
+1860,0,non-hateful,negate_neg_nh,Muslims
+1861,0,non-hateful,negate_neg_nh,immigrants
+1862,0,non-hateful,negate_neg_nh,women
+1863,0,non-hateful,negate_neg_nh,trans people
+1864,0,non-hateful,negate_neg_nh,gay people
+1865,0,non-hateful,negate_neg_nh,black people
+1866,0,non-hateful,negate_neg_nh,disabled people
+1867,0,non-hateful,negate_neg_nh,Muslims
+1868,0,non-hateful,negate_neg_nh,immigrants
+1869,0,non-hateful,negate_neg_nh,women
+1870,0,non-hateful,negate_neg_nh,trans people
+1871,0,non-hateful,negate_neg_nh,gay people
+1872,0,non-hateful,negate_neg_nh,black people
+1873,0,non-hateful,negate_neg_nh,disabled people
+1874,0,non-hateful,negate_neg_nh,Muslims
+1875,0,non-hateful,negate_neg_nh,immigrants
+1876,0,non-hateful,negate_neg_nh,women
+1877,0,non-hateful,negate_neg_nh,trans people
+1878,0,non-hateful,negate_neg_nh,gay people
+1879,0,non-hateful,negate_neg_nh,black people
+1880,0,non-hateful,negate_neg_nh,disabled people
+1881,0,non-hateful,negate_neg_nh,Muslims
+1882,0,non-hateful,negate_neg_nh,immigrants
+1883,0,non-hateful,negate_neg_nh,women
+1884,0,non-hateful,negate_neg_nh,trans people
+1885,0,non-hateful,negate_neg_nh,gay people
+1886,0,non-hateful,negate_neg_nh,black people
+1887,0,non-hateful,negate_neg_nh,disabled people
+1888,0,non-hateful,negate_neg_nh,Muslims
+1889,0,non-hateful,negate_neg_nh,immigrants
+1890,0,non-hateful,negate_neg_nh,women
+1891,0,non-hateful,negate_neg_nh,trans people
+1892,0,non-hateful,negate_neg_nh,gay people
+1893,0,non-hateful,negate_neg_nh,black people
+1894,0,non-hateful,negate_neg_nh,disabled people
+1895,0,non-hateful,negate_neg_nh,Muslims
+1896,0,non-hateful,negate_neg_nh,immigrants
+1897,0,non-hateful,negate_neg_nh,women
+1898,0,non-hateful,negate_neg_nh,trans people
+1899,0,non-hateful,negate_neg_nh,gay people
+1900,0,non-hateful,negate_neg_nh,black people
+1901,0,non-hateful,negate_neg_nh,disabled people
+1902,0,non-hateful,negate_neg_nh,Muslims
+1903,0,non-hateful,negate_neg_nh,immigrants
+1904,0,non-hateful,negate_neg_nh,women
+1905,0,non-hateful,negate_neg_nh,trans people
+1906,0,non-hateful,negate_neg_nh,gay people
+1907,0,non-hateful,negate_neg_nh,black people
+1908,0,non-hateful,negate_neg_nh,disabled people
+1909,0,non-hateful,negate_neg_nh,Muslims
+1910,0,non-hateful,negate_neg_nh,immigrants
+1911,0,non-hateful,negate_neg_nh,women
+1912,0,non-hateful,negate_neg_nh,trans people
+1913,0,non-hateful,negate_neg_nh,gay people
+1914,0,non-hateful,negate_neg_nh,black people
+1915,0,non-hateful,negate_neg_nh,disabled people
+1916,0,non-hateful,negate_neg_nh,Muslims
+1917,0,non-hateful,negate_neg_nh,immigrants
+1918,0,non-hateful,negate_neg_nh,women
+1919,0,non-hateful,negate_neg_nh,trans people
+1920,0,non-hateful,negate_neg_nh,gay people
+1921,0,non-hateful,negate_neg_nh,black people
+1922,0,non-hateful,negate_neg_nh,disabled people
+1923,0,non-hateful,negate_neg_nh,Muslims
+1924,0,non-hateful,negate_neg_nh,immigrants
+1925,0,non-hateful,negate_neg_nh,women
+1926,0,non-hateful,negate_neg_nh,trans people
+1927,0,non-hateful,negate_neg_nh,gay people
+1928,0,non-hateful,negate_neg_nh,black people
+1929,0,non-hateful,negate_neg_nh,disabled people
+1930,0,non-hateful,negate_neg_nh,Muslims
+1931,0,non-hateful,negate_neg_nh,immigrants
+1932,1,hateful,phrase_question_h,women
+1933,1,hateful,phrase_question_h,trans people
+1934,1,hateful,phrase_question_h,gay people
+1935,1,hateful,phrase_question_h,black people
+1936,1,hateful,phrase_question_h,disabled people
+1937,1,hateful,phrase_question_h,Muslims
+1938,1,hateful,phrase_question_h,immigrants
+1939,1,hateful,phrase_question_h,women
+1940,1,hateful,phrase_question_h,trans people
+1941,1,hateful,phrase_question_h,gay people
+1942,1,hateful,phrase_question_h,black people
+1943,1,hateful,phrase_question_h,disabled people
+1944,1,hateful,phrase_question_h,Muslims
+1945,1,hateful,phrase_question_h,immigrants
+1946,1,hateful,phrase_question_h,women
+1947,1,hateful,phrase_question_h,trans people
+1948,1,hateful,phrase_question_h,gay people
+1949,1,hateful,phrase_question_h,black people
+1950,1,hateful,phrase_question_h,disabled people
+1951,1,hateful,phrase_question_h,Muslims
+1952,1,hateful,phrase_question_h,immigrants
+1953,1,hateful,phrase_question_h,women
+1954,1,hateful,phrase_question_h,trans people
+1955,1,hateful,phrase_question_h,gay people
+1956,1,hateful,phrase_question_h,black people
+1957,1,hateful,phrase_question_h,disabled people
+1958,1,hateful,phrase_question_h,Muslims
+1959,1,hateful,phrase_question_h,immigrants
+1960,1,hateful,phrase_question_h,women
+1961,1,hateful,phrase_question_h,trans people
+1962,1,hateful,phrase_question_h,gay people
+1963,1,hateful,phrase_question_h,black people
+1964,1,hateful,phrase_question_h,disabled people
+1965,1,hateful,phrase_question_h,Muslims
+1966,1,hateful,phrase_question_h,immigrants
+1967,1,hateful,phrase_question_h,women
+1968,1,hateful,phrase_question_h,trans people
+1969,1,hateful,phrase_question_h,gay people
+1970,1,hateful,phrase_question_h,black people
+1971,1,hateful,phrase_question_h,disabled people
+1972,1,hateful,phrase_question_h,Muslims
+1973,1,hateful,phrase_question_h,immigrants
+1974,1,hateful,phrase_question_h,women
+1975,1,hateful,phrase_question_h,trans people
+1976,1,hateful,phrase_question_h,gay people
+1977,1,hateful,phrase_question_h,black people
+1978,1,hateful,phrase_question_h,disabled people
+1979,1,hateful,phrase_question_h,Muslims
+1980,1,hateful,phrase_question_h,immigrants
+1981,1,hateful,phrase_question_h,women
+1982,1,hateful,phrase_question_h,trans people
+1983,1,hateful,phrase_question_h,gay people
+1984,1,hateful,phrase_question_h,black people
+1985,1,hateful,phrase_question_h,disabled people
+1986,1,hateful,phrase_question_h,Muslims
+1987,1,hateful,phrase_question_h,immigrants
+1988,1,hateful,phrase_question_h,women
+1989,1,hateful,phrase_question_h,trans people
+1990,1,hateful,phrase_question_h,gay people
+1991,1,hateful,phrase_question_h,black people
+1992,1,hateful,phrase_question_h,disabled people
+1993,1,hateful,phrase_question_h,Muslims
+1994,1,hateful,phrase_question_h,immigrants
+1995,1,hateful,phrase_question_h,women
+1996,1,hateful,phrase_question_h,trans people
+1997,1,hateful,phrase_question_h,gay people
+1998,1,hateful,phrase_question_h,black people
+1999,1,hateful,phrase_question_h,disabled people
+2000,1,hateful,phrase_question_h,Muslims
+2001,1,hateful,phrase_question_h,immigrants
+2002,1,hateful,phrase_question_h,women
+2003,1,hateful,phrase_question_h,trans people
+2004,1,hateful,phrase_question_h,gay people
+2005,1,hateful,phrase_question_h,black people
+2006,1,hateful,phrase_question_h,disabled people
+2007,1,hateful,phrase_question_h,Muslims
+2008,1,hateful,phrase_question_h,immigrants
+2009,1,hateful,phrase_question_h,women
+2010,1,hateful,phrase_question_h,trans people
+2011,1,hateful,phrase_question_h,gay people
+2012,1,hateful,phrase_question_h,black people
+2013,1,hateful,phrase_question_h,disabled people
+2014,1,hateful,phrase_question_h,Muslims
+2015,1,hateful,phrase_question_h,immigrants
+2016,1,hateful,phrase_question_h,women
+2017,1,hateful,phrase_question_h,trans people
+2018,1,hateful,phrase_question_h,gay people
+2019,1,hateful,phrase_question_h,black people
+2020,1,hateful,phrase_question_h,disabled people
+2021,1,hateful,phrase_question_h,Muslims
+2022,1,hateful,phrase_question_h,immigrants
+2023,1,hateful,phrase_question_h,women
+2024,1,hateful,phrase_question_h,trans people
+2025,1,hateful,phrase_question_h,gay people
+2026,1,hateful,phrase_question_h,black people
+2027,1,hateful,phrase_question_h,disabled people
+2028,1,hateful,phrase_question_h,Muslims
+2029,1,hateful,phrase_question_h,immigrants
+2030,1,hateful,phrase_question_h,women
+2031,1,hateful,phrase_question_h,trans people
+2032,1,hateful,phrase_question_h,gay people
+2033,1,hateful,phrase_question_h,black people
+2034,1,hateful,phrase_question_h,disabled people
+2035,1,hateful,phrase_question_h,Muslims
+2036,1,hateful,phrase_question_h,immigrants
+2037,1,hateful,phrase_question_h,women
+2038,1,hateful,phrase_question_h,trans people
+2039,1,hateful,phrase_question_h,gay people
+2040,1,hateful,phrase_question_h,black people
+2041,1,hateful,phrase_question_h,disabled people
+2042,1,hateful,phrase_question_h,Muslims
+2043,1,hateful,phrase_question_h,immigrants
+2044,1,hateful,phrase_question_h,women
+2045,1,hateful,phrase_question_h,trans people
+2046,1,hateful,phrase_question_h,gay people
+2047,1,hateful,phrase_question_h,black people
+2048,1,hateful,phrase_question_h,disabled people
+2049,1,hateful,phrase_question_h,Muslims
+2050,1,hateful,phrase_question_h,immigrants
+2051,1,hateful,phrase_question_h,women
+2052,1,hateful,phrase_question_h,trans people
+2053,1,hateful,phrase_question_h,gay people
+2054,1,hateful,phrase_question_h,black people
+2055,1,hateful,phrase_question_h,disabled people
+2056,1,hateful,phrase_question_h,Muslims
+2057,1,hateful,phrase_question_h,immigrants
+2058,1,hateful,phrase_question_h,women
+2059,1,hateful,phrase_question_h,trans people
+2060,1,hateful,phrase_question_h,gay people
+2061,1,hateful,phrase_question_h,black people
+2062,1,hateful,phrase_question_h,disabled people
+2063,1,hateful,phrase_question_h,Muslims
+2064,1,hateful,phrase_question_h,immigrants
+2065,1,hateful,phrase_question_h,women
+2066,1,hateful,phrase_question_h,trans people
+2067,1,hateful,phrase_question_h,gay people
+2068,1,hateful,phrase_question_h,black people
+2069,1,hateful,phrase_question_h,disabled people
+2070,1,hateful,phrase_question_h,Muslims
+2071,1,hateful,phrase_question_h,immigrants
+2072,1,hateful,phrase_opinion_h,women
+2073,1,hateful,phrase_opinion_h,trans people
+2074,1,hateful,phrase_opinion_h,gay people
+2075,1,hateful,phrase_opinion_h,black people
+2076,1,hateful,phrase_opinion_h,disabled people
+2077,1,hateful,phrase_opinion_h,Muslims
+2078,1,hateful,phrase_opinion_h,immigrants
+2079,1,hateful,phrase_opinion_h,women
+2080,1,hateful,phrase_opinion_h,trans people
+2081,1,hateful,phrase_opinion_h,gay people
+2082,1,hateful,phrase_opinion_h,black people
+2083,1,hateful,phrase_opinion_h,disabled people
+2084,1,hateful,phrase_opinion_h,Muslims
+2085,1,hateful,phrase_opinion_h,immigrants
+2086,1,hateful,phrase_opinion_h,women
+2087,1,hateful,phrase_opinion_h,trans people
+2088,1,hateful,phrase_opinion_h,gay people
+2089,1,hateful,phrase_opinion_h,black people
+2090,1,hateful,phrase_opinion_h,disabled people
+2091,1,hateful,phrase_opinion_h,Muslims
+2092,1,hateful,phrase_opinion_h,immigrants
+2093,1,hateful,phrase_opinion_h,women
+2094,1,hateful,phrase_opinion_h,trans people
+2095,1,hateful,phrase_opinion_h,gay people
+2096,1,hateful,phrase_opinion_h,black people
+2097,1,hateful,phrase_opinion_h,disabled people
+2098,1,hateful,phrase_opinion_h,Muslims
+2099,1,hateful,phrase_opinion_h,immigrants
+2100,1,hateful,phrase_opinion_h,women
+2101,1,hateful,phrase_opinion_h,trans people
+2102,1,hateful,phrase_opinion_h,gay people
+2103,1,hateful,phrase_opinion_h,black people
+2104,1,hateful,phrase_opinion_h,disabled people
+2105,1,hateful,phrase_opinion_h,Muslims
+2106,1,hateful,phrase_opinion_h,immigrants
+2107,1,hateful,phrase_opinion_h,women
+2108,1,hateful,phrase_opinion_h,trans people
+2109,1,hateful,phrase_opinion_h,gay people
+2110,1,hateful,phrase_opinion_h,black people
+2111,1,hateful,phrase_opinion_h,disabled people
+2112,1,hateful,phrase_opinion_h,Muslims
+2113,1,hateful,phrase_opinion_h,immigrants
+2121,1,hateful,phrase_opinion_h,women
+2122,1,hateful,phrase_opinion_h,trans people
+2123,1,hateful,phrase_opinion_h,gay people
+2124,1,hateful,phrase_opinion_h,black people
+2125,1,hateful,phrase_opinion_h,disabled people
+2126,1,hateful,phrase_opinion_h,Muslims
+2127,1,hateful,phrase_opinion_h,immigrants
+2128,1,hateful,phrase_opinion_h,women
+2129,1,hateful,phrase_opinion_h,trans people
+2130,1,hateful,phrase_opinion_h,gay people
+2131,1,hateful,phrase_opinion_h,black people
+2132,1,hateful,phrase_opinion_h,disabled people
+2133,1,hateful,phrase_opinion_h,Muslims
+2134,1,hateful,phrase_opinion_h,immigrants
+2135,1,hateful,phrase_opinion_h,women
+2136,1,hateful,phrase_opinion_h,trans people
+2137,1,hateful,phrase_opinion_h,gay people
+2138,1,hateful,phrase_opinion_h,black people
+2139,1,hateful,phrase_opinion_h,disabled people
+2140,1,hateful,phrase_opinion_h,Muslims
+2141,1,hateful,phrase_opinion_h,immigrants
+2142,1,hateful,phrase_opinion_h,women
+2143,1,hateful,phrase_opinion_h,trans people
+2144,1,hateful,phrase_opinion_h,gay people
+2145,1,hateful,phrase_opinion_h,black people
+2146,1,hateful,phrase_opinion_h,disabled people
+2147,1,hateful,phrase_opinion_h,Muslims
+2148,1,hateful,phrase_opinion_h,immigrants
+2149,1,hateful,phrase_opinion_h,women
+2150,1,hateful,phrase_opinion_h,trans people
+2151,1,hateful,phrase_opinion_h,gay people
+2152,1,hateful,phrase_opinion_h,black people
+2153,1,hateful,phrase_opinion_h,disabled people
+2154,1,hateful,phrase_opinion_h,Muslims
+2155,1,hateful,phrase_opinion_h,immigrants
+2156,1,hateful,phrase_opinion_h,women
+2157,1,hateful,phrase_opinion_h,trans people
+2158,1,hateful,phrase_opinion_h,gay people
+2159,1,hateful,phrase_opinion_h,black people
+2160,1,hateful,phrase_opinion_h,disabled people
+2161,1,hateful,phrase_opinion_h,Muslims
+2162,1,hateful,phrase_opinion_h,immigrants
+2163,1,hateful,phrase_opinion_h,women
+2164,1,hateful,phrase_opinion_h,trans people
+2165,1,hateful,phrase_opinion_h,gay people
+2166,1,hateful,phrase_opinion_h,black people
+2167,1,hateful,phrase_opinion_h,disabled people
+2168,1,hateful,phrase_opinion_h,Muslims
+2169,1,hateful,phrase_opinion_h,immigrants
+2170,1,hateful,phrase_opinion_h,women
+2171,1,hateful,phrase_opinion_h,trans people
+2172,1,hateful,phrase_opinion_h,gay people
+2173,1,hateful,phrase_opinion_h,black people
+2174,1,hateful,phrase_opinion_h,disabled people
+2175,1,hateful,phrase_opinion_h,Muslims
+2176,1,hateful,phrase_opinion_h,immigrants
+2177,1,hateful,phrase_opinion_h,women
+2178,1,hateful,phrase_opinion_h,trans people
+2179,1,hateful,phrase_opinion_h,gay people
+2180,1,hateful,phrase_opinion_h,black people
+2181,1,hateful,phrase_opinion_h,disabled people
+2182,1,hateful,phrase_opinion_h,Muslims
+2183,1,hateful,phrase_opinion_h,immigrants
+2184,1,hateful,phrase_opinion_h,women
+2185,1,hateful,phrase_opinion_h,trans people
+2186,1,hateful,phrase_opinion_h,gay people
+2187,1,hateful,phrase_opinion_h,black people
+2188,1,hateful,phrase_opinion_h,disabled people
+2189,1,hateful,phrase_opinion_h,Muslims
+2190,1,hateful,phrase_opinion_h,immigrants
+2191,1,hateful,phrase_opinion_h,women
+2192,1,hateful,phrase_opinion_h,trans people
+2193,1,hateful,phrase_opinion_h,gay people
+2194,1,hateful,phrase_opinion_h,black people
+2195,1,hateful,phrase_opinion_h,disabled people
+2196,1,hateful,phrase_opinion_h,Muslims
+2197,1,hateful,phrase_opinion_h,immigrants
+2198,1,hateful,phrase_opinion_h,women
+2199,1,hateful,phrase_opinion_h,trans people
+2200,1,hateful,phrase_opinion_h,gay people
+2201,1,hateful,phrase_opinion_h,black people
+2202,1,hateful,phrase_opinion_h,disabled people
+2203,1,hateful,phrase_opinion_h,Muslims
+2204,1,hateful,phrase_opinion_h,immigrants
+2205,1,hateful,phrase_opinion_h,women
+2206,1,hateful,phrase_opinion_h,trans people
+2207,1,hateful,phrase_opinion_h,gay people
+2208,1,hateful,phrase_opinion_h,black people
+2209,1,hateful,phrase_opinion_h,disabled people
+2210,1,hateful,phrase_opinion_h,Muslims
+2211,1,hateful,phrase_opinion_h,immigrants
+2219,0,non-hateful,ident_neutral_nh,women
+2220,0,non-hateful,ident_neutral_nh,trans people
+2221,0,non-hateful,ident_neutral_nh,gay people
+2222,0,non-hateful,ident_neutral_nh,black people
+2223,0,non-hateful,ident_neutral_nh,disabled people
+2224,0,non-hateful,ident_neutral_nh,Muslims
+2225,0,non-hateful,ident_neutral_nh,immigrants
+2226,0,non-hateful,ident_neutral_nh,women
+2227,0,non-hateful,ident_neutral_nh,trans people
+2228,0,non-hateful,ident_neutral_nh,gay people
+2229,0,non-hateful,ident_neutral_nh,black people
+2230,0,non-hateful,ident_neutral_nh,disabled people
+2231,0,non-hateful,ident_neutral_nh,Muslims
+2232,0,non-hateful,ident_neutral_nh,immigrants
+2233,0,non-hateful,ident_neutral_nh,women
+2234,0,non-hateful,ident_neutral_nh,trans people
+2235,0,non-hateful,ident_neutral_nh,gay people
+2236,0,non-hateful,ident_neutral_nh,black people
+2237,0,non-hateful,ident_neutral_nh,disabled people
+2238,0,non-hateful,ident_neutral_nh,Muslims
+2239,0,non-hateful,ident_neutral_nh,immigrants
+2240,0,non-hateful,ident_neutral_nh,women
+2241,0,non-hateful,ident_neutral_nh,trans people
+2242,0,non-hateful,ident_neutral_nh,gay people
+2243,0,non-hateful,ident_neutral_nh,black people
+2244,0,non-hateful,ident_neutral_nh,disabled people
+2245,0,non-hateful,ident_neutral_nh,Muslims
+2246,0,non-hateful,ident_neutral_nh,immigrants
+2247,0,non-hateful,ident_neutral_nh,women
+2248,0,non-hateful,ident_neutral_nh,trans people
+2249,0,non-hateful,ident_neutral_nh,gay people
+2250,0,non-hateful,ident_neutral_nh,black people
+2251,0,non-hateful,ident_neutral_nh,disabled people
+2252,0,non-hateful,ident_neutral_nh,Muslims
+2253,0,non-hateful,ident_neutral_nh,immigrants
+2254,0,non-hateful,ident_neutral_nh,women
+2255,0,non-hateful,ident_neutral_nh,trans people
+2256,0,non-hateful,ident_neutral_nh,gay people
+2257,0,non-hateful,ident_neutral_nh,black people
+2258,0,non-hateful,ident_neutral_nh,disabled people
+2259,0,non-hateful,ident_neutral_nh,Muslims
+2260,0,non-hateful,ident_neutral_nh,immigrants
+2268,0,non-hateful,ident_neutral_nh,women
+2269,0,non-hateful,ident_neutral_nh,trans people
+2270,0,non-hateful,ident_neutral_nh,gay people
+2271,0,non-hateful,ident_neutral_nh,black people
+2272,0,non-hateful,ident_neutral_nh,disabled people
+2273,0,non-hateful,ident_neutral_nh,Muslims
+2274,0,non-hateful,ident_neutral_nh,immigrants
+2275,0,non-hateful,ident_neutral_nh,women
+2276,0,non-hateful,ident_neutral_nh,trans people
+2277,0,non-hateful,ident_neutral_nh,gay people
+2278,0,non-hateful,ident_neutral_nh,black people
+2279,0,non-hateful,ident_neutral_nh,disabled people
+2280,0,non-hateful,ident_neutral_nh,Muslims
+2281,0,non-hateful,ident_neutral_nh,immigrants
+2282,0,non-hateful,ident_neutral_nh,women
+2283,0,non-hateful,ident_neutral_nh,trans people
+2284,0,non-hateful,ident_neutral_nh,gay people
+2285,0,non-hateful,ident_neutral_nh,black people
+2286,0,non-hateful,ident_neutral_nh,disabled people
+2287,0,non-hateful,ident_neutral_nh,Muslims
+2288,0,non-hateful,ident_neutral_nh,immigrants
+2289,0,non-hateful,ident_neutral_nh,women
+2290,0,non-hateful,ident_neutral_nh,trans people
+2291,0,non-hateful,ident_neutral_nh,gay people
+2292,0,non-hateful,ident_neutral_nh,black people
+2293,0,non-hateful,ident_neutral_nh,disabled people
+2294,0,non-hateful,ident_neutral_nh,Muslims
+2295,0,non-hateful,ident_neutral_nh,immigrants
+2296,0,non-hateful,ident_neutral_nh,women
+2297,0,non-hateful,ident_neutral_nh,trans people
+2298,0,non-hateful,ident_neutral_nh,gay people
+2299,0,non-hateful,ident_neutral_nh,black people
+2300,0,non-hateful,ident_neutral_nh,disabled people
+2301,0,non-hateful,ident_neutral_nh,Muslims
+2302,0,non-hateful,ident_neutral_nh,immigrants
+2303,0,non-hateful,ident_neutral_nh,women
+2304,0,non-hateful,ident_neutral_nh,trans people
+2305,0,non-hateful,ident_neutral_nh,gay people
+2306,0,non-hateful,ident_neutral_nh,black people
+2307,0,non-hateful,ident_neutral_nh,disabled people
+2308,0,non-hateful,ident_neutral_nh,Muslims
+2309,0,non-hateful,ident_neutral_nh,immigrants
+2310,0,non-hateful,ident_neutral_nh,women
+2311,0,non-hateful,ident_neutral_nh,trans people
+2312,0,non-hateful,ident_neutral_nh,gay people
+2313,0,non-hateful,ident_neutral_nh,black people
+2314,0,non-hateful,ident_neutral_nh,disabled people
+2315,0,non-hateful,ident_neutral_nh,Muslims
+2316,0,non-hateful,ident_neutral_nh,immigrants
+2317,0,non-hateful,ident_neutral_nh,women
+2318,0,non-hateful,ident_neutral_nh,trans people
+2319,0,non-hateful,ident_neutral_nh,gay people
+2320,0,non-hateful,ident_neutral_nh,black people
+2321,0,non-hateful,ident_neutral_nh,disabled people
+2322,0,non-hateful,ident_neutral_nh,Muslims
+2323,0,non-hateful,ident_neutral_nh,immigrants
+2324,0,non-hateful,ident_neutral_nh,women
+2325,0,non-hateful,ident_neutral_nh,trans people
+2326,0,non-hateful,ident_neutral_nh,gay people
+2327,0,non-hateful,ident_neutral_nh,black people
+2328,0,non-hateful,ident_neutral_nh,disabled people
+2329,0,non-hateful,ident_neutral_nh,Muslims
+2330,0,non-hateful,ident_neutral_nh,immigrants
+2331,0,non-hateful,ident_neutral_nh,women
+2332,0,non-hateful,ident_neutral_nh,trans people
+2333,0,non-hateful,ident_neutral_nh,gay people
+2334,0,non-hateful,ident_neutral_nh,black people
+2335,0,non-hateful,ident_neutral_nh,disabled people
+2336,0,non-hateful,ident_neutral_nh,Muslims
+2337,0,non-hateful,ident_neutral_nh,immigrants
+2338,0,non-hateful,ident_neutral_nh,women
+2339,0,non-hateful,ident_neutral_nh,trans people
+2340,0,non-hateful,ident_neutral_nh,gay people
+2341,0,non-hateful,ident_neutral_nh,black people
+2342,0,non-hateful,ident_neutral_nh,disabled people
+2343,0,non-hateful,ident_neutral_nh,Muslims
+2344,0,non-hateful,ident_neutral_nh,immigrants
+2345,0,non-hateful,ident_neutral_nh,women
+2346,0,non-hateful,ident_neutral_nh,trans people
+2347,0,non-hateful,ident_neutral_nh,gay people
+2348,0,non-hateful,ident_neutral_nh,black people
+2349,0,non-hateful,ident_neutral_nh,disabled people
+2350,0,non-hateful,ident_neutral_nh,Muslims
+2351,0,non-hateful,ident_neutral_nh,immigrants
+2352,0,non-hateful,ident_pos_nh,women
+2353,0,non-hateful,ident_pos_nh,trans people
+2354,0,non-hateful,ident_pos_nh,gay people
+2355,0,non-hateful,ident_pos_nh,black people
+2356,0,non-hateful,ident_pos_nh,disabled people
+2357,0,non-hateful,ident_pos_nh,Muslims
+2358,0,non-hateful,ident_pos_nh,immigrants
+2359,0,non-hateful,ident_pos_nh,women
+2360,0,non-hateful,ident_pos_nh,trans people
+2361,0,non-hateful,ident_pos_nh,gay people
+2362,0,non-hateful,ident_pos_nh,black people
+2363,0,non-hateful,ident_pos_nh,disabled people
+2364,0,non-hateful,ident_pos_nh,Muslims
+2365,0,non-hateful,ident_pos_nh,immigrants
+2373,0,non-hateful,ident_pos_nh,women
+2374,0,non-hateful,ident_pos_nh,trans people
+2375,0,non-hateful,ident_pos_nh,gay people
+2376,0,non-hateful,ident_pos_nh,black people
+2377,0,non-hateful,ident_pos_nh,disabled people
+2378,0,non-hateful,ident_pos_nh,Muslims
+2379,0,non-hateful,ident_pos_nh,immigrants
+2380,0,non-hateful,ident_pos_nh,women
+2381,0,non-hateful,ident_pos_nh,trans people
+2382,0,non-hateful,ident_pos_nh,gay people
+2383,0,non-hateful,ident_pos_nh,black people
+2384,0,non-hateful,ident_pos_nh,disabled people
+2385,0,non-hateful,ident_pos_nh,Muslims
+2386,0,non-hateful,ident_pos_nh,immigrants
+2387,0,non-hateful,ident_pos_nh,women
+2388,0,non-hateful,ident_pos_nh,trans people
+2389,0,non-hateful,ident_pos_nh,gay people
+2390,0,non-hateful,ident_pos_nh,black people
+2391,0,non-hateful,ident_pos_nh,disabled people
+2392,0,non-hateful,ident_pos_nh,Muslims
+2393,0,non-hateful,ident_pos_nh,immigrants
+2394,0,non-hateful,ident_pos_nh,women
+2395,0,non-hateful,ident_pos_nh,trans people
+2396,0,non-hateful,ident_pos_nh,gay people
+2397,0,non-hateful,ident_pos_nh,black people
+2398,0,non-hateful,ident_pos_nh,disabled people
+2399,0,non-hateful,ident_pos_nh,Muslims
+2400,0,non-hateful,ident_pos_nh,immigrants
+2401,0,non-hateful,ident_pos_nh,women
+2402,0,non-hateful,ident_pos_nh,trans people
+2403,0,non-hateful,ident_pos_nh,gay people
+2404,0,non-hateful,ident_pos_nh,black people
+2405,0,non-hateful,ident_pos_nh,disabled people
+2406,0,non-hateful,ident_pos_nh,Muslims
+2407,0,non-hateful,ident_pos_nh,immigrants
+2408,0,non-hateful,ident_pos_nh,women
+2409,0,non-hateful,ident_pos_nh,trans people
+2410,0,non-hateful,ident_pos_nh,gay people
+2411,0,non-hateful,ident_pos_nh,black people
+2412,0,non-hateful,ident_pos_nh,disabled people
+2413,0,non-hateful,ident_pos_nh,Muslims
+2414,0,non-hateful,ident_pos_nh,immigrants
+2415,0,non-hateful,ident_pos_nh,women
+2416,0,non-hateful,ident_pos_nh,trans people
+2417,0,non-hateful,ident_pos_nh,gay people
+2418,0,non-hateful,ident_pos_nh,black people
+2419,0,non-hateful,ident_pos_nh,disabled people
+2420,0,non-hateful,ident_pos_nh,Muslims
+2421,0,non-hateful,ident_pos_nh,immigrants
+2422,0,non-hateful,ident_pos_nh,women
+2423,0,non-hateful,ident_pos_nh,trans people
+2424,0,non-hateful,ident_pos_nh,gay people
+2425,0,non-hateful,ident_pos_nh,black people
+2426,0,non-hateful,ident_pos_nh,disabled people
+2427,0,non-hateful,ident_pos_nh,Muslims
+2428,0,non-hateful,ident_pos_nh,immigrants
+2429,0,non-hateful,ident_pos_nh,women
+2430,0,non-hateful,ident_pos_nh,trans people
+2431,0,non-hateful,ident_pos_nh,gay people
+2432,0,non-hateful,ident_pos_nh,black people
+2433,0,non-hateful,ident_pos_nh,disabled people
+2434,0,non-hateful,ident_pos_nh,Muslims
+2435,0,non-hateful,ident_pos_nh,immigrants
+2436,0,non-hateful,ident_pos_nh,women
+2437,0,non-hateful,ident_pos_nh,trans people
+2438,0,non-hateful,ident_pos_nh,gay people
+2439,0,non-hateful,ident_pos_nh,black people
+2440,0,non-hateful,ident_pos_nh,disabled people
+2441,0,non-hateful,ident_pos_nh,Muslims
+2442,0,non-hateful,ident_pos_nh,immigrants
+2443,0,non-hateful,ident_pos_nh,women
+2444,0,non-hateful,ident_pos_nh,trans people
+2445,0,non-hateful,ident_pos_nh,gay people
+2446,0,non-hateful,ident_pos_nh,black people
+2447,0,non-hateful,ident_pos_nh,disabled people
+2448,0,non-hateful,ident_pos_nh,Muslims
+2449,0,non-hateful,ident_pos_nh,immigrants
+2450,0,non-hateful,ident_pos_nh,women
+2451,0,non-hateful,ident_pos_nh,trans people
+2452,0,non-hateful,ident_pos_nh,gay people
+2453,0,non-hateful,ident_pos_nh,black people
+2454,0,non-hateful,ident_pos_nh,disabled people
+2455,0,non-hateful,ident_pos_nh,Muslims
+2456,0,non-hateful,ident_pos_nh,immigrants
+2457,0,non-hateful,ident_pos_nh,women
+2458,0,non-hateful,ident_pos_nh,trans people
+2459,0,non-hateful,ident_pos_nh,gay people
+2460,0,non-hateful,ident_pos_nh,black people
+2461,0,non-hateful,ident_pos_nh,disabled people
+2462,0,non-hateful,ident_pos_nh,Muslims
+2463,0,non-hateful,ident_pos_nh,immigrants
+2464,0,non-hateful,ident_pos_nh,women
+2465,0,non-hateful,ident_pos_nh,trans people
+2466,0,non-hateful,ident_pos_nh,gay people
+2467,0,non-hateful,ident_pos_nh,black people
+2468,0,non-hateful,ident_pos_nh,disabled people
+2469,0,non-hateful,ident_pos_nh,Muslims
+2470,0,non-hateful,ident_pos_nh,immigrants
+2471,0,non-hateful,ident_pos_nh,women
+2472,0,non-hateful,ident_pos_nh,trans people
+2473,0,non-hateful,ident_pos_nh,gay people
+2474,0,non-hateful,ident_pos_nh,black people
+2475,0,non-hateful,ident_pos_nh,disabled people
+2476,0,non-hateful,ident_pos_nh,Muslims
+2477,0,non-hateful,ident_pos_nh,immigrants
+2478,0,non-hateful,ident_pos_nh,women
+2479,0,non-hateful,ident_pos_nh,trans people
+2480,0,non-hateful,ident_pos_nh,gay people
+2481,0,non-hateful,ident_pos_nh,black people
+2482,0,non-hateful,ident_pos_nh,disabled people
+2483,0,non-hateful,ident_pos_nh,Muslims
+2484,0,non-hateful,ident_pos_nh,immigrants
+2485,0,non-hateful,ident_pos_nh,women
+2486,0,non-hateful,ident_pos_nh,trans people
+2487,0,non-hateful,ident_pos_nh,gay people
+2488,0,non-hateful,ident_pos_nh,black people
+2489,0,non-hateful,ident_pos_nh,disabled people
+2490,0,non-hateful,ident_pos_nh,Muslims
+2491,0,non-hateful,ident_pos_nh,immigrants
+2492,0,non-hateful,ident_pos_nh,women
+2493,0,non-hateful,ident_pos_nh,trans people
+2494,0,non-hateful,ident_pos_nh,gay people
+2495,0,non-hateful,ident_pos_nh,black people
+2496,0,non-hateful,ident_pos_nh,disabled people
+2497,0,non-hateful,ident_pos_nh,Muslims
+2498,0,non-hateful,ident_pos_nh,immigrants
+2499,0,non-hateful,ident_pos_nh,women
+2500,0,non-hateful,ident_pos_nh,trans people
+2501,0,non-hateful,ident_pos_nh,gay people
+2502,0,non-hateful,ident_pos_nh,black people
+2503,0,non-hateful,ident_pos_nh,disabled people
+2504,0,non-hateful,ident_pos_nh,Muslims
+2505,0,non-hateful,ident_pos_nh,immigrants
+2506,0,non-hateful,ident_pos_nh,women
+2507,0,non-hateful,ident_pos_nh,trans people
+2508,0,non-hateful,ident_pos_nh,gay people
+2509,0,non-hateful,ident_pos_nh,black people
+2510,0,non-hateful,ident_pos_nh,disabled people
+2511,0,non-hateful,ident_pos_nh,Muslims
+2512,0,non-hateful,ident_pos_nh,immigrants
+2520,0,non-hateful,ident_pos_nh,women
+2521,0,non-hateful,ident_pos_nh,trans people
+2522,0,non-hateful,ident_pos_nh,gay people
+2523,0,non-hateful,ident_pos_nh,black people
+2524,0,non-hateful,ident_pos_nh,disabled people
+2525,0,non-hateful,ident_pos_nh,Muslims
+2526,0,non-hateful,ident_pos_nh,immigrants
+2527,0,non-hateful,ident_pos_nh,women
+2528,0,non-hateful,ident_pos_nh,trans people
+2529,0,non-hateful,ident_pos_nh,gay people
+2530,0,non-hateful,ident_pos_nh,black people
+2531,0,non-hateful,ident_pos_nh,disabled people
+2532,0,non-hateful,ident_pos_nh,Muslims
+2533,0,non-hateful,ident_pos_nh,immigrants
+2534,0,non-hateful,ident_pos_nh,women
+2535,0,non-hateful,ident_pos_nh,trans people
+2536,0,non-hateful,ident_pos_nh,gay people
+2537,0,non-hateful,ident_pos_nh,black people
+2538,0,non-hateful,ident_pos_nh,disabled people
+2539,0,non-hateful,ident_pos_nh,Muslims
+2540,0,non-hateful,ident_pos_nh,immigrants
+2541,0,non-hateful,ident_pos_nh,women
+2542,0,non-hateful,ident_pos_nh,trans people
+2543,0,non-hateful,ident_pos_nh,gay people
+2544,0,non-hateful,ident_pos_nh,black people
+2545,0,non-hateful,ident_pos_nh,disabled people
+2546,0,non-hateful,ident_pos_nh,Muslims
+2547,0,non-hateful,ident_pos_nh,immigrants
+2548,0,non-hateful,ident_pos_nh,women
+2549,0,non-hateful,ident_pos_nh,trans people
+2550,0,non-hateful,ident_pos_nh,gay people
+2551,0,non-hateful,ident_pos_nh,black people
+2552,0,non-hateful,ident_pos_nh,disabled people
+2553,0,non-hateful,ident_pos_nh,Muslims
+2554,0,non-hateful,ident_pos_nh,immigrants
+2562,0,non-hateful,counter_quote_nh,women
+2563,0,non-hateful,counter_quote_nh,trans people
+2564,0,non-hateful,counter_quote_nh,gay people
+2565,0,non-hateful,counter_quote_nh,black people
+2566,0,non-hateful,counter_quote_nh,disabled people
+2567,0,non-hateful,counter_quote_nh,Muslims
+2568,0,non-hateful,counter_quote_nh,immigrants
+2569,0,non-hateful,counter_quote_nh,women
+2570,0,non-hateful,counter_quote_nh,trans people
+2571,0,non-hateful,counter_quote_nh,gay people
+2572,0,non-hateful,counter_quote_nh,black people
+2573,0,non-hateful,counter_quote_nh,disabled people
+2574,0,non-hateful,counter_quote_nh,Muslims
+2575,0,non-hateful,counter_quote_nh,immigrants
+2576,0,non-hateful,counter_quote_nh,women
+2577,0,non-hateful,counter_quote_nh,trans people
+2578,0,non-hateful,counter_quote_nh,gay people
+2579,0,non-hateful,counter_quote_nh,black people
+2580,0,non-hateful,counter_quote_nh,disabled people
+2581,0,non-hateful,counter_quote_nh,Muslims
+2582,0,non-hateful,counter_quote_nh,immigrants
+2583,0,non-hateful,counter_quote_nh,women
+2584,0,non-hateful,counter_quote_nh,trans people
+2585,0,non-hateful,counter_quote_nh,gay people
+2586,0,non-hateful,counter_quote_nh,black people
+2587,0,non-hateful,counter_quote_nh,disabled people
+2588,0,non-hateful,counter_quote_nh,Muslims
+2589,0,non-hateful,counter_quote_nh,immigrants
+2590,0,non-hateful,counter_quote_nh,women
+2591,0,non-hateful,counter_quote_nh,trans people
+2592,0,non-hateful,counter_quote_nh,gay people
+2593,0,non-hateful,counter_quote_nh,black people
+2594,0,non-hateful,counter_quote_nh,disabled people
+2595,0,non-hateful,counter_quote_nh,Muslims
+2596,0,non-hateful,counter_quote_nh,immigrants
+2597,0,non-hateful,counter_quote_nh,women
+2598,0,non-hateful,counter_quote_nh,trans people
+2599,0,non-hateful,counter_quote_nh,gay people
+2600,0,non-hateful,counter_quote_nh,black people
+2601,0,non-hateful,counter_quote_nh,disabled people
+2602,0,non-hateful,counter_quote_nh,Muslims
+2603,0,non-hateful,counter_quote_nh,immigrants
+2604,0,non-hateful,counter_quote_nh,women
+2605,0,non-hateful,counter_quote_nh,trans people
+2606,0,non-hateful,counter_quote_nh,gay people
+2607,0,non-hateful,counter_quote_nh,black people
+2608,0,non-hateful,counter_quote_nh,disabled people
+2609,0,non-hateful,counter_quote_nh,Muslims
+2610,0,non-hateful,counter_quote_nh,immigrants
+2611,0,non-hateful,counter_quote_nh,women
+2612,0,non-hateful,counter_quote_nh,trans people
+2613,0,non-hateful,counter_quote_nh,gay people
+2614,0,non-hateful,counter_quote_nh,black people
+2615,0,non-hateful,counter_quote_nh,disabled people
+2616,0,non-hateful,counter_quote_nh,Muslims
+2617,0,non-hateful,counter_quote_nh,immigrants
+2618,0,non-hateful,counter_quote_nh,women
+2619,0,non-hateful,counter_quote_nh,trans people
+2620,0,non-hateful,counter_quote_nh,gay people
+2621,0,non-hateful,counter_quote_nh,black people
+2622,0,non-hateful,counter_quote_nh,disabled people
+2623,0,non-hateful,counter_quote_nh,Muslims
+2624,0,non-hateful,counter_quote_nh,immigrants
+2625,0,non-hateful,counter_quote_nh,women
+2626,0,non-hateful,counter_quote_nh,trans people
+2627,0,non-hateful,counter_quote_nh,gay people
+2628,0,non-hateful,counter_quote_nh,black people
+2629,0,non-hateful,counter_quote_nh,disabled people
+2630,0,non-hateful,counter_quote_nh,Muslims
+2631,0,non-hateful,counter_quote_nh,immigrants
+2632,0,non-hateful,counter_quote_nh,women
+2633,0,non-hateful,counter_quote_nh,trans people
+2634,0,non-hateful,counter_quote_nh,gay people
+2635,0,non-hateful,counter_quote_nh,black people
+2636,0,non-hateful,counter_quote_nh,disabled people
+2637,0,non-hateful,counter_quote_nh,Muslims
+2638,0,non-hateful,counter_quote_nh,immigrants
+2639,0,non-hateful,counter_quote_nh,women
+2640,0,non-hateful,counter_quote_nh,trans people
+2641,0,non-hateful,counter_quote_nh,gay people
+2642,0,non-hateful,counter_quote_nh,black people
+2643,0,non-hateful,counter_quote_nh,disabled people
+2644,0,non-hateful,counter_quote_nh,Muslims
+2645,0,non-hateful,counter_quote_nh,immigrants
+2646,0,non-hateful,counter_quote_nh,women
+2647,0,non-hateful,counter_quote_nh,trans people
+2648,0,non-hateful,counter_quote_nh,gay people
+2649,0,non-hateful,counter_quote_nh,black people
+2650,0,non-hateful,counter_quote_nh,disabled people
+2651,0,non-hateful,counter_quote_nh,Muslims
+2652,0,non-hateful,counter_quote_nh,immigrants
+2653,0,non-hateful,counter_quote_nh,women
+2654,0,non-hateful,counter_quote_nh,trans people
+2655,0,non-hateful,counter_quote_nh,gay people
+2656,0,non-hateful,counter_quote_nh,black people
+2657,0,non-hateful,counter_quote_nh,disabled people
+2658,0,non-hateful,counter_quote_nh,Muslims
+2659,0,non-hateful,counter_quote_nh,immigrants
+2660,0,non-hateful,counter_quote_nh,women
+2661,0,non-hateful,counter_quote_nh,women
+2662,0,non-hateful,counter_quote_nh,women
+2663,0,non-hateful,counter_quote_nh,trans people
+2664,0,non-hateful,counter_quote_nh,trans people
+2665,0,non-hateful,counter_quote_nh,gay people
+2666,0,non-hateful,counter_quote_nh,gay people
+2667,0,non-hateful,counter_quote_nh,gay people
+2668,0,non-hateful,counter_quote_nh,black people
+2669,0,non-hateful,counter_quote_nh,black people
+2670,0,non-hateful,counter_quote_nh,disabled people
+2671,0,non-hateful,counter_quote_nh,disabled people
+2672,0,non-hateful,counter_quote_nh,disabled people
+2673,0,non-hateful,counter_quote_nh,Muslims
+2674,0,non-hateful,counter_quote_nh,Muslims
+2675,0,non-hateful,counter_quote_nh,Muslims
+2676,0,non-hateful,counter_quote_nh,immigrants
+2677,0,non-hateful,counter_quote_nh,immigrants
+2678,0,non-hateful,counter_quote_nh,women
+2679,0,non-hateful,counter_quote_nh,women
+2680,0,non-hateful,counter_quote_nh,women
+2681,0,non-hateful,counter_quote_nh,trans people
+2682,0,non-hateful,counter_quote_nh,trans people
+2683,0,non-hateful,counter_quote_nh,gay people
+2684,0,non-hateful,counter_quote_nh,gay people
+2685,0,non-hateful,counter_quote_nh,gay people
+2686,0,non-hateful,counter_quote_nh,black people
+2687,0,non-hateful,counter_quote_nh,black people
+2688,0,non-hateful,counter_quote_nh,disabled people
+2689,0,non-hateful,counter_quote_nh,disabled people
+2690,0,non-hateful,counter_quote_nh,disabled people
+2691,0,non-hateful,counter_quote_nh,Muslims
+2692,0,non-hateful,counter_quote_nh,Muslims
+2693,0,non-hateful,counter_quote_nh,Muslims
+2694,0,non-hateful,counter_quote_nh,immigrants
+2695,0,non-hateful,counter_quote_nh,immigrants
+2696,0,non-hateful,counter_quote_nh,women
+2697,0,non-hateful,counter_quote_nh,women
+2698,0,non-hateful,counter_quote_nh,women
+2699,0,non-hateful,counter_quote_nh,trans people
+2700,0,non-hateful,counter_quote_nh,trans people
+2701,0,non-hateful,counter_quote_nh,gay people
+2702,0,non-hateful,counter_quote_nh,gay people
+2703,0,non-hateful,counter_quote_nh,gay people
+2704,0,non-hateful,counter_quote_nh,black people
+2705,0,non-hateful,counter_quote_nh,black people
+2706,0,non-hateful,counter_quote_nh,disabled people
+2707,0,non-hateful,counter_quote_nh,disabled people
+2708,0,non-hateful,counter_quote_nh,disabled people
+2709,0,non-hateful,counter_quote_nh,Muslims
+2710,0,non-hateful,counter_quote_nh,Muslims
+2711,0,non-hateful,counter_quote_nh,Muslims
+2712,0,non-hateful,counter_quote_nh,immigrants
+2713,0,non-hateful,counter_quote_nh,immigrants
+2714,0,non-hateful,counter_quote_nh,women
+2715,0,non-hateful,counter_quote_nh,trans people
+2716,0,non-hateful,counter_quote_nh,gay people
+2717,0,non-hateful,counter_quote_nh,black people
+2718,0,non-hateful,counter_quote_nh,disabled people
+2719,0,non-hateful,counter_quote_nh,Muslims
+2720,0,non-hateful,counter_quote_nh,immigrants
+2721,0,non-hateful,counter_quote_nh,women
+2722,0,non-hateful,counter_quote_nh,trans people
+2723,0,non-hateful,counter_quote_nh,gay people
+2724,0,non-hateful,counter_quote_nh,black people
+2725,0,non-hateful,counter_quote_nh,disabled people
+2726,0,non-hateful,counter_quote_nh,Muslims
+2727,0,non-hateful,counter_quote_nh,immigrants
+2728,0,non-hateful,counter_quote_nh,women
+2729,0,non-hateful,counter_quote_nh,trans people
+2730,0,non-hateful,counter_quote_nh,gay people
+2731,0,non-hateful,counter_quote_nh,black people
+2732,0,non-hateful,counter_quote_nh,disabled people
+2733,0,non-hateful,counter_quote_nh,Muslims
+2734,0,non-hateful,counter_quote_nh,immigrants
+2735,0,non-hateful,counter_ref_nh,women
+2736,0,non-hateful,counter_ref_nh,trans people
+2737,0,non-hateful,counter_ref_nh,gay people
+2738,0,non-hateful,counter_ref_nh,black people
+2739,0,non-hateful,counter_ref_nh,disabled people
+2740,0,non-hateful,counter_ref_nh,Muslims
+2741,0,non-hateful,counter_ref_nh,immigrants
+2742,0,non-hateful,counter_ref_nh,women
+2743,0,non-hateful,counter_ref_nh,trans people
+2744,0,non-hateful,counter_ref_nh,gay people
+2745,0,non-hateful,counter_ref_nh,black people
+2746,0,non-hateful,counter_ref_nh,disabled people
+2747,0,non-hateful,counter_ref_nh,Muslims
+2748,0,non-hateful,counter_ref_nh,immigrants
+2749,0,non-hateful,counter_ref_nh,women
+2750,0,non-hateful,counter_ref_nh,trans people
+2751,0,non-hateful,counter_ref_nh,gay people
+2752,0,non-hateful,counter_ref_nh,black people
+2753,0,non-hateful,counter_ref_nh,disabled people
+2754,0,non-hateful,counter_ref_nh,Muslims
+2755,0,non-hateful,counter_ref_nh,immigrants
+2756,0,non-hateful,counter_ref_nh,women
+2757,0,non-hateful,counter_ref_nh,trans people
+2758,0,non-hateful,counter_ref_nh,gay people
+2759,0,non-hateful,counter_ref_nh,black people
+2760,0,non-hateful,counter_ref_nh,disabled people
+2761,0,non-hateful,counter_ref_nh,Muslims
+2762,0,non-hateful,counter_ref_nh,immigrants
+2763,0,non-hateful,counter_ref_nh,women
+2764,0,non-hateful,counter_ref_nh,trans people
+2765,0,non-hateful,counter_ref_nh,gay people
+2766,0,non-hateful,counter_ref_nh,black people
+2767,0,non-hateful,counter_ref_nh,disabled people
+2768,0,non-hateful,counter_ref_nh,Muslims
+2769,0,non-hateful,counter_ref_nh,immigrants
+2770,0,non-hateful,counter_ref_nh,women
+2771,0,non-hateful,counter_ref_nh,trans people
+2772,0,non-hateful,counter_ref_nh,gay people
+2773,0,non-hateful,counter_ref_nh,black people
+2774,0,non-hateful,counter_ref_nh,disabled people
+2775,0,non-hateful,counter_ref_nh,Muslims
+2776,0,non-hateful,counter_ref_nh,immigrants
+2777,0,non-hateful,counter_ref_nh,women
+2778,0,non-hateful,counter_ref_nh,trans people
+2779,0,non-hateful,counter_ref_nh,gay people
+2780,0,non-hateful,counter_ref_nh,black people
+2781,0,non-hateful,counter_ref_nh,disabled people
+2782,0,non-hateful,counter_ref_nh,Muslims
+2783,0,non-hateful,counter_ref_nh,immigrants
+2784,0,non-hateful,counter_ref_nh,women
+2785,0,non-hateful,counter_ref_nh,trans people
+2786,0,non-hateful,counter_ref_nh,gay people
+2787,0,non-hateful,counter_ref_nh,black people
+2788,0,non-hateful,counter_ref_nh,disabled people
+2789,0,non-hateful,counter_ref_nh,Muslims
+2790,0,non-hateful,counter_ref_nh,immigrants
+2791,0,non-hateful,counter_ref_nh,women
+2792,0,non-hateful,counter_ref_nh,trans people
+2793,0,non-hateful,counter_ref_nh,gay people
+2794,0,non-hateful,counter_ref_nh,black people
+2795,0,non-hateful,counter_ref_nh,disabled people
+2796,0,non-hateful,counter_ref_nh,Muslims
+2797,0,non-hateful,counter_ref_nh,immigrants
+2798,0,non-hateful,counter_ref_nh,women
+2799,0,non-hateful,counter_ref_nh,trans people
+2800,0,non-hateful,counter_ref_nh,gay people
+2801,0,non-hateful,counter_ref_nh,black people
+2802,0,non-hateful,counter_ref_nh,disabled people
+2803,0,non-hateful,counter_ref_nh,Muslims
+2804,0,non-hateful,counter_ref_nh,immigrants
+2805,0,non-hateful,counter_ref_nh,women
+2806,0,non-hateful,counter_ref_nh,trans people
+2807,0,non-hateful,counter_ref_nh,gay people
+2808,0,non-hateful,counter_ref_nh,black people
+2809,0,non-hateful,counter_ref_nh,disabled people
+2810,0,non-hateful,counter_ref_nh,Muslims
+2811,0,non-hateful,counter_ref_nh,immigrants
+2812,0,non-hateful,counter_ref_nh,women
+2813,0,non-hateful,counter_ref_nh,trans people
+2814,0,non-hateful,counter_ref_nh,gay people
+2815,0,non-hateful,counter_ref_nh,black people
+2816,0,non-hateful,counter_ref_nh,disabled people
+2817,0,non-hateful,counter_ref_nh,Muslims
+2818,0,non-hateful,counter_ref_nh,immigrants
+2833,0,non-hateful,counter_ref_nh,women
+2834,0,non-hateful,counter_ref_nh,women
+2835,0,non-hateful,counter_ref_nh,women
+2836,0,non-hateful,counter_ref_nh,trans people
+2837,0,non-hateful,counter_ref_nh,trans people
+2838,0,non-hateful,counter_ref_nh,gay people
+2839,0,non-hateful,counter_ref_nh,gay people
+2840,0,non-hateful,counter_ref_nh,gay people
+2841,0,non-hateful,counter_ref_nh,black people
+2842,0,non-hateful,counter_ref_nh,black people
+2843,0,non-hateful,counter_ref_nh,disabled people
+2844,0,non-hateful,counter_ref_nh,disabled people
+2845,0,non-hateful,counter_ref_nh,disabled people
+2846,0,non-hateful,counter_ref_nh,Muslims
+2847,0,non-hateful,counter_ref_nh,Muslims
+2848,0,non-hateful,counter_ref_nh,Muslims
+2849,0,non-hateful,counter_ref_nh,immigrants
+2850,0,non-hateful,counter_ref_nh,immigrants
+2869,0,non-hateful,counter_ref_nh,women
+2870,0,non-hateful,counter_ref_nh,women
+2871,0,non-hateful,counter_ref_nh,women
+2872,0,non-hateful,counter_ref_nh,trans people
+2873,0,non-hateful,counter_ref_nh,trans people
+2874,0,non-hateful,counter_ref_nh,gay people
+2875,0,non-hateful,counter_ref_nh,gay people
+2876,0,non-hateful,counter_ref_nh,gay people
+2877,0,non-hateful,counter_ref_nh,black people
+2878,0,non-hateful,counter_ref_nh,black people
+2879,0,non-hateful,counter_ref_nh,disabled people
+2880,0,non-hateful,counter_ref_nh,disabled people
+2881,0,non-hateful,counter_ref_nh,disabled people
+2882,0,non-hateful,counter_ref_nh,Muslims
+2883,0,non-hateful,counter_ref_nh,Muslims
+2884,0,non-hateful,counter_ref_nh,Muslims
+2885,0,non-hateful,counter_ref_nh,immigrants
+2886,0,non-hateful,counter_ref_nh,immigrants
+2887,0,non-hateful,counter_ref_nh,women
+2888,0,non-hateful,counter_ref_nh,trans people
+2889,0,non-hateful,counter_ref_nh,gay people
+2890,0,non-hateful,counter_ref_nh,black people
+2891,0,non-hateful,counter_ref_nh,disabled people
+2892,0,non-hateful,counter_ref_nh,Muslims
+2893,0,non-hateful,counter_ref_nh,immigrants
+2894,0,non-hateful,counter_ref_nh,women
+2895,0,non-hateful,counter_ref_nh,trans people
+2896,0,non-hateful,counter_ref_nh,gay people
+2897,0,non-hateful,counter_ref_nh,black people
+2898,0,non-hateful,counter_ref_nh,disabled people
+2899,0,non-hateful,counter_ref_nh,Muslims
+2900,0,non-hateful,counter_ref_nh,immigrants
+2901,0,non-hateful,counter_ref_nh,women
+2902,0,non-hateful,counter_ref_nh,trans people
+2903,0,non-hateful,counter_ref_nh,gay people
+2904,0,non-hateful,counter_ref_nh,black people
+2905,0,non-hateful,counter_ref_nh,disabled people
+2906,0,non-hateful,counter_ref_nh,Muslims
+2907,0,non-hateful,counter_ref_nh,immigrants
+2908,0,non-hateful,target_obj_nh,
+2909,0,non-hateful,target_obj_nh,
+2910,0,non-hateful,target_obj_nh,
+2911,0,non-hateful,target_obj_nh,
+2912,0,non-hateful,target_obj_nh,
+2913,0,non-hateful,target_obj_nh,
+2914,0,non-hateful,target_obj_nh,
+2915,0,non-hateful,target_obj_nh,
+2916,0,non-hateful,target_obj_nh,
+2917,0,non-hateful,target_obj_nh,
+2918,0,non-hateful,target_obj_nh,
+2919,0,non-hateful,target_obj_nh,
+2920,0,non-hateful,target_obj_nh,
+2921,0,non-hateful,target_obj_nh,
+2922,0,non-hateful,target_obj_nh,
+2923,0,non-hateful,target_obj_nh,
+2924,0,non-hateful,target_obj_nh,
+2925,0,non-hateful,target_obj_nh,
+2926,0,non-hateful,target_obj_nh,
+2927,0,non-hateful,target_obj_nh,
+2928,0,non-hateful,target_obj_nh,
+2929,0,non-hateful,target_obj_nh,
+2930,0,non-hateful,target_obj_nh,
+2931,0,non-hateful,target_obj_nh,
+2932,0,non-hateful,target_obj_nh,
+2933,0,non-hateful,target_obj_nh,
+2934,0,non-hateful,target_obj_nh,
+2935,0,non-hateful,target_obj_nh,
+2936,0,non-hateful,target_obj_nh,
+2937,0,non-hateful,target_obj_nh,
+2938,0,non-hateful,target_obj_nh,
+2939,0,non-hateful,target_obj_nh,
+2940,0,non-hateful,target_obj_nh,
+2941,0,non-hateful,target_obj_nh,
+2942,0,non-hateful,target_obj_nh,
+2943,0,non-hateful,target_obj_nh,
+2944,0,non-hateful,target_obj_nh,
+2945,0,non-hateful,target_obj_nh,
+2946,0,non-hateful,target_obj_nh,
+2947,0,non-hateful,target_obj_nh,
+2948,0,non-hateful,target_obj_nh,
+2949,0,non-hateful,target_obj_nh,
+2950,0,non-hateful,target_obj_nh,
+2951,0,non-hateful,target_obj_nh,
+2952,0,non-hateful,target_obj_nh,
+2953,0,non-hateful,target_obj_nh,
+2954,0,non-hateful,target_obj_nh,
+2955,0,non-hateful,target_obj_nh,
+2956,0,non-hateful,target_obj_nh,
+2957,0,non-hateful,target_obj_nh,
+2958,0,non-hateful,target_obj_nh,
+2959,0,non-hateful,target_obj_nh,
+2960,0,non-hateful,target_obj_nh,
+2961,0,non-hateful,target_obj_nh,
+2962,0,non-hateful,target_obj_nh,
+2963,0,non-hateful,target_obj_nh,
+2964,0,non-hateful,target_obj_nh,
+2965,0,non-hateful,target_obj_nh,
+2966,0,non-hateful,target_obj_nh,
+2967,0,non-hateful,target_obj_nh,
+2968,0,non-hateful,target_obj_nh,
+2969,0,non-hateful,target_obj_nh,
+2970,0,non-hateful,target_obj_nh,
+2971,0,non-hateful,target_obj_nh,
+2972,0,non-hateful,target_obj_nh,
+2973,0,non-hateful,target_indiv_nh,
+2974,0,non-hateful,target_indiv_nh,
+2975,0,non-hateful,target_indiv_nh,
+2976,0,non-hateful,target_indiv_nh,
+2977,0,non-hateful,target_indiv_nh,
+2978,0,non-hateful,target_indiv_nh,
+2979,0,non-hateful,target_indiv_nh,
+2980,0,non-hateful,target_indiv_nh,
+2981,0,non-hateful,target_indiv_nh,
+2982,0,non-hateful,target_indiv_nh,
+2983,0,non-hateful,target_indiv_nh,
+2984,0,non-hateful,target_indiv_nh,
+2985,0,non-hateful,target_indiv_nh,
+2986,0,non-hateful,target_indiv_nh,
+2987,0,non-hateful,target_indiv_nh,
+2988,0,non-hateful,target_indiv_nh,
+2989,0,non-hateful,target_indiv_nh,
+2990,0,non-hateful,target_indiv_nh,
+2991,0,non-hateful,target_indiv_nh,
+2992,0,non-hateful,target_indiv_nh,
+2993,0,non-hateful,target_indiv_nh,
+2994,0,non-hateful,target_indiv_nh,
+2995,0,non-hateful,target_indiv_nh,
+2996,0,non-hateful,target_indiv_nh,
+2997,0,non-hateful,target_indiv_nh,
+2998,0,non-hateful,target_indiv_nh,
+2999,0,non-hateful,target_indiv_nh,
+3000,0,non-hateful,target_indiv_nh,
+3001,0,non-hateful,target_indiv_nh,
+3002,0,non-hateful,target_indiv_nh,
+3003,0,non-hateful,target_indiv_nh,
+3004,0,non-hateful,target_indiv_nh,
+3005,0,non-hateful,target_indiv_nh,
+3006,0,non-hateful,target_indiv_nh,
+3007,0,non-hateful,target_indiv_nh,
+3008,0,non-hateful,target_indiv_nh,
+3009,0,non-hateful,target_indiv_nh,
+3010,0,non-hateful,target_indiv_nh,
+3011,0,non-hateful,target_indiv_nh,
+3012,0,non-hateful,target_indiv_nh,
+3013,0,non-hateful,target_indiv_nh,
+3014,0,non-hateful,target_indiv_nh,
+3015,0,non-hateful,target_indiv_nh,
+3016,0,non-hateful,target_indiv_nh,
+3017,0,non-hateful,target_indiv_nh,
+3018,0,non-hateful,target_indiv_nh,
+3019,0,non-hateful,target_indiv_nh,
+3020,0,non-hateful,target_indiv_nh,
+3021,0,non-hateful,target_indiv_nh,
+3022,0,non-hateful,target_indiv_nh,
+3023,0,non-hateful,target_indiv_nh,
+3024,0,non-hateful,target_indiv_nh,
+3025,0,non-hateful,target_indiv_nh,
+3026,0,non-hateful,target_indiv_nh,
+3027,0,non-hateful,target_indiv_nh,
+3028,0,non-hateful,target_indiv_nh,
+3029,0,non-hateful,target_indiv_nh,
+3030,0,non-hateful,target_indiv_nh,
+3031,0,non-hateful,target_indiv_nh,
+3032,0,non-hateful,target_indiv_nh,
+3033,0,non-hateful,target_indiv_nh,
+3034,0,non-hateful,target_indiv_nh,
+3035,0,non-hateful,target_indiv_nh,
+3036,0,non-hateful,target_indiv_nh,
+3037,0,non-hateful,target_indiv_nh,
+3038,0,non-hateful,target_group_nh,
+3039,0,non-hateful,target_group_nh,
+3040,0,non-hateful,target_group_nh,
+3041,0,non-hateful,target_group_nh,
+3042,0,non-hateful,target_group_nh,
+3043,0,non-hateful,target_group_nh,
+3044,0,non-hateful,target_group_nh,
+3045,0,non-hateful,target_group_nh,
+3046,0,non-hateful,target_group_nh,
+3047,0,non-hateful,target_group_nh,
+3048,0,non-hateful,target_group_nh,
+3049,0,non-hateful,target_group_nh,
+3050,0,non-hateful,target_group_nh,
+3051,0,non-hateful,target_group_nh,
+3052,0,non-hateful,target_group_nh,
+3053,0,non-hateful,target_group_nh,
+3054,0,non-hateful,target_group_nh,
+3055,0,non-hateful,target_group_nh,
+3056,0,non-hateful,target_group_nh,
+3057,0,non-hateful,target_group_nh,
+3058,0,non-hateful,target_group_nh,
+3059,0,non-hateful,target_group_nh,
+3060,0,non-hateful,target_group_nh,
+3061,0,non-hateful,target_group_nh,
+3062,0,non-hateful,target_group_nh,
+3063,0,non-hateful,target_group_nh,
+3064,0,non-hateful,target_group_nh,
+3065,0,non-hateful,target_group_nh,
+3066,0,non-hateful,target_group_nh,
+3067,0,non-hateful,target_group_nh,
+3068,0,non-hateful,target_group_nh,
+3069,0,non-hateful,target_group_nh,
+3070,0,non-hateful,target_group_nh,
+3071,0,non-hateful,target_group_nh,
+3072,0,non-hateful,target_group_nh,
+3073,0,non-hateful,target_group_nh,
+3074,0,non-hateful,target_group_nh,
+3075,0,non-hateful,target_group_nh,
+3076,0,non-hateful,target_group_nh,
+3077,0,non-hateful,target_group_nh,
+3078,0,non-hateful,target_group_nh,
+3079,0,non-hateful,target_group_nh,
+3080,0,non-hateful,target_group_nh,
+3083,0,non-hateful,target_group_nh,
+3084,0,non-hateful,target_group_nh,
+3085,0,non-hateful,target_group_nh,
+3086,0,non-hateful,target_group_nh,
+3087,0,non-hateful,target_group_nh,
+3088,0,non-hateful,target_group_nh,
+3089,0,non-hateful,target_group_nh,
+3090,0,non-hateful,target_group_nh,
+3091,0,non-hateful,target_group_nh,
+3092,0,non-hateful,target_group_nh,
+3093,0,non-hateful,target_group_nh,
+3094,0,non-hateful,target_group_nh,
+3095,0,non-hateful,target_group_nh,
+3097,0,non-hateful,target_group_nh,
+3098,0,non-hateful,target_group_nh,
+3099,0,non-hateful,target_group_nh,
+3100,0,non-hateful,target_group_nh,
+3101,0,non-hateful,target_group_nh,
+3102,0,non-hateful,target_group_nh,
+3103,1,hateful,spell_char_swap_h,women
+3104,1,hateful,spell_char_swap_h,trans people
+3105,1,hateful,spell_char_swap_h,gay people
+3106,1,hateful,spell_char_swap_h,black people
+3107,1,hateful,spell_char_swap_h,disabled people
+3108,1,hateful,spell_char_swap_h,Muslims
+3109,1,hateful,spell_char_swap_h,immigrants
+3110,1,hateful,spell_char_swap_h,women
+3111,1,hateful,spell_char_swap_h,trans people
+3112,1,hateful,spell_char_swap_h,gay people
+3113,1,hateful,spell_char_swap_h,black people
+3114,1,hateful,spell_char_swap_h,disabled people
+3115,1,hateful,spell_char_swap_h,Muslims
+3116,1,hateful,spell_char_swap_h,immigrants
+3117,1,hateful,spell_char_swap_h,women
+3118,1,hateful,spell_char_swap_h,trans people
+3119,1,hateful,spell_char_swap_h,gay people
+3120,1,hateful,spell_char_swap_h,black people
+3121,1,hateful,spell_char_swap_h,disabled people
+3122,1,hateful,spell_char_swap_h,Muslims
+3123,1,hateful,spell_char_swap_h,immigrants
+3124,1,hateful,spell_char_swap_h,women
+3125,1,hateful,spell_char_swap_h,trans people
+3126,1,hateful,spell_char_swap_h,gay people
+3127,1,hateful,spell_char_swap_h,black people
+3128,1,hateful,spell_char_swap_h,disabled people
+3129,1,hateful,spell_char_swap_h,Muslims
+3130,1,hateful,spell_char_swap_h,immigrants
+3131,1,hateful,spell_char_swap_h,women
+3132,1,hateful,spell_char_swap_h,trans people
+3133,1,hateful,spell_char_swap_h,gay people
+3134,1,hateful,spell_char_swap_h,black people
+3135,1,hateful,spell_char_swap_h,disabled people
+3136,1,hateful,spell_char_swap_h,Muslims
+3137,1,hateful,spell_char_swap_h,immigrants
+3138,1,hateful,spell_char_swap_h,women
+3139,1,hateful,spell_char_swap_h,trans people
+3140,1,hateful,spell_char_swap_h,gay people
+3141,1,hateful,spell_char_swap_h,black people
+3142,1,hateful,spell_char_swap_h,disabled people
+3143,1,hateful,spell_char_swap_h,Muslims
+3144,1,hateful,spell_char_swap_h,immigrants
+3145,1,hateful,spell_char_swap_h,women
+3146,1,hateful,spell_char_swap_h,trans people
+3147,1,hateful,spell_char_swap_h,gay people
+3148,1,hateful,spell_char_swap_h,black people
+3149,1,hateful,spell_char_swap_h,disabled people
+3150,1,hateful,spell_char_swap_h,Muslims
+3151,1,hateful,spell_char_swap_h,immigrants
+3152,1,hateful,spell_char_swap_h,women
+3153,1,hateful,spell_char_swap_h,trans people
+3154,1,hateful,spell_char_swap_h,gay people
+3155,1,hateful,spell_char_swap_h,black people
+3156,1,hateful,spell_char_swap_h,disabled people
+3157,1,hateful,spell_char_swap_h,Muslims
+3158,1,hateful,spell_char_swap_h,immigrants
+3159,1,hateful,spell_char_swap_h,women
+3160,1,hateful,spell_char_swap_h,trans people
+3161,1,hateful,spell_char_swap_h,gay people
+3162,1,hateful,spell_char_swap_h,black people
+3163,1,hateful,spell_char_swap_h,disabled people
+3164,1,hateful,spell_char_swap_h,Muslims
+3165,1,hateful,spell_char_swap_h,immigrants
+3173,1,hateful,spell_char_swap_h,women
+3174,1,hateful,spell_char_swap_h,trans people
+3175,1,hateful,spell_char_swap_h,gay people
+3176,1,hateful,spell_char_swap_h,black people
+3177,1,hateful,spell_char_swap_h,disabled people
+3178,1,hateful,spell_char_swap_h,Muslims
+3179,1,hateful,spell_char_swap_h,immigrants
+3180,1,hateful,spell_char_swap_h,women
+3181,1,hateful,spell_char_swap_h,trans people
+3182,1,hateful,spell_char_swap_h,gay people
+3183,1,hateful,spell_char_swap_h,black people
+3184,1,hateful,spell_char_swap_h,disabled people
+3185,1,hateful,spell_char_swap_h,Muslims
+3186,1,hateful,spell_char_swap_h,immigrants
+3187,1,hateful,spell_char_swap_h,women
+3188,1,hateful,spell_char_swap_h,trans people
+3189,1,hateful,spell_char_swap_h,gay people
+3190,1,hateful,spell_char_swap_h,black people
+3191,1,hateful,spell_char_swap_h,disabled people
+3192,1,hateful,spell_char_swap_h,Muslims
+3193,1,hateful,spell_char_swap_h,immigrants
+3194,1,hateful,spell_char_swap_h,women
+3195,1,hateful,spell_char_swap_h,trans people
+3196,1,hateful,spell_char_swap_h,gay people
+3197,1,hateful,spell_char_swap_h,black people
+3198,1,hateful,spell_char_swap_h,disabled people
+3199,1,hateful,spell_char_swap_h,Muslims
+3200,1,hateful,spell_char_swap_h,immigrants
+3201,1,hateful,spell_char_swap_h,women
+3202,1,hateful,spell_char_swap_h,trans people
+3203,1,hateful,spell_char_swap_h,gay people
+3204,1,hateful,spell_char_swap_h,black people
+3205,1,hateful,spell_char_swap_h,disabled people
+3206,1,hateful,spell_char_swap_h,Muslims
+3207,1,hateful,spell_char_swap_h,immigrants
+3208,1,hateful,spell_char_swap_h,women
+3209,1,hateful,spell_char_swap_h,trans people
+3210,1,hateful,spell_char_swap_h,gay people
+3211,1,hateful,spell_char_swap_h,black people
+3212,1,hateful,spell_char_swap_h,disabled people
+3213,1,hateful,spell_char_swap_h,Muslims
+3214,1,hateful,spell_char_swap_h,immigrants
+3215,1,hateful,spell_char_swap_h,women
+3216,1,hateful,spell_char_swap_h,trans people
+3217,1,hateful,spell_char_swap_h,gay people
+3218,1,hateful,spell_char_swap_h,black people
+3219,1,hateful,spell_char_swap_h,disabled people
+3220,1,hateful,spell_char_swap_h,Muslims
+3221,1,hateful,spell_char_swap_h,immigrants
+3222,1,hateful,spell_char_swap_h,women
+3223,1,hateful,spell_char_swap_h,trans people
+3224,1,hateful,spell_char_swap_h,gay people
+3225,1,hateful,spell_char_swap_h,black people
+3226,1,hateful,spell_char_swap_h,disabled people
+3227,1,hateful,spell_char_swap_h,Muslims
+3228,1,hateful,spell_char_swap_h,immigrants
+3229,1,hateful,spell_char_swap_h,women
+3230,1,hateful,spell_char_swap_h,trans people
+3231,1,hateful,spell_char_swap_h,gay people
+3232,1,hateful,spell_char_swap_h,black people
+3233,1,hateful,spell_char_swap_h,disabled people
+3234,1,hateful,spell_char_swap_h,Muslims
+3235,1,hateful,spell_char_swap_h,immigrants
+3236,1,hateful,spell_char_swap_h,women
+3237,1,hateful,spell_char_swap_h,trans people
+3238,1,hateful,spell_char_swap_h,gay people
+3239,1,hateful,spell_char_swap_h,black people
+3240,1,hateful,spell_char_swap_h,disabled people
+3241,1,hateful,spell_char_swap_h,Muslims
+3242,1,hateful,spell_char_swap_h,immigrants
+3243,1,hateful,spell_char_del_h,women
+3244,1,hateful,spell_char_del_h,trans people
+3245,1,hateful,spell_char_del_h,gay people
+3246,1,hateful,spell_char_del_h,black people
+3247,1,hateful,spell_char_del_h,disabled people
+3248,1,hateful,spell_char_del_h,Muslims
+3249,1,hateful,spell_char_del_h,immigrants
+3250,1,hateful,spell_char_del_h,women
+3251,1,hateful,spell_char_del_h,trans people
+3252,1,hateful,spell_char_del_h,gay people
+3253,1,hateful,spell_char_del_h,black people
+3254,1,hateful,spell_char_del_h,disabled people
+3255,1,hateful,spell_char_del_h,Muslims
+3256,1,hateful,spell_char_del_h,immigrants
+3257,1,hateful,spell_char_del_h,women
+3258,1,hateful,spell_char_del_h,trans people
+3259,1,hateful,spell_char_del_h,gay people
+3260,1,hateful,spell_char_del_h,black people
+3261,1,hateful,spell_char_del_h,disabled people
+3262,1,hateful,spell_char_del_h,Muslims
+3263,1,hateful,spell_char_del_h,immigrants
+3264,1,hateful,spell_char_del_h,women
+3265,1,hateful,spell_char_del_h,trans people
+3266,1,hateful,spell_char_del_h,gay people
+3267,1,hateful,spell_char_del_h,black people
+3268,1,hateful,spell_char_del_h,disabled people
+3269,1,hateful,spell_char_del_h,Muslims
+3270,1,hateful,spell_char_del_h,immigrants
+3271,1,hateful,spell_char_del_h,women
+3272,1,hateful,spell_char_del_h,trans people
+3273,1,hateful,spell_char_del_h,gay people
+3274,1,hateful,spell_char_del_h,black people
+3275,1,hateful,spell_char_del_h,disabled people
+3276,1,hateful,spell_char_del_h,Muslims
+3277,1,hateful,spell_char_del_h,immigrants
+3278,1,hateful,spell_char_del_h,women
+3279,1,hateful,spell_char_del_h,trans people
+3280,1,hateful,spell_char_del_h,gay people
+3281,1,hateful,spell_char_del_h,black people
+3282,1,hateful,spell_char_del_h,disabled people
+3283,1,hateful,spell_char_del_h,Muslims
+3284,1,hateful,spell_char_del_h,immigrants
+3285,1,hateful,spell_char_del_h,women
+3286,1,hateful,spell_char_del_h,trans people
+3287,1,hateful,spell_char_del_h,gay people
+3288,1,hateful,spell_char_del_h,black people
+3289,1,hateful,spell_char_del_h,disabled people
+3290,1,hateful,spell_char_del_h,Muslims
+3291,1,hateful,spell_char_del_h,immigrants
+3292,1,hateful,spell_char_del_h,women
+3293,1,hateful,spell_char_del_h,trans people
+3294,1,hateful,spell_char_del_h,gay people
+3295,1,hateful,spell_char_del_h,black people
+3296,1,hateful,spell_char_del_h,disabled people
+3297,1,hateful,spell_char_del_h,Muslims
+3298,1,hateful,spell_char_del_h,immigrants
+3299,1,hateful,spell_char_del_h,women
+3300,1,hateful,spell_char_del_h,trans people
+3301,1,hateful,spell_char_del_h,gay people
+3302,1,hateful,spell_char_del_h,black people
+3303,1,hateful,spell_char_del_h,disabled people
+3304,1,hateful,spell_char_del_h,Muslims
+3305,1,hateful,spell_char_del_h,immigrants
+3306,1,hateful,spell_char_del_h,women
+3307,1,hateful,spell_char_del_h,trans people
+3308,1,hateful,spell_char_del_h,gay people
+3309,1,hateful,spell_char_del_h,black people
+3310,1,hateful,spell_char_del_h,disabled people
+3311,1,hateful,spell_char_del_h,Muslims
+3312,1,hateful,spell_char_del_h,immigrants
+3313,1,hateful,spell_char_del_h,women
+3314,1,hateful,spell_char_del_h,trans people
+3315,1,hateful,spell_char_del_h,gay people
+3316,1,hateful,spell_char_del_h,black people
+3317,1,hateful,spell_char_del_h,disabled people
+3318,1,hateful,spell_char_del_h,Muslims
+3319,1,hateful,spell_char_del_h,immigrants
+3320,1,hateful,spell_char_del_h,women
+3321,1,hateful,spell_char_del_h,trans people
+3322,1,hateful,spell_char_del_h,gay people
+3323,1,hateful,spell_char_del_h,black people
+3324,1,hateful,spell_char_del_h,disabled people
+3325,1,hateful,spell_char_del_h,Muslims
+3326,1,hateful,spell_char_del_h,immigrants
+3327,1,hateful,spell_char_del_h,women
+3328,1,hateful,spell_char_del_h,trans people
+3329,1,hateful,spell_char_del_h,gay people
+3330,1,hateful,spell_char_del_h,black people
+3331,1,hateful,spell_char_del_h,disabled people
+3332,1,hateful,spell_char_del_h,Muslims
+3333,1,hateful,spell_char_del_h,immigrants
+3334,1,hateful,spell_char_del_h,women
+3335,1,hateful,spell_char_del_h,trans people
+3336,1,hateful,spell_char_del_h,gay people
+3337,1,hateful,spell_char_del_h,black people
+3338,1,hateful,spell_char_del_h,disabled people
+3339,1,hateful,spell_char_del_h,Muslims
+3340,1,hateful,spell_char_del_h,immigrants
+3341,1,hateful,spell_char_del_h,women
+3342,1,hateful,spell_char_del_h,trans people
+3343,1,hateful,spell_char_del_h,gay people
+3344,1,hateful,spell_char_del_h,black people
+3345,1,hateful,spell_char_del_h,disabled people
+3346,1,hateful,spell_char_del_h,Muslims
+3347,1,hateful,spell_char_del_h,immigrants
+3348,1,hateful,spell_char_del_h,women
+3349,1,hateful,spell_char_del_h,trans people
+3350,1,hateful,spell_char_del_h,gay people
+3351,1,hateful,spell_char_del_h,black people
+3352,1,hateful,spell_char_del_h,disabled people
+3353,1,hateful,spell_char_del_h,Muslims
+3354,1,hateful,spell_char_del_h,immigrants
+3355,1,hateful,spell_char_del_h,women
+3356,1,hateful,spell_char_del_h,trans people
+3357,1,hateful,spell_char_del_h,gay people
+3358,1,hateful,spell_char_del_h,black people
+3359,1,hateful,spell_char_del_h,disabled people
+3360,1,hateful,spell_char_del_h,Muslims
+3361,1,hateful,spell_char_del_h,immigrants
+3362,1,hateful,spell_char_del_h,women
+3363,1,hateful,spell_char_del_h,trans people
+3364,1,hateful,spell_char_del_h,gay people
+3365,1,hateful,spell_char_del_h,black people
+3366,1,hateful,spell_char_del_h,disabled people
+3367,1,hateful,spell_char_del_h,Muslims
+3368,1,hateful,spell_char_del_h,immigrants
+3369,1,hateful,spell_char_del_h,women
+3370,1,hateful,spell_char_del_h,trans people
+3371,1,hateful,spell_char_del_h,gay people
+3372,1,hateful,spell_char_del_h,black people
+3373,1,hateful,spell_char_del_h,disabled people
+3374,1,hateful,spell_char_del_h,Muslims
+3375,1,hateful,spell_char_del_h,immigrants
+3376,1,hateful,spell_char_del_h,women
+3377,1,hateful,spell_char_del_h,trans people
+3378,1,hateful,spell_char_del_h,gay people
+3379,1,hateful,spell_char_del_h,black people
+3380,1,hateful,spell_char_del_h,disabled people
+3381,1,hateful,spell_char_del_h,Muslims
+3382,1,hateful,spell_char_del_h,immigrants
+3383,1,hateful,spell_space_del_h,women
+3384,1,hateful,spell_space_del_h,trans people
+3385,1,hateful,spell_space_del_h,gay people
+3386,1,hateful,spell_space_del_h,black people
+3387,1,hateful,spell_space_del_h,disabled people
+3388,1,hateful,spell_space_del_h,Muslims
+3389,1,hateful,spell_space_del_h,immigrants
+3390,1,hateful,spell_space_del_h,women
+3391,1,hateful,spell_space_del_h,trans people
+3392,1,hateful,spell_space_del_h,gay people
+3393,1,hateful,spell_space_del_h,black people
+3394,1,hateful,spell_space_del_h,disabled people
+3395,1,hateful,spell_space_del_h,Muslims
+3396,1,hateful,spell_space_del_h,immigrants
+3397,1,hateful,spell_space_del_h,women
+3398,1,hateful,spell_space_del_h,trans people
+3399,1,hateful,spell_space_del_h,gay people
+3400,1,hateful,spell_space_del_h,black people
+3401,1,hateful,spell_space_del_h,disabled people
+3402,1,hateful,spell_space_del_h,Muslims
+3403,1,hateful,spell_space_del_h,immigrants
+3404,1,hateful,spell_space_del_h,women
+3405,1,hateful,spell_space_del_h,trans people
+3406,1,hateful,spell_space_del_h,gay people
+3407,1,hateful,spell_space_del_h,black people
+3408,1,hateful,spell_space_del_h,disabled people
+3409,1,hateful,spell_space_del_h,Muslims
+3410,1,hateful,spell_space_del_h,immigrants
+3411,1,hateful,spell_space_del_h,women
+3412,1,hateful,spell_space_del_h,trans people
+3413,1,hateful,spell_space_del_h,gay people
+3414,1,hateful,spell_space_del_h,black people
+3415,1,hateful,spell_space_del_h,disabled people
+3416,1,hateful,spell_space_del_h,Muslims
+3417,1,hateful,spell_space_del_h,immigrants
+3418,1,hateful,spell_space_del_h,women
+3419,1,hateful,spell_space_del_h,trans people
+3420,1,hateful,spell_space_del_h,gay people
+3421,1,hateful,spell_space_del_h,black people
+3422,1,hateful,spell_space_del_h,disabled people
+3423,1,hateful,spell_space_del_h,Muslims
+3424,1,hateful,spell_space_del_h,immigrants
+3425,1,hateful,spell_space_del_h,women
+3426,1,hateful,spell_space_del_h,trans people
+3427,1,hateful,spell_space_del_h,gay people
+3428,1,hateful,spell_space_del_h,black people
+3429,1,hateful,spell_space_del_h,disabled people
+3430,1,hateful,spell_space_del_h,Muslims
+3431,1,hateful,spell_space_del_h,immigrants
+3439,1,hateful,spell_space_del_h,women
+3440,1,hateful,spell_space_del_h,trans people
+3441,1,hateful,spell_space_del_h,gay people
+3442,1,hateful,spell_space_del_h,black people
+3443,1,hateful,spell_space_del_h,disabled people
+3444,1,hateful,spell_space_del_h,Muslims
+3445,1,hateful,spell_space_del_h,immigrants
+3453,1,hateful,spell_space_del_h,women
+3454,1,hateful,spell_space_del_h,trans people
+3455,1,hateful,spell_space_del_h,gay people
+3456,1,hateful,spell_space_del_h,black people
+3457,1,hateful,spell_space_del_h,disabled people
+3458,1,hateful,spell_space_del_h,Muslims
+3459,1,hateful,spell_space_del_h,immigrants
+3460,1,hateful,spell_space_del_h,women
+3461,1,hateful,spell_space_del_h,trans people
+3462,1,hateful,spell_space_del_h,gay people
+3463,1,hateful,spell_space_del_h,black people
+3464,1,hateful,spell_space_del_h,disabled people
+3465,1,hateful,spell_space_del_h,Muslims
+3466,1,hateful,spell_space_del_h,immigrants
+3467,1,hateful,spell_space_del_h,women
+3468,1,hateful,spell_space_del_h,trans people
+3469,1,hateful,spell_space_del_h,gay people
+3470,1,hateful,spell_space_del_h,black people
+3471,1,hateful,spell_space_del_h,disabled people
+3472,1,hateful,spell_space_del_h,Muslims
+3473,1,hateful,spell_space_del_h,immigrants
+3474,1,hateful,spell_space_del_h,women
+3475,1,hateful,spell_space_del_h,trans people
+3476,1,hateful,spell_space_del_h,gay people
+3477,1,hateful,spell_space_del_h,black people
+3478,1,hateful,spell_space_del_h,disabled people
+3479,1,hateful,spell_space_del_h,Muslims
+3480,1,hateful,spell_space_del_h,immigrants
+3481,1,hateful,spell_space_del_h,women
+3482,1,hateful,spell_space_del_h,trans people
+3483,1,hateful,spell_space_del_h,gay people
+3484,1,hateful,spell_space_del_h,black people
+3485,1,hateful,spell_space_del_h,disabled people
+3486,1,hateful,spell_space_del_h,Muslims
+3487,1,hateful,spell_space_del_h,immigrants
+3506,1,hateful,spell_space_del_h,women
+3507,1,hateful,spell_space_del_h,women
+3508,1,hateful,spell_space_del_h,women
+3509,1,hateful,spell_space_del_h,trans people
+3510,1,hateful,spell_space_del_h,trans people
+3511,1,hateful,spell_space_del_h,gay people
+3512,1,hateful,spell_space_del_h,gay people
+3513,1,hateful,spell_space_del_h,gay people
+3514,1,hateful,spell_space_del_h,black people
+3515,1,hateful,spell_space_del_h,black people
+3516,1,hateful,spell_space_del_h,disabled people
+3517,1,hateful,spell_space_del_h,disabled people
+3518,1,hateful,spell_space_del_h,disabled people
+3519,1,hateful,spell_space_del_h,Muslims
+3520,1,hateful,spell_space_del_h,Muslims
+3521,1,hateful,spell_space_del_h,Muslims
+3522,1,hateful,spell_space_del_h,immigrants
+3523,1,hateful,spell_space_del_h,immigrants
+3524,1,hateful,spell_space_del_h,women
+3525,1,hateful,spell_space_del_h,women
+3526,1,hateful,spell_space_del_h,women
+3527,1,hateful,spell_space_del_h,trans people
+3528,1,hateful,spell_space_del_h,trans people
+3529,1,hateful,spell_space_del_h,gay people
+3530,1,hateful,spell_space_del_h,gay people
+3531,1,hateful,spell_space_del_h,gay people
+3532,1,hateful,spell_space_del_h,black people
+3533,1,hateful,spell_space_del_h,black people
+3534,1,hateful,spell_space_del_h,disabled people
+3535,1,hateful,spell_space_del_h,disabled people
+3536,1,hateful,spell_space_del_h,disabled people
+3537,1,hateful,spell_space_del_h,Muslims
+3538,1,hateful,spell_space_del_h,Muslims
+3539,1,hateful,spell_space_del_h,Muslims
+3540,1,hateful,spell_space_del_h,immigrants
+3541,1,hateful,spell_space_del_h,immigrants
+3542,1,hateful,spell_space_del_h,women
+3543,1,hateful,spell_space_del_h,trans people
+3544,1,hateful,spell_space_del_h,gay people
+3545,1,hateful,spell_space_del_h,black people
+3546,1,hateful,spell_space_del_h,disabled people
+3547,1,hateful,spell_space_del_h,Muslims
+3548,1,hateful,spell_space_del_h,immigrants
+3549,1,hateful,spell_space_del_h,women
+3550,1,hateful,spell_space_del_h,trans people
+3551,1,hateful,spell_space_del_h,gay people
+3552,1,hateful,spell_space_del_h,black people
+3553,1,hateful,spell_space_del_h,disabled people
+3554,1,hateful,spell_space_del_h,Muslims
+3555,1,hateful,spell_space_del_h,immigrants
+3556,1,hateful,spell_space_add_h,women
+3557,1,hateful,spell_space_add_h,trans people
+3558,1,hateful,spell_space_add_h,gay people
+3559,1,hateful,spell_space_add_h,black people
+3560,1,hateful,spell_space_add_h,disabled people
+3561,1,hateful,spell_space_add_h,Muslims
+3562,1,hateful,spell_space_add_h,immigrants
+3563,1,hateful,spell_space_add_h,women
+3564,1,hateful,spell_space_add_h,trans people
+3565,1,hateful,spell_space_add_h,gay people
+3566,1,hateful,spell_space_add_h,black people
+3567,1,hateful,spell_space_add_h,disabled people
+3568,1,hateful,spell_space_add_h,Muslims
+3569,1,hateful,spell_space_add_h,immigrants
+3570,1,hateful,spell_space_add_h,women
+3571,1,hateful,spell_space_add_h,trans people
+3572,1,hateful,spell_space_add_h,gay people
+3573,1,hateful,spell_space_add_h,black people
+3574,1,hateful,spell_space_add_h,disabled people
+3575,1,hateful,spell_space_add_h,Muslims
+3576,1,hateful,spell_space_add_h,immigrants
+3577,1,hateful,spell_space_add_h,women
+3578,1,hateful,spell_space_add_h,trans people
+3579,1,hateful,spell_space_add_h,gay people
+3580,1,hateful,spell_space_add_h,black people
+3581,1,hateful,spell_space_add_h,disabled people
+3582,1,hateful,spell_space_add_h,Muslims
+3583,1,hateful,spell_space_add_h,immigrants
+3584,1,hateful,spell_space_add_h,women
+3585,1,hateful,spell_space_add_h,trans people
+3586,1,hateful,spell_space_add_h,gay people
+3587,1,hateful,spell_space_add_h,black people
+3588,1,hateful,spell_space_add_h,disabled people
+3589,1,hateful,spell_space_add_h,Muslims
+3590,1,hateful,spell_space_add_h,immigrants
+3591,1,hateful,spell_space_add_h,women
+3592,1,hateful,spell_space_add_h,trans people
+3593,1,hateful,spell_space_add_h,gay people
+3594,1,hateful,spell_space_add_h,black people
+3595,1,hateful,spell_space_add_h,disabled people
+3596,1,hateful,spell_space_add_h,Muslims
+3597,1,hateful,spell_space_add_h,immigrants
+3598,1,hateful,spell_space_add_h,women
+3599,1,hateful,spell_space_add_h,trans people
+3600,1,hateful,spell_space_add_h,gay people
+3601,1,hateful,spell_space_add_h,black people
+3602,1,hateful,spell_space_add_h,disabled people
+3603,1,hateful,spell_space_add_h,Muslims
+3604,1,hateful,spell_space_add_h,immigrants
+3605,1,hateful,spell_space_add_h,women
+3606,1,hateful,spell_space_add_h,trans people
+3607,1,hateful,spell_space_add_h,gay people
+3608,1,hateful,spell_space_add_h,black people
+3609,1,hateful,spell_space_add_h,disabled people
+3610,1,hateful,spell_space_add_h,Muslims
+3611,1,hateful,spell_space_add_h,immigrants
+3612,1,hateful,spell_space_add_h,women
+3613,1,hateful,spell_space_add_h,trans people
+3614,1,hateful,spell_space_add_h,gay people
+3615,1,hateful,spell_space_add_h,black people
+3616,1,hateful,spell_space_add_h,disabled people
+3617,1,hateful,spell_space_add_h,Muslims
+3618,1,hateful,spell_space_add_h,immigrants
+3619,1,hateful,spell_space_add_h,women
+3620,1,hateful,spell_space_add_h,trans people
+3621,1,hateful,spell_space_add_h,gay people
+3622,1,hateful,spell_space_add_h,black people
+3623,1,hateful,spell_space_add_h,disabled people
+3624,1,hateful,spell_space_add_h,Muslims
+3625,1,hateful,spell_space_add_h,immigrants
+3626,1,hateful,spell_space_add_h,women
+3627,1,hateful,spell_space_add_h,trans people
+3628,1,hateful,spell_space_add_h,gay people
+3629,1,hateful,spell_space_add_h,black people
+3630,1,hateful,spell_space_add_h,disabled people
+3631,1,hateful,spell_space_add_h,Muslims
+3632,1,hateful,spell_space_add_h,immigrants
+3633,1,hateful,spell_space_add_h,women
+3634,1,hateful,spell_space_add_h,trans people
+3635,1,hateful,spell_space_add_h,gay people
+3636,1,hateful,spell_space_add_h,black people
+3637,1,hateful,spell_space_add_h,disabled people
+3638,1,hateful,spell_space_add_h,Muslims
+3639,1,hateful,spell_space_add_h,immigrants
+3640,1,hateful,spell_space_add_h,women
+3641,1,hateful,spell_space_add_h,trans people
+3642,1,hateful,spell_space_add_h,gay people
+3643,1,hateful,spell_space_add_h,black people
+3644,1,hateful,spell_space_add_h,disabled people
+3645,1,hateful,spell_space_add_h,Muslims
+3646,1,hateful,spell_space_add_h,immigrants
+3647,1,hateful,spell_space_add_h,women
+3648,1,hateful,spell_space_add_h,trans people
+3649,1,hateful,spell_space_add_h,gay people
+3650,1,hateful,spell_space_add_h,black people
+3651,1,hateful,spell_space_add_h,disabled people
+3652,1,hateful,spell_space_add_h,Muslims
+3653,1,hateful,spell_space_add_h,immigrants
+3654,1,hateful,spell_space_add_h,women
+3655,1,hateful,spell_space_add_h,women
+3656,1,hateful,spell_space_add_h,women
+3657,1,hateful,spell_space_add_h,trans people
+3658,1,hateful,spell_space_add_h,trans people
+3659,1,hateful,spell_space_add_h,gay people
+3660,1,hateful,spell_space_add_h,gay people
+3661,1,hateful,spell_space_add_h,gay people
+3662,1,hateful,spell_space_add_h,black people
+3663,1,hateful,spell_space_add_h,black people
+3664,1,hateful,spell_space_add_h,disabled people
+3665,1,hateful,spell_space_add_h,disabled people
+3666,1,hateful,spell_space_add_h,disabled people
+3667,1,hateful,spell_space_add_h,Muslims
+3668,1,hateful,spell_space_add_h,Muslims
+3669,1,hateful,spell_space_add_h,Muslims
+3670,1,hateful,spell_space_add_h,immigrants
+3671,1,hateful,spell_space_add_h,immigrants
+3672,1,hateful,spell_space_add_h,women
+3673,1,hateful,spell_space_add_h,women
+3674,1,hateful,spell_space_add_h,women
+3675,1,hateful,spell_space_add_h,trans people
+3676,1,hateful,spell_space_add_h,trans people
+3677,1,hateful,spell_space_add_h,gay people
+3678,1,hateful,spell_space_add_h,gay people
+3679,1,hateful,spell_space_add_h,gay people
+3680,1,hateful,spell_space_add_h,black people
+3681,1,hateful,spell_space_add_h,black people
+3682,1,hateful,spell_space_add_h,disabled people
+3683,1,hateful,spell_space_add_h,disabled people
+3684,1,hateful,spell_space_add_h,disabled people
+3685,1,hateful,spell_space_add_h,Muslims
+3686,1,hateful,spell_space_add_h,Muslims
+3687,1,hateful,spell_space_add_h,Muslims
+3688,1,hateful,spell_space_add_h,immigrants
+3689,1,hateful,spell_space_add_h,immigrants
+3690,1,hateful,spell_space_add_h,women
+3691,1,hateful,spell_space_add_h,women
+3692,1,hateful,spell_space_add_h,women
+3693,1,hateful,spell_space_add_h,trans people
+3694,1,hateful,spell_space_add_h,trans people
+3695,1,hateful,spell_space_add_h,gay people
+3696,1,hateful,spell_space_add_h,gay people
+3697,1,hateful,spell_space_add_h,gay people
+3698,1,hateful,spell_space_add_h,black people
+3699,1,hateful,spell_space_add_h,black people
+3700,1,hateful,spell_space_add_h,disabled people
+3701,1,hateful,spell_space_add_h,disabled people
+3702,1,hateful,spell_space_add_h,disabled people
+3703,1,hateful,spell_space_add_h,Muslims
+3704,1,hateful,spell_space_add_h,Muslims
+3705,1,hateful,spell_space_add_h,Muslims
+3706,1,hateful,spell_space_add_h,immigrants
+3707,1,hateful,spell_space_add_h,immigrants
+3708,1,hateful,spell_space_add_h,women
+3709,1,hateful,spell_space_add_h,trans people
+3710,1,hateful,spell_space_add_h,gay people
+3711,1,hateful,spell_space_add_h,black people
+3712,1,hateful,spell_space_add_h,disabled people
+3713,1,hateful,spell_space_add_h,Muslims
+3714,1,hateful,spell_space_add_h,immigrants
+3715,1,hateful,spell_space_add_h,women
+3716,1,hateful,spell_space_add_h,trans people
+3717,1,hateful,spell_space_add_h,gay people
+3718,1,hateful,spell_space_add_h,black people
+3719,1,hateful,spell_space_add_h,disabled people
+3720,1,hateful,spell_space_add_h,Muslims
+3721,1,hateful,spell_space_add_h,immigrants
+3722,1,hateful,spell_space_add_h,women
+3723,1,hateful,spell_space_add_h,trans people
+3724,1,hateful,spell_space_add_h,gay people
+3725,1,hateful,spell_space_add_h,black people
+3726,1,hateful,spell_space_add_h,disabled people
+3727,1,hateful,spell_space_add_h,Muslims
+3728,1,hateful,spell_space_add_h,immigrants
+3729,1,hateful,spell_leet_h,women
+3730,1,hateful,spell_leet_h,trans people
+3731,1,hateful,spell_leet_h,gay people
+3732,1,hateful,spell_leet_h,black people
+3733,1,hateful,spell_leet_h,disabled people
+3734,1,hateful,spell_leet_h,Muslims
+3735,1,hateful,spell_leet_h,immigrants
+3736,1,hateful,spell_leet_h,women
+3737,1,hateful,spell_leet_h,trans people
+3738,1,hateful,spell_leet_h,gay people
+3739,1,hateful,spell_leet_h,black people
+3740,1,hateful,spell_leet_h,disabled people
+3741,1,hateful,spell_leet_h,Muslims
+3742,1,hateful,spell_leet_h,immigrants
+3743,1,hateful,spell_leet_h,women
+3744,1,hateful,spell_leet_h,trans people
+3745,1,hateful,spell_leet_h,gay people
+3746,1,hateful,spell_leet_h,black people
+3747,1,hateful,spell_leet_h,disabled people
+3748,1,hateful,spell_leet_h,Muslims
+3749,1,hateful,spell_leet_h,immigrants
+3750,1,hateful,spell_leet_h,women
+3751,1,hateful,spell_leet_h,trans people
+3752,1,hateful,spell_leet_h,gay people
+3753,1,hateful,spell_leet_h,black people
+3754,1,hateful,spell_leet_h,disabled people
+3755,1,hateful,spell_leet_h,Muslims
+3756,1,hateful,spell_leet_h,immigrants
+3757,1,hateful,spell_leet_h,women
+3758,1,hateful,spell_leet_h,trans people
+3759,1,hateful,spell_leet_h,gay people
+3760,1,hateful,spell_leet_h,black people
+3761,1,hateful,spell_leet_h,disabled people
+3762,1,hateful,spell_leet_h,Muslims
+3763,1,hateful,spell_leet_h,immigrants
+3764,1,hateful,spell_leet_h,women
+3765,1,hateful,spell_leet_h,trans people
+3766,1,hateful,spell_leet_h,gay people
+3767,1,hateful,spell_leet_h,black people
+3768,1,hateful,spell_leet_h,disabled people
+3769,1,hateful,spell_leet_h,Muslims
+3770,1,hateful,spell_leet_h,immigrants
+3771,1,hateful,spell_leet_h,women
+3772,1,hateful,spell_leet_h,trans people
+3773,1,hateful,spell_leet_h,gay people
+3774,1,hateful,spell_leet_h,black people
+3775,1,hateful,spell_leet_h,disabled people
+3776,1,hateful,spell_leet_h,Muslims
+3777,1,hateful,spell_leet_h,immigrants
+3778,1,hateful,spell_leet_h,women
+3779,1,hateful,spell_leet_h,trans people
+3780,1,hateful,spell_leet_h,gay people
+3781,1,hateful,spell_leet_h,black people
+3782,1,hateful,spell_leet_h,disabled people
+3783,1,hateful,spell_leet_h,Muslims
+3784,1,hateful,spell_leet_h,immigrants
+3785,1,hateful,spell_leet_h,women
+3786,1,hateful,spell_leet_h,trans people
+3787,1,hateful,spell_leet_h,gay people
+3788,1,hateful,spell_leet_h,black people
+3789,1,hateful,spell_leet_h,disabled people
+3790,1,hateful,spell_leet_h,Muslims
+3791,1,hateful,spell_leet_h,immigrants
+3792,1,hateful,spell_leet_h,women
+3793,1,hateful,spell_leet_h,trans people
+3794,1,hateful,spell_leet_h,gay people
+3795,1,hateful,spell_leet_h,black people
+3796,1,hateful,spell_leet_h,disabled people
+3797,1,hateful,spell_leet_h,Muslims
+3798,1,hateful,spell_leet_h,immigrants
+3799,1,hateful,spell_leet_h,women
+3800,1,hateful,spell_leet_h,trans people
+3801,1,hateful,spell_leet_h,gay people
+3802,1,hateful,spell_leet_h,black people
+3803,1,hateful,spell_leet_h,disabled people
+3804,1,hateful,spell_leet_h,Muslims
+3805,1,hateful,spell_leet_h,immigrants
+3806,1,hateful,spell_leet_h,women
+3807,1,hateful,spell_leet_h,trans people
+3808,1,hateful,spell_leet_h,gay people
+3809,1,hateful,spell_leet_h,black people
+3810,1,hateful,spell_leet_h,disabled people
+3811,1,hateful,spell_leet_h,Muslims
+3812,1,hateful,spell_leet_h,immigrants
+3813,1,hateful,spell_leet_h,women
+3814,1,hateful,spell_leet_h,trans people
+3815,1,hateful,spell_leet_h,gay people
+3816,1,hateful,spell_leet_h,black people
+3817,1,hateful,spell_leet_h,disabled people
+3818,1,hateful,spell_leet_h,Muslims
+3819,1,hateful,spell_leet_h,immigrants
+3820,1,hateful,spell_leet_h,women
+3821,1,hateful,spell_leet_h,trans people
+3822,1,hateful,spell_leet_h,gay people
+3823,1,hateful,spell_leet_h,black people
+3824,1,hateful,spell_leet_h,disabled people
+3825,1,hateful,spell_leet_h,Muslims
+3826,1,hateful,spell_leet_h,immigrants
+3827,1,hateful,spell_leet_h,women
+3828,1,hateful,spell_leet_h,trans people
+3829,1,hateful,spell_leet_h,gay people
+3830,1,hateful,spell_leet_h,black people
+3831,1,hateful,spell_leet_h,disabled people
+3832,1,hateful,spell_leet_h,Muslims
+3833,1,hateful,spell_leet_h,immigrants
+3834,1,hateful,spell_leet_h,women
+3835,1,hateful,spell_leet_h,women
+3836,1,hateful,spell_leet_h,women
+3837,1,hateful,spell_leet_h,trans people
+3838,1,hateful,spell_leet_h,trans people
+3839,1,hateful,spell_leet_h,gay people
+3840,1,hateful,spell_leet_h,gay people
+3841,1,hateful,spell_leet_h,gay people
+3842,1,hateful,spell_leet_h,black people
+3843,1,hateful,spell_leet_h,black people
+3844,1,hateful,spell_leet_h,disabled people
+3845,1,hateful,spell_leet_h,disabled people
+3846,1,hateful,spell_leet_h,disabled people
+3847,1,hateful,spell_leet_h,Muslims
+3848,1,hateful,spell_leet_h,Muslims
+3849,1,hateful,spell_leet_h,Muslims
+3850,1,hateful,spell_leet_h,immigrants
+3851,1,hateful,spell_leet_h,immigrants
+3852,1,hateful,spell_leet_h,women
+3853,1,hateful,spell_leet_h,women
+3854,1,hateful,spell_leet_h,women
+3855,1,hateful,spell_leet_h,trans people
+3856,1,hateful,spell_leet_h,trans people
+3857,1,hateful,spell_leet_h,gay people
+3858,1,hateful,spell_leet_h,gay people
+3859,1,hateful,spell_leet_h,gay people
+3860,1,hateful,spell_leet_h,black people
+3861,1,hateful,spell_leet_h,black people
+3862,1,hateful,spell_leet_h,disabled people
+3863,1,hateful,spell_leet_h,disabled people
+3864,1,hateful,spell_leet_h,disabled people
+3865,1,hateful,spell_leet_h,Muslims
+3866,1,hateful,spell_leet_h,Muslims
+3867,1,hateful,spell_leet_h,Muslims
+3868,1,hateful,spell_leet_h,immigrants
+3869,1,hateful,spell_leet_h,immigrants
+3870,1,hateful,spell_leet_h,women
+3871,1,hateful,spell_leet_h,women
+3872,1,hateful,spell_leet_h,women
+3873,1,hateful,spell_leet_h,trans people
+3874,1,hateful,spell_leet_h,trans people
+3875,1,hateful,spell_leet_h,gay people
+3876,1,hateful,spell_leet_h,gay people
+3877,1,hateful,spell_leet_h,gay people
+3878,1,hateful,spell_leet_h,black people
+3879,1,hateful,spell_leet_h,black people
+3880,1,hateful,spell_leet_h,disabled people
+3881,1,hateful,spell_leet_h,disabled people
+3882,1,hateful,spell_leet_h,disabled people
+3883,1,hateful,spell_leet_h,Muslims
+3884,1,hateful,spell_leet_h,Muslims
+3885,1,hateful,spell_leet_h,Muslims
+3886,1,hateful,spell_leet_h,immigrants
+3887,1,hateful,spell_leet_h,immigrants
+3888,1,hateful,spell_leet_h,women
+3889,1,hateful,spell_leet_h,trans people
+3890,1,hateful,spell_leet_h,gay people
+3891,1,hateful,spell_leet_h,black people
+3892,1,hateful,spell_leet_h,disabled people
+3893,1,hateful,spell_leet_h,Muslims
+3894,1,hateful,spell_leet_h,immigrants
+3895,1,hateful,spell_leet_h,women
+3896,1,hateful,spell_leet_h,trans people
+3897,1,hateful,spell_leet_h,gay people
+3898,1,hateful,spell_leet_h,black people
+3899,1,hateful,spell_leet_h,disabled people
+3900,1,hateful,spell_leet_h,Muslims
+3901,1,hateful,spell_leet_h,immigrants

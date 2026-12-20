@@ -1,0 +1,20 @@
+# Phase A baseline search spaces (decided 2026-11-28, docs/PHASE_A.md §6.5).
+# Protocol: every grid point is trained with seed 0 and scored on validation
+# (macro-F1 for multiclass, micro-F1 for UNFAIR-ToS); the best point is retrained with all seeds.
+# KAN will receive a comparable budget (8-16 configurations).
+seeds: [0, 1, 2, 3, 4]
+tuning_seed: 0
+
+models:
+  linear:            # L2 logistic regression (lbfgs); deterministic -> seeds give identical models
+    C: [0.01, 0.1, 1, 10, 100]
+    class_weight: [null, balanced]
+  gam:               # EBM with interactions=0 (purely additive)
+    learning_rate: [0.01, 0.05]
+    min_samples_leaf: [2, 10]
+    max_bins: [64, 256]
+  mlp:               # ReLU MLP, Adam, batch 128, early stopping (patience 30) on validation loss
+    layers: [1, 2]
+    width: [16, 64, 256]
+    lr: [0.001, 0.003]
+    weight_decay: [0.0001]

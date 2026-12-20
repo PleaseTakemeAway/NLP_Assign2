@@ -1,0 +1,14 @@
+exp_id: B-hx-linear-chat-fv0-s1
+dataset: hatexplain
+model: linear
+params:
+  C: 1
+  class_weight: balanced
+fold: null
+seed: 1
+input: chat
+train_input: crossfit
+stage1_run: B-hx-stage1-fv0-s1
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

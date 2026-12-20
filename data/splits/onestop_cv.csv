@@ -1,0 +1,568 @@
+sample_id,dataset,group_id,source_path,cv_fold,split_f0,split_f1,split_f2,split_f3,split_f4
+Amazon__ele,onestop,Amazon,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Amazon-ele.txt,4,train,train,train,val,test
+Amazon__int,onestop,Amazon,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Amazon-int.txt,4,train,train,train,val,test
+Amazon__adv,onestop,Amazon,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Amazon-adv.txt,4,train,train,train,val,test
+Amsterdam__ele,onestop,Amsterdam,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Amsterdam-ele.txt,3,train,train,val,test,train
+Amsterdam__int,onestop,Amsterdam,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Amsterdam-int.txt,3,train,train,val,test,train
+Amsterdam__adv,onestop,Amsterdam,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Amsterdam-adv.txt,3,train,train,val,test,train
+Anita__ele,onestop,Anita,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Anita-ele.txt,0,test,train,train,train,val
+Anita__int,onestop,Anita,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Anita-int.txt,0,test,train,train,train,val
+Anita__adv,onestop,Anita,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Anita-adv.txt,0,test,train,train,train,val
+Arctic mapping__ele,onestop,Arctic mapping,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Arctic mapping-ele.txt,0,test,train,train,train,val
+Arctic mapping__int,onestop,Arctic mapping,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Arctic mapping-int.txt,0,test,train,train,train,val
+Arctic mapping__adv,onestop,Arctic mapping,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Arctic mapping-adv.txt,0,test,train,train,train,val
+Banksy__ele,onestop,Banksy,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Banksy-ele.txt,4,train,train,train,val,test
+Banksy__int,onestop,Banksy,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Banksy-int.txt,4,train,train,train,val,test
+Banksy__adv,onestop,Banksy,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Banksy-adv.txt,4,train,train,train,val,test
+Billionaires__ele,onestop,Billionaires,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Billionaires-ele.txt,2,train,val,test,train,train
+Billionaires__int,onestop,Billionaires,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Billionaires-int.txt,2,train,val,test,train,train
+Billionaires__adv,onestop,Billionaires,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Billionaires-adv.txt,2,train,val,test,train,train
+Blackberry__ele,onestop,Blackberry,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Blackberry-ele.txt,3,train,train,val,test,train
+Blackberry__int,onestop,Blackberry,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Blackberry-int.txt,3,train,train,val,test,train
+Blackberry__adv,onestop,Blackberry,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Blackberry-adv.txt,3,train,train,val,test,train
+Bolivia__ele,onestop,Bolivia,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Bolivia-ele.txt,2,train,val,test,train,train
+Bolivia__int,onestop,Bolivia,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Bolivia-int.txt,2,train,val,test,train,train
+Bolivia__adv,onestop,Bolivia,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Bolivia-adv.txt,2,train,val,test,train,train
+Bonus pay__ele,onestop,Bonus pay,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Bonus pay-ele.txt,3,train,train,val,test,train
+Bonus pay__int,onestop,Bonus pay,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Bonus pay-int.txt,3,train,train,val,test,train
+Bonus pay__adv,onestop,Bonus pay,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Bonus pay-adv.txt,3,train,train,val,test,train
+Brazil__ele,onestop,Brazil,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Brazil-ele.txt,1,val,test,train,train,train
+Brazil__int,onestop,Brazil,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Brazil-int.txt,1,val,test,train,train,train
+Brazil__adv,onestop,Brazil,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Brazil-adv.txt,1,val,test,train,train,train
+Cigarettes__ele,onestop,Cigarettes,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Cigarettes-ele.txt,1,val,test,train,train,train
+Cigarettes__int,onestop,Cigarettes,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Cigarettes-int.txt,1,val,test,train,train,train
+Cigarettes__adv,onestop,Cigarettes,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Cigarettes-adv.txt,1,val,test,train,train,train
+Coal to challenge oil__ele,onestop,Coal to challenge oil,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Coal to challenge oil-ele.txt,2,train,val,test,train,train
+Coal to challenge oil__int,onestop,Coal to challenge oil,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Coal to challenge oil-int.txt,2,train,val,test,train,train
+Coal to challenge oil__adv,onestop,Coal to challenge oil,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Coal to challenge oil-adv.txt,2,train,val,test,train,train
+Copyright__ele,onestop,Copyright,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Copyright-ele.txt,0,test,train,train,train,val
+Copyright__int,onestop,Copyright,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Copyright-int.txt,0,test,train,train,train,val
+Copyright__adv,onestop,Copyright,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Copyright-adv.txt,0,test,train,train,train,val
+Crowdfunding__ele,onestop,Crowdfunding,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Crowdfunding-ele.txt,1,val,test,train,train,train
+Crowdfunding__int,onestop,Crowdfunding,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Crowdfunding-int.txt,1,val,test,train,train,train
+Crowdfunding__adv,onestop,Crowdfunding,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Crowdfunding-adv.txt,1,val,test,train,train,train
+Denmark__ele,onestop,Denmark,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Denmark-ele.txt,3,train,train,val,test,train
+Denmark__int,onestop,Denmark,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Denmark-int.txt,3,train,train,val,test,train
+Denmark__adv,onestop,Denmark,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Denmark-adv.txt,3,train,train,val,test,train
+Everest__ele,onestop,Everest,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Everest-ele.txt,2,train,val,test,train,train
+Everest__int,onestop,Everest,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Everest-int.txt,2,train,val,test,train,train
+Everest__adv,onestop,Everest,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Everest-adv.txt,2,train,val,test,train,train
+Exercise__ele,onestop,Exercise,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Exercise-ele.txt,3,train,train,val,test,train
+Exercise__int,onestop,Exercise,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Exercise-int.txt,3,train,train,val,test,train
+Exercise__adv,onestop,Exercise,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Exercise-adv.txt,3,train,train,val,test,train
+Facebook deserted by millions of users__ele,onestop,Facebook deserted by millions of users,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Facebook deserted by millions of users-ele.txt,3,train,train,val,test,train
+Facebook deserted by millions of users__int,onestop,Facebook deserted by millions of users,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Facebook deserted by millions of users-int.txt,3,train,train,val,test,train
+Facebook deserted by millions of users__adv,onestop,Facebook deserted by millions of users,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Facebook deserted by millions of users-adv.txt,3,train,train,val,test,train
+False memory__ele,onestop,False memory,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/False memory-ele.txt,3,train,train,val,test,train
+False memory__int,onestop,False memory,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/False memory-int.txt,3,train,train,val,test,train
+False memory__adv,onestop,False memory,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/False memory-adv.txt,3,train,train,val,test,train
+Ferguson__ele,onestop,Ferguson,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Ferguson-ele.txt,4,train,train,train,val,test
+Ferguson__int,onestop,Ferguson,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Ferguson-int.txt,4,train,train,train,val,test
+Ferguson__adv,onestop,Ferguson,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Ferguson-adv.txt,4,train,train,train,val,test
+Fitness__ele,onestop,Fitness,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Fitness-ele.txt,0,test,train,train,train,val
+Fitness__int,onestop,Fitness,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Fitness-int.txt,0,test,train,train,train,val
+Fitness__adv,onestop,Fitness,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Fitness-adv.txt,0,test,train,train,train,val
+Food shortages__ele,onestop,Food shortages,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Food shortages-ele.txt,4,train,train,train,val,test
+Food shortages__int,onestop,Food shortages,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Food shortages-int.txt,4,train,train,train,val,test
+Food shortages__adv,onestop,Food shortages,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Food shortages-adv.txt,4,train,train,train,val,test
+Gangs__ele,onestop,Gangs,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Gangs-ele.txt,2,train,val,test,train,train
+Gangs__int,onestop,Gangs,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Gangs-int.txt,2,train,val,test,train,train
+Gangs__adv,onestop,Gangs,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Gangs-adv.txt,2,train,val,test,train,train
+Gorillas and oil__ele,onestop,Gorillas and oil,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Gorillas and oil-ele.txt,1,val,test,train,train,train
+Gorillas and oil__int,onestop,Gorillas and oil,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Gorillas and oil-int.txt,1,val,test,train,train,train
+Gorillas and oil__adv,onestop,Gorillas and oil,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Gorillas and oil-adv.txt,1,val,test,train,train,train
+Greeks and drugs__ele,onestop,Greeks and drugs,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Greeks and drugs-ele.txt,1,val,test,train,train,train
+Greeks and drugs__int,onestop,Greeks and drugs,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Greeks and drugs-int.txt,1,val,test,train,train,train
+Greeks and drugs__adv,onestop,Greeks and drugs,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Greeks and drugs-adv.txt,1,val,test,train,train,train
+Hillsborough__ele,onestop,Hillsborough,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Hillsborough-ele.txt,4,train,train,train,val,test
+Hillsborough__int,onestop,Hillsborough,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Hillsborough-int.txt,4,train,train,train,val,test
+Hillsborough__adv,onestop,Hillsborough,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Hillsborough-adv.txt,4,train,train,train,val,test
+Insects__ele,onestop,Insects,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Insects-ele.txt,4,train,train,train,val,test
+Insects__int,onestop,Insects,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Insects-int.txt,4,train,train,train,val,test
+Insects__adv,onestop,Insects,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Insects-adv.txt,4,train,train,train,val,test
+Japan__ele,onestop,Japan,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Japan-ele.txt,1,val,test,train,train,train
+Japan__int,onestop,Japan,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Japan-int.txt,1,val,test,train,train,train
+Japan__adv,onestop,Japan,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Japan-adv.txt,1,val,test,train,train,train
+Japan menu__ele,onestop,Japan menu,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Japan menu-ele.txt,4,train,train,train,val,test
+Japan menu__int,onestop,Japan menu,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Japan menu-int.txt,4,train,train,train,val,test
+Japan menu__adv,onestop,Japan menu,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Japan menu-adv.txt,4,train,train,train,val,test
+Kashmir__ele,onestop,Kashmir,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Kashmir-ele.txt,2,train,val,test,train,train
+Kashmir__int,onestop,Kashmir,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Kashmir-int.txt,2,train,val,test,train,train
+Kashmir__adv,onestop,Kashmir,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Kashmir-adv.txt,2,train,val,test,train,train
+Kate and William__ele,onestop,Kate and William,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Kate and William-ele.txt,4,train,train,train,val,test
+Kate and William__int,onestop,Kate and William,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Kate and William-int.txt,4,train,train,train,val,test
+Kate and William__adv,onestop,Kate and William,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Kate and William-adv.txt,4,train,train,train,val,test
+Kenya__ele,onestop,Kenya,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Kenya-ele.txt,0,test,train,train,train,val
+Kenya__int,onestop,Kenya,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Kenya-int.txt,0,test,train,train,train,val
+Kenya__adv,onestop,Kenya,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Kenya-adv.txt,0,test,train,train,train,val
+Liberia__ele,onestop,Liberia,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Liberia-ele.txt,2,train,val,test,train,train
+Liberia__int,onestop,Liberia,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Liberia-int.txt,2,train,val,test,train,train
+Liberia__adv,onestop,Liberia,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Liberia-adv.txt,2,train,val,test,train,train
+Lie detector__ele,onestop,Lie detector,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Lie detector-ele.txt,0,test,train,train,train,val
+Lie detector__int,onestop,Lie detector,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Lie detector-int.txt,0,test,train,train,train,val
+Lie detector__adv,onestop,Lie detector,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Lie detector-adv.txt,0,test,train,train,train,val
+Life expectancy__ele,onestop,Life expectancy,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Life expectancy-ele.txt,3,train,train,val,test,train
+Life expectancy__int,onestop,Life expectancy,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Life expectancy-int.txt,3,train,train,val,test,train
+Life expectancy__adv,onestop,Life expectancy,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Life expectancy-adv.txt,3,train,train,val,test,train
+Life on Mars__ele,onestop,Life on Mars,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Life on Mars-ele.txt,3,train,train,val,test,train
+Life on Mars__int,onestop,Life on Mars,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Life on Mars-int.txt,3,train,train,val,test,train
+Life on Mars__adv,onestop,Life on Mars,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Life on Mars-adv.txt,3,train,train,val,test,train
+Loterry__ele,onestop,Loterry,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Loterry-ele.txt,1,val,test,train,train,train
+Loterry__int,onestop,Loterry,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Loterry-int.txt,1,val,test,train,train,train
+Loterry__adv,onestop,Loterry,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Loterry-adv.txt,1,val,test,train,train,train
+Malala__ele,onestop,Malala,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Malala-ele.txt,2,train,val,test,train,train
+Malala__int,onestop,Malala,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Malala-int.txt,2,train,val,test,train,train
+Malala__adv,onestop,Malala,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Malala-adv.txt,2,train,val,test,train,train
+Meteorite__ele,onestop,Meteorite,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Meteorite-ele.txt,1,val,test,train,train,train
+Meteorite__int,onestop,Meteorite,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Meteorite-int.txt,1,val,test,train,train,train
+Meteorite__adv,onestop,Meteorite,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Meteorite-adv.txt,1,val,test,train,train,train
+Midlife crisis__ele,onestop,Midlife crisis,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Midlife crisis-ele.txt,4,train,train,train,val,test
+Midlife crisis__int,onestop,Midlife crisis,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Midlife crisis-int.txt,4,train,train,train,val,test
+Midlife crisis__adv,onestop,Midlife crisis,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Midlife crisis-adv.txt,4,train,train,train,val,test
+Murderers beware__ele,onestop,Murderers beware,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Murderers beware-ele.txt,1,val,test,train,train,train
+Murderers beware__int,onestop,Murderers beware,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Murderers beware-int.txt,1,val,test,train,train,train
+Murderers beware__adv,onestop,Murderers beware,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Murderers beware-adv.txt,1,val,test,train,train,train
+NSA 2__ele,onestop,NSA 2,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/NSA 2-ele.txt,0,test,train,train,train,val
+NSA 2__int,onestop,NSA 2,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/NSA 2-int.txt,0,test,train,train,train,val
+NSA 2__adv,onestop,NSA 2,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/NSA 2-adv.txt,0,test,train,train,train,val
+NSA scandal__ele,onestop,NSA scandal,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/NSA scandal-ele.txt,3,train,train,val,test,train
+NSA scandal__int,onestop,NSA scandal,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/NSA scandal-int.txt,3,train,train,val,test,train
+NSA scandal__adv,onestop,NSA scandal,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/NSA scandal-adv.txt,3,train,train,val,test,train
+Nelson Mandela__ele,onestop,Nelson Mandela,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Nelson Mandela-ele.txt,0,test,train,train,train,val
+Nelson Mandela__int,onestop,Nelson Mandela,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Nelson Mandela-int.txt,0,test,train,train,train,val
+Nelson Mandela__adv,onestop,Nelson Mandela,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Nelson Mandela-adv.txt,0,test,train,train,train,val
+Nepal__ele,onestop,Nepal,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Nepal-ele.txt,2,train,val,test,train,train
+Nepal__int,onestop,Nepal,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Nepal-int.txt,2,train,val,test,train,train
+Nepal__adv,onestop,Nepal,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Nepal-adv.txt,2,train,val,test,train,train
+Norwegian sun__ele,onestop,Norwegian sun,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Norwegian sun-ele.txt,2,train,val,test,train,train
+Norwegian sun__int,onestop,Norwegian sun,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Norwegian sun-int.txt,2,train,val,test,train,train
+Norwegian sun__adv,onestop,Norwegian sun,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Norwegian sun-adv.txt,2,train,val,test,train,train
+Obama__ele,onestop,Obama,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Obama-ele.txt,0,test,train,train,train,val
+Obama__int,onestop,Obama,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Obama-int.txt,0,test,train,train,train,val
+Obama__adv,onestop,Obama,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Obama-adv.txt,0,test,train,train,train,val
+Old age__ele,onestop,Old age,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Old age-ele.txt,1,val,test,train,train,train
+Old age__int,onestop,Old age,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Old age-int.txt,1,val,test,train,train,train
+Old age__adv,onestop,Old age,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Old age-adv.txt,1,val,test,train,train,train
+Organs__ele,onestop,Organs,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Organs-ele.txt,2,train,val,test,train,train
+Organs__int,onestop,Organs,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Organs-int.txt,2,train,val,test,train,train
+Organs__adv,onestop,Organs,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Organs-adv.txt,2,train,val,test,train,train
+Pope__ele,onestop,Pope,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Pope-ele.txt,4,train,train,train,val,test
+Pope__int,onestop,Pope,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Pope-int.txt,4,train,train,train,val,test
+Pope__adv,onestop,Pope,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Pope-adv.txt,4,train,train,train,val,test
+Prince Harry__ele,onestop,Prince Harry,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Prince Harry-ele.txt,1,val,test,train,train,train
+Prince Harry__int,onestop,Prince Harry,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Prince Harry-int.txt,1,val,test,train,train,train
+Prince Harry__adv,onestop,Prince Harry,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Prince Harry-adv.txt,1,val,test,train,train,train
+Rats__ele,onestop,Rats,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Rats-ele.txt,0,test,train,train,train,val
+Rats__int,onestop,Rats,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Rats-int.txt,0,test,train,train,train,val
+Rats__adv,onestop,Rats,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Rats-adv.txt,0,test,train,train,train,val
+Richard III__ele,onestop,Richard III,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Richard III-ele.txt,4,train,train,train,val,test
+Richard III__int,onestop,Richard III,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Richard III-int.txt,4,train,train,train,val,test
+Richard III__adv,onestop,Richard III,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Richard III-adv.txt,4,train,train,train,val,test
+Royal Baby__ele,onestop,Royal Baby,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Royal Baby-ele.txt,3,train,train,val,test,train
+Royal Baby__int,onestop,Royal Baby,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Royal Baby-int.txt,3,train,train,val,test,train
+Royal Baby__adv,onestop,Royal Baby,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Royal Baby-adv.txt,3,train,train,val,test,train
+Skydiver__ele,onestop,Skydiver,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Skydiver-ele.txt,0,test,train,train,train,val
+Skydiver__int,onestop,Skydiver,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Skydiver-int.txt,0,test,train,train,train,val
+Skydiver__adv,onestop,Skydiver,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Skydiver-adv.txt,0,test,train,train,train,val
+Spain__ele,onestop,Spain,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Spain-ele.txt,2,train,val,test,train,train
+Spain__int,onestop,Spain,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Spain-int.txt,2,train,val,test,train,train
+Spain__adv,onestop,Spain,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Spain-adv.txt,2,train,val,test,train,train
+Starbucks__ele,onestop,Starbucks,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Starbucks-ele.txt,0,test,train,train,train,val
+Starbucks__int,onestop,Starbucks,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Starbucks-int.txt,0,test,train,train,train,val
+Starbucks__adv,onestop,Starbucks,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Starbucks-adv.txt,0,test,train,train,train,val
+Superbugs__ele,onestop,Superbugs,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Superbugs-ele.txt,0,test,train,train,train,val
+Superbugs__int,onestop,Superbugs,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Superbugs-int.txt,0,test,train,train,train,val
+Superbugs__adv,onestop,Superbugs,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Superbugs-adv.txt,0,test,train,train,train,val
+Swedish prisons__ele,onestop,Swedish prisons,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Swedish prisons-ele.txt,4,train,train,train,val,test
+Swedish prisons__int,onestop,Swedish prisons,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Swedish prisons-int.txt,4,train,train,train,val,test
+Swedish prisons__adv,onestop,Swedish prisons,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Swedish prisons-adv.txt,4,train,train,train,val,test
+Syria__ele,onestop,Syria,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Syria-ele.txt,2,train,val,test,train,train
+Syria__int,onestop,Syria,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Syria-int.txt,2,train,val,test,train,train
+Syria__adv,onestop,Syria,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Syria-adv.txt,2,train,val,test,train,train
+Teff__ele,onestop,Teff,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Teff-ele.txt,2,train,val,test,train,train
+Teff__int,onestop,Teff,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Teff-int.txt,2,train,val,test,train,train
+Teff__adv,onestop,Teff,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Teff-adv.txt,2,train,val,test,train,train
+Thatcher__ele,onestop,Thatcher,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Thatcher-ele.txt,4,train,train,train,val,test
+Thatcher__int,onestop,Thatcher,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Thatcher-int.txt,4,train,train,train,val,test
+Thatcher__adv,onestop,Thatcher,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Thatcher-adv.txt,4,train,train,train,val,test
+US shutdown__ele,onestop,US shutdown,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/US shutdown-ele.txt,1,val,test,train,train,train
+US shutdown__int,onestop,US shutdown,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/US shutdown-int.txt,1,val,test,train,train,train
+US shutdown__adv,onestop,US shutdown,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/US shutdown-adv.txt,1,val,test,train,train,train
+Violence__ele,onestop,Violence,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Violence-ele.txt,3,train,train,val,test,train
+Violence__int,onestop,Violence,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Violence-int.txt,3,train,train,val,test,train
+Violence__adv,onestop,Violence,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Violence-adv.txt,3,train,train,val,test,train
+WNL 101 year old bottle message__ele,onestop,WNL 101 year old bottle message,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL 101 year old bottle message-ele.txt,0,test,train,train,train,val
+WNL 101 year old bottle message__int,onestop,WNL 101 year old bottle message,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL 101 year old bottle message-int.txt,0,test,train,train,train,val
+WNL 101 year old bottle message__adv,onestop,WNL 101 year old bottle message,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL 101 year old bottle message-adv.txt,0,test,train,train,train,val
+WNL A good night sleep__ele,onestop,WNL A good night sleep,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL A good night sleep-ele.txt,2,train,val,test,train,train
+WNL A good night sleep__int,onestop,WNL A good night sleep,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL A good night sleep-int.txt,2,train,val,test,train,train
+WNL A good night sleep__adv,onestop,WNL A good night sleep,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL A good night sleep-adv.txt,2,train,val,test,train,train
+WNL Apple__ele,onestop,WNL Apple,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Apple-ele.txt,2,train,val,test,train,train
+WNL Apple__int,onestop,WNL Apple,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Apple-int.txt,2,train,val,test,train,train
+WNL Apple__adv,onestop,WNL Apple,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Apple-adv.txt,2,train,val,test,train,train
+WNL Arctic Ramadan__ele,onestop,WNL Arctic Ramadan,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Arctic Ramadan-ele.txt,1,val,test,train,train,train
+WNL Arctic Ramadan__int,onestop,WNL Arctic Ramadan,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Arctic Ramadan-int.txt,1,val,test,train,train,train
+WNL Arctic Ramadan__adv,onestop,WNL Arctic Ramadan,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Arctic Ramadan-adv.txt,1,val,test,train,train,train
+WNL Are MOOCs the future__ele,onestop,WNL Are MOOCs the future,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Are MOOCs the future-ele.txt,0,test,train,train,train,val
+WNL Are MOOCs the future__int,onestop,WNL Are MOOCs the future,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Are MOOCs the future-int.txt,0,test,train,train,train,val
+WNL Are MOOCs the future__adv,onestop,WNL Are MOOCs the future,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Are MOOCs the future-adv.txt,0,test,train,train,train,val
+WNL Bangladesh factory owners__ele,onestop,WNL Bangladesh factory owners,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Bangladesh factory owners-ele.txt,0,test,train,train,train,val
+WNL Bangladesh factory owners__int,onestop,WNL Bangladesh factory owners,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Bangladesh factory owners-int.txt,0,test,train,train,train,val
+WNL Bangladesh factory owners__adv,onestop,WNL Bangladesh factory owners,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Bangladesh factory owners-adv.txt,0,test,train,train,train,val
+WNL Bangladeshi organization__ele,onestop,WNL Bangladeshi organization,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Bangladeshi organization-ele.txt,4,train,train,train,val,test
+WNL Bangladeshi organization__int,onestop,WNL Bangladeshi organization,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Bangladeshi organization-int.txt,4,train,train,train,val,test
+WNL Bangladeshi organization__adv,onestop,WNL Bangladeshi organization,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Bangladeshi organization-adv.txt,4,train,train,train,val,test
+WNL Barack Obama__ele,onestop,WNL Barack Obama,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Barack Obama-ele.txt,3,train,train,val,test,train
+WNL Barack Obama__int,onestop,WNL Barack Obama,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Barack Obama-int.txt,3,train,train,val,test,train
+WNL Barack Obama__adv,onestop,WNL Barack Obama,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Barack Obama-adv.txt,3,train,train,val,test,train
+WNL Basic phone logs__ele,onestop,WNL Basic phone logs,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Basic phone logs-ele.txt,2,train,val,test,train,train
+WNL Basic phone logs__int,onestop,WNL Basic phone logs,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Basic phone logs-int.txt,2,train,val,test,train,train
+WNL Basic phone logs__adv,onestop,WNL Basic phone logs,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Basic phone logs-adv.txt,2,train,val,test,train,train
+WNL Billionaires__ele,onestop,WNL Billionaires,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Billionaires-ele.txt,3,train,train,val,test,train
+WNL Billionaires__int,onestop,WNL Billionaires,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Billionaires-int.txt,3,train,train,val,test,train
+WNL Billionaires__adv,onestop,WNL Billionaires,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Billionaires-adv.txt,3,train,train,val,test,train
+WNL Black Friday__ele,onestop,WNL Black Friday,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Black Friday-ele.txt,3,train,train,val,test,train
+WNL Black Friday__int,onestop,WNL Black Friday,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Black Friday-int.txt,3,train,train,val,test,train
+WNL Black Friday__adv,onestop,WNL Black Friday,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Black Friday-adv.txt,3,train,train,val,test,train
+WNL Bogus Allergy__ele,onestop,WNL Bogus Allergy,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Bogus Allergy-ele.txt,3,train,train,val,test,train
+WNL Bogus Allergy__int,onestop,WNL Bogus Allergy,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Bogus Allergy-int.txt,3,train,train,val,test,train
+WNL Bogus Allergy__adv,onestop,WNL Bogus Allergy,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Bogus Allergy-adv.txt,3,train,train,val,test,train
+WNL Bright Future__ele,onestop,WNL Bright Future,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Bright Future-ele.txt,4,train,train,train,val,test
+WNL Bright Future__int,onestop,WNL Bright Future,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Bright Future-int.txt,4,train,train,train,val,test
+WNL Bright Future__adv,onestop,WNL Bright Future,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Bright Future-adv.txt,4,train,train,train,val,test
+WNL Brown bears__ele,onestop,WNL Brown bears,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Brown bears-ele.txt,1,val,test,train,train,train
+WNL Brown bears__int,onestop,WNL Brown bears,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Brown bears-int.txt,1,val,test,train,train,train
+WNL Brown bears__adv,onestop,WNL Brown bears,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Brown bears-adv.txt,1,val,test,train,train,train
+WNL Calais Migrants__ele,onestop,WNL Calais Migrants,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Calais Migrants-ele.txt,0,test,train,train,train,val
+WNL Calais Migrants__int,onestop,WNL Calais Migrants,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Calais Migrants-int.txt,0,test,train,train,train,val
+WNL Calais Migrants__adv,onestop,WNL Calais Migrants,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Calais Migrants-adv.txt,0,test,train,train,train,val
+WNL Can the US__ele,onestop,WNL Can the US,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Can the US-ele.txt,1,val,test,train,train,train
+WNL Can the US__int,onestop,WNL Can the US,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Can the US-int.txt,1,val,test,train,train,train
+WNL Can the US__adv,onestop,WNL Can the US,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Can the US-adv.txt,1,val,test,train,train,train
+WNL Canadian Pair__ele,onestop,WNL Canadian Pair,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Canadian Pair-ele.txt,2,train,val,test,train,train
+WNL Canadian Pair__int,onestop,WNL Canadian Pair,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Canadian Pair-int.txt,2,train,val,test,train,train
+WNL Canadian Pair__adv,onestop,WNL Canadian Pair,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Canadian Pair-adv.txt,2,train,val,test,train,train
+WNL Castaway__ele,onestop,WNL Castaway,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Castaway-ele.txt,2,train,val,test,train,train
+WNL Castaway__int,onestop,WNL Castaway,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Castaway-int.txt,2,train,val,test,train,train
+WNL Castaway__adv,onestop,WNL Castaway,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Castaway-adv.txt,2,train,val,test,train,train
+WNL Changing India__ele,onestop,WNL Changing India,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Changing India-ele.txt,3,train,train,val,test,train
+WNL Changing India__int,onestop,WNL Changing India,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Changing India-int.txt,3,train,train,val,test,train
+WNL Changing India__adv,onestop,WNL Changing India,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Changing India-adv.txt,3,train,train,val,test,train
+WNL Coloring Books__ele,onestop,WNL Coloring Books,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Coloring Books-ele.txt,1,val,test,train,train,train
+WNL Coloring Books__int,onestop,WNL Coloring Books,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Coloring Books-int.txt,1,val,test,train,train,train
+WNL Coloring Books__adv,onestop,WNL Coloring Books,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Coloring Books-adv.txt,1,val,test,train,train,train
+WNL Criminal Links__ele,onestop,WNL Criminal Links,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Criminal Links-ele.txt,0,test,train,train,train,val
+WNL Criminal Links__int,onestop,WNL Criminal Links,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Criminal Links-int.txt,0,test,train,train,train,val
+WNL Criminal Links__adv,onestop,WNL Criminal Links,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Criminal Links-adv.txt,0,test,train,train,train,val
+WNL Cuba__ele,onestop,WNL Cuba,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Cuba-ele.txt,1,val,test,train,train,train
+WNL Cuba__int,onestop,WNL Cuba,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Cuba-int.txt,1,val,test,train,train,train
+WNL Cuba__adv,onestop,WNL Cuba,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Cuba-adv.txt,1,val,test,train,train,train
+WNL David Bowie__ele,onestop,WNL David Bowie,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL David Bowie-ele.txt,4,train,train,train,val,test
+WNL David Bowie__int,onestop,WNL David Bowie,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL David Bowie-int.txt,4,train,train,train,val,test
+WNL David Bowie__adv,onestop,WNL David Bowie,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL David Bowie-adv.txt,4,train,train,train,val,test
+WNL David Mitchell__ele,onestop,WNL David Mitchell,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL David Mitchell-ele.txt,3,train,train,val,test,train
+WNL David Mitchell__int,onestop,WNL David Mitchell,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL David Mitchell-int.txt,3,train,train,val,test,train
+WNL David Mitchell__adv,onestop,WNL David Mitchell,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL David Mitchell-adv.txt,3,train,train,val,test,train
+WNL Drowning in rubbish__ele,onestop,WNL Drowning in rubbish,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Drowning in rubbish-ele.txt,4,train,train,train,val,test
+WNL Drowning in rubbish__int,onestop,WNL Drowning in rubbish,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Drowning in rubbish-int.txt,4,train,train,train,val,test
+WNL Drowning in rubbish__adv,onestop,WNL Drowning in rubbish,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Drowning in rubbish-adv.txt,4,train,train,train,val,test
+WNL EU Pollution__ele,onestop,WNL EU Pollution,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL EU Pollution-ele.txt,1,val,test,train,train,train
+WNL EU Pollution__int,onestop,WNL EU Pollution,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL EU Pollution-int.txt,1,val,test,train,train,train
+WNL EU Pollution__adv,onestop,WNL EU Pollution,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL EU Pollution-adv.txt,1,val,test,train,train,train
+WNL Experience__ele,onestop,WNL Experience,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Experience-ele.txt,4,train,train,train,val,test
+WNL Experience__int,onestop,WNL Experience,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Experience-int.txt,4,train,train,train,val,test
+WNL Experience__adv,onestop,WNL Experience,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Experience-adv.txt,4,train,train,train,val,test
+WNL Extinction__ele,onestop,WNL Extinction,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Extinction-ele.txt,1,val,test,train,train,train
+WNL Extinction__int,onestop,WNL Extinction,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Extinction-int.txt,1,val,test,train,train,train
+WNL Extinction__adv,onestop,WNL Extinction,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Extinction-adv.txt,1,val,test,train,train,train
+WNL Extreme heat__ele,onestop,WNL Extreme heat,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Extreme heat-ele.txt,1,val,test,train,train,train
+WNL Extreme heat__int,onestop,WNL Extreme heat,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Extreme heat-int.txt,1,val,test,train,train,train
+WNL Extreme heat__adv,onestop,WNL Extreme heat,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Extreme heat-adv.txt,1,val,test,train,train,train
+WNL FIFA__ele,onestop,WNL FIFA,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL FIFA-ele.txt,0,test,train,train,train,val
+WNL FIFA__int,onestop,WNL FIFA,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL FIFA-int.txt,0,test,train,train,train,val
+WNL FIFA__adv,onestop,WNL FIFA,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL FIFA-adv.txt,0,test,train,train,train,val
+WNL Fifth of young adults__ele,onestop,WNL Fifth of young adults,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Fifth of young adults-ele.txt,2,train,val,test,train,train
+WNL Fifth of young adults__int,onestop,WNL Fifth of young adults,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Fifth of young adults-int.txt,2,train,val,test,train,train
+WNL Fifth of young adults__adv,onestop,WNL Fifth of young adults,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Fifth of young adults-adv.txt,2,train,val,test,train,train
+WNL First female coach__ele,onestop,WNL First female coach,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL First female coach-ele.txt,4,train,train,train,val,test
+WNL First female coach__int,onestop,WNL First female coach,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL First female coach-int.txt,4,train,train,train,val,test
+WNL First female coach__adv,onestop,WNL First female coach,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL First female coach-adv.txt,4,train,train,train,val,test
+WNL First high resolution images__ele,onestop,WNL First high resolution images,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL First high resolution images-ele.txt,4,train,train,train,val,test
+WNL First high resolution images__int,onestop,WNL First high resolution images,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL First high resolution images-int.txt,4,train,train,train,val,test
+WNL First high resolution images__adv,onestop,WNL First high resolution images,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL First high resolution images-adv.txt,4,train,train,train,val,test
+WNL Five jobs__ele,onestop,WNL Five jobs,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Five jobs-ele.txt,2,train,val,test,train,train
+WNL Five jobs__int,onestop,WNL Five jobs,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Five jobs-int.txt,2,train,val,test,train,train
+WNL Five jobs__adv,onestop,WNL Five jobs,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Five jobs-adv.txt,2,train,val,test,train,train
+WNL Four new elements__ele,onestop,WNL Four new elements,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Four new elements-ele.txt,2,train,val,test,train,train
+WNL Four new elements__int,onestop,WNL Four new elements,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Four new elements-int.txt,2,train,val,test,train,train
+WNL Four new elements__adv,onestop,WNL Four new elements,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Four new elements-adv.txt,2,train,val,test,train,train
+WNL Glastonbury__ele,onestop,WNL Glastonbury,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Glastonbury-ele.txt,2,train,val,test,train,train
+WNL Glastonbury__int,onestop,WNL Glastonbury,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Glastonbury-int.txt,2,train,val,test,train,train
+WNL Glastonbury__adv,onestop,WNL Glastonbury,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Glastonbury-adv.txt,2,train,val,test,train,train
+WNL Goodbye fish and chips__ele,onestop,WNL Goodbye fish and chips,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Goodbye fish and chips-ele.txt,3,train,train,val,test,train
+WNL Goodbye fish and chips__int,onestop,WNL Goodbye fish and chips,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Goodbye fish and chips-int.txt,3,train,train,val,test,train
+WNL Goodbye fish and chips__adv,onestop,WNL Goodbye fish and chips,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Goodbye fish and chips-adv.txt,3,train,train,val,test,train
+WNL Google boss__ele,onestop,WNL Google boss,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Google boss-ele.txt,3,train,train,val,test,train
+WNL Google boss__int,onestop,WNL Google boss,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Google boss-int.txt,3,train,train,val,test,train
+WNL Google boss__adv,onestop,WNL Google boss,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Google boss-adv.txt,3,train,train,val,test,train
+WNL Google car__ele,onestop,WNL Google car,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Google car-ele.txt,1,val,test,train,train,train
+WNL Google car__int,onestop,WNL Google car,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Google car-int.txt,1,val,test,train,train,train
+WNL Google car__adv,onestop,WNL Google car,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Google car-adv.txt,1,val,test,train,train,train
+WNL How downtown Abbey__ele,onestop,WNL How downtown Abbey,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL How downtown Abbey-ele.txt,4,train,train,train,val,test
+WNL How downtown Abbey__int,onestop,WNL How downtown Abbey,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL How downtown Abbey-int.txt,4,train,train,train,val,test
+WNL How downtown Abbey__adv,onestop,WNL How downtown Abbey,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL How downtown Abbey-adv.txt,4,train,train,train,val,test
+WNL I confused my numbers__ele,onestop,WNL I confused my numbers,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL I confused my numbers-ele.txt,4,train,train,train,val,test
+WNL I confused my numbers__int,onestop,WNL I confused my numbers,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL I confused my numbers-int.txt,4,train,train,train,val,test
+WNL I confused my numbers__adv,onestop,WNL I confused my numbers,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL I confused my numbers-adv.txt,4,train,train,train,val,test
+WNL Icebucket challenge__ele,onestop,WNL Icebucket challenge,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Icebucket challenge-ele.txt,3,train,train,val,test,train
+WNL Icebucket challenge__int,onestop,WNL Icebucket challenge,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Icebucket challenge-int.txt,3,train,train,val,test,train
+WNL Icebucket challenge__adv,onestop,WNL Icebucket challenge,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Icebucket challenge-adv.txt,3,train,train,val,test,train
+WNL Icelandic names__ele,onestop,WNL Icelandic names,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Icelandic names-ele.txt,0,test,train,train,train,val
+WNL Icelandic names__int,onestop,WNL Icelandic names,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Icelandic names-int.txt,0,test,train,train,train,val
+WNL Icelandic names__adv,onestop,WNL Icelandic names,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Icelandic names-adv.txt,0,test,train,train,train,val
+WNL In flight__ele,onestop,WNL In flight,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL In flight-ele.txt,2,train,val,test,train,train
+WNL In flight__int,onestop,WNL In flight,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL In flight-int.txt,2,train,val,test,train,train
+WNL In flight__adv,onestop,WNL In flight,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL In flight-adv.txt,2,train,val,test,train,train
+WNL India's rich__ele,onestop,WNL India's rich,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL India's rich-ele.txt,3,train,train,val,test,train
+WNL India's rich__int,onestop,WNL India's rich,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL India's rich-int.txt,3,train,train,val,test,train
+WNL India's rich__adv,onestop,WNL India's rich,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL India's rich-adv.txt,3,train,train,val,test,train
+WNL Inky the octopus__ele,onestop,WNL Inky the octopus,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Inky the octopus-ele.txt,1,val,test,train,train,train
+WNL Inky the octopus__int,onestop,WNL Inky the octopus,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Inky the octopus-int.txt,1,val,test,train,train,train
+WNL Inky the octopus__adv,onestop,WNL Inky the octopus,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Inky the octopus-adv.txt,1,val,test,train,train,train
+WNL Inventions__ele,onestop,WNL Inventions,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Inventions-ele.txt,4,train,train,train,val,test
+WNL Inventions__int,onestop,WNL Inventions,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Inventions-int.txt,4,train,train,train,val,test
+WNL Inventions__adv,onestop,WNL Inventions,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Inventions-adv.txt,4,train,train,train,val,test
+WNL JMW Turner__ele,onestop,WNL JMW Turner,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL JMW Turner-ele.txt,1,val,test,train,train,train
+WNL JMW Turner__int,onestop,WNL JMW Turner,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL JMW Turner-int.txt,1,val,test,train,train,train
+WNL JMW Turner__adv,onestop,WNL JMW Turner,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL JMW Turner-adv.txt,1,val,test,train,train,train
+WNL Japan__ele,onestop,WNL Japan,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Japan-ele.txt,0,test,train,train,train,val
+WNL Japan__int,onestop,WNL Japan,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Japan-int.txt,0,test,train,train,train,val
+WNL Japan__adv,onestop,WNL Japan,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Japan-adv.txt,0,test,train,train,train,val
+WNL John Lewis__ele,onestop,WNL John Lewis,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL John Lewis-ele.txt,3,train,train,val,test,train
+WNL John Lewis__int,onestop,WNL John Lewis,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL John Lewis-int.txt,3,train,train,val,test,train
+WNL John Lewis__adv,onestop,WNL John Lewis,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL John Lewis-adv.txt,3,train,train,val,test,train
+WNL Kate Bush__ele,onestop,WNL Kate Bush,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Kate Bush-ele.txt,2,train,val,test,train,train
+WNL Kate Bush__int,onestop,WNL Kate Bush,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Kate Bush-int.txt,2,train,val,test,train,train
+WNL Kate Bush__adv,onestop,WNL Kate Bush,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Kate Bush-adv.txt,2,train,val,test,train,train
+WNL Kiruna__ele,onestop,WNL Kiruna,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Kiruna-ele.txt,1,val,test,train,train,train
+WNL Kiruna__int,onestop,WNL Kiruna,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Kiruna-int.txt,1,val,test,train,train,train
+WNL Kiruna__adv,onestop,WNL Kiruna,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Kiruna-adv.txt,1,val,test,train,train,train
+WNL Lego movie__ele,onestop,WNL Lego movie,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Lego movie-ele.txt,2,train,val,test,train,train
+WNL Lego movie__int,onestop,WNL Lego movie,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Lego movie-int.txt,2,train,val,test,train,train
+WNL Lego movie__adv,onestop,WNL Lego movie,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Lego movie-adv.txt,2,train,val,test,train,train
+WNL Loneliness__ele,onestop,WNL Loneliness,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Loneliness-ele.txt,3,train,train,val,test,train
+WNL Loneliness__int,onestop,WNL Loneliness,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Loneliness-int.txt,3,train,train,val,test,train
+WNL Loneliness__adv,onestop,WNL Loneliness,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Loneliness-adv.txt,3,train,train,val,test,train
+WNL Love hormonw__ele,onestop,WNL Love hormonw,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Love hormonw-ele.txt,3,train,train,val,test,train
+WNL Love hormonw__int,onestop,WNL Love hormonw,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Love hormonw-int.txt,3,train,train,val,test,train
+WNL Love hormonw__adv,onestop,WNL Love hormonw,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Love hormonw-adv.txt,3,train,train,val,test,train
+WNL Making a killing__ele,onestop,WNL Making a killing,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Making a killing-ele.txt,2,train,val,test,train,train
+WNL Making a killing__int,onestop,WNL Making a killing,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Making a killing-int.txt,2,train,val,test,train,train
+WNL Making a killing__adv,onestop,WNL Making a killing,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Making a killing-adv.txt,2,train,val,test,train,train
+WNL Man falls__ele,onestop,WNL Man falls,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Man falls-ele.txt,0,test,train,train,train,val
+WNL Man falls__int,onestop,WNL Man falls,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Man falls-int.txt,0,test,train,train,train,val
+WNL Man falls__adv,onestop,WNL Man falls,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Man falls-adv.txt,0,test,train,train,train,val
+WNL Mars__ele,onestop,WNL Mars,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Mars-ele.txt,4,train,train,train,val,test
+WNL Mars__int,onestop,WNL Mars,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Mars-int.txt,4,train,train,train,val,test
+WNL Mars__adv,onestop,WNL Mars,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Mars-adv.txt,4,train,train,train,val,test
+WNL Men in black__ele,onestop,WNL Men in black,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Men in black-ele.txt,0,test,train,train,train,val
+WNL Men in black__int,onestop,WNL Men in black,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Men in black-int.txt,0,test,train,train,train,val
+WNL Men in black__adv,onestop,WNL Men in black,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Men in black-adv.txt,0,test,train,train,train,val
+WNL Mirrors__ele,onestop,WNL Mirrors,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Mirrors-ele.txt,1,val,test,train,train,train
+WNL Mirrors__int,onestop,WNL Mirrors,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Mirrors-int.txt,1,val,test,train,train,train
+WNL Mirrors__adv,onestop,WNL Mirrors,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Mirrors-adv.txt,1,val,test,train,train,train
+WNL Morocco__ele,onestop,WNL Morocco,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Morocco-ele.txt,0,test,train,train,train,val
+WNL Morocco__int,onestop,WNL Morocco,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Morocco-int.txt,0,test,train,train,train,val
+WNL Morocco__adv,onestop,WNL Morocco,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Morocco-adv.txt,0,test,train,train,train,val
+WNL Music__ele,onestop,WNL Music,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Music-ele.txt,1,val,test,train,train,train
+WNL Music__int,onestop,WNL Music,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Music-int.txt,1,val,test,train,train,train
+WNL Music__adv,onestop,WNL Music,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Music-adv.txt,1,val,test,train,train,train
+WNL Mystery Shopper__ele,onestop,WNL Mystery Shopper,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Mystery Shopper-ele.txt,3,train,train,val,test,train
+WNL Mystery Shopper__int,onestop,WNL Mystery Shopper,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Mystery Shopper-int.txt,3,train,train,val,test,train
+WNL Mystery Shopper__adv,onestop,WNL Mystery Shopper,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Mystery Shopper-adv.txt,3,train,train,val,test,train
+WNL NASA Astronaut__ele,onestop,WNL NASA Astronaut,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL NASA Astronaut-ele.txt,2,train,val,test,train,train
+WNL NASA Astronaut__int,onestop,WNL NASA Astronaut,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL NASA Astronaut-int.txt,2,train,val,test,train,train
+WNL NASA Astronaut__adv,onestop,WNL NASA Astronaut,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL NASA Astronaut-adv.txt,2,train,val,test,train,train
+WNL Neuroscientists__ele,onestop,WNL Neuroscientists,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Neuroscientists-ele.txt,4,train,train,train,val,test
+WNL Neuroscientists__int,onestop,WNL Neuroscientists,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Neuroscientists-int.txt,4,train,train,train,val,test
+WNL Neuroscientists__adv,onestop,WNL Neuroscientists,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Neuroscientists-adv.txt,4,train,train,train,val,test
+WNL New Orleans__ele,onestop,WNL New Orleans,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL New Orleans-ele.txt,2,train,val,test,train,train
+WNL New Orleans__int,onestop,WNL New Orleans,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL New Orleans-int.txt,2,train,val,test,train,train
+WNL New Orleans__adv,onestop,WNL New Orleans,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL New Orleans-adv.txt,2,train,val,test,train,train
+WNL Nigerian low tech__ele,onestop,WNL Nigerian low tech,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Nigerian low tech-ele.txt,2,train,val,test,train,train
+WNL Nigerian low tech__int,onestop,WNL Nigerian low tech,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Nigerian low tech-int.txt,2,train,val,test,train,train
+WNL Nigerian low tech__adv,onestop,WNL Nigerian low tech,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Nigerian low tech-adv.txt,2,train,val,test,train,train
+WNL Noise pollution __ele,onestop,WNL Noise pollution ,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Noise pollution -ele.txt,3,train,train,val,test,train
+WNL Noise pollution __int,onestop,WNL Noise pollution ,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Noise pollution -int.txt,3,train,train,val,test,train
+WNL Noise pollution __adv,onestop,WNL Noise pollution ,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Noise pollution -adv.txt,3,train,train,val,test,train
+WNL Novel way__ele,onestop,WNL Novel way,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Novel way-ele.txt,0,test,train,train,train,val
+WNL Novel way__int,onestop,WNL Novel way,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Novel way-int.txt,0,test,train,train,train,val
+WNL Novel way__adv,onestop,WNL Novel way,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Novel way-adv.txt,0,test,train,train,train,val
+WNL On the trail__ele,onestop,WNL On the trail,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL On the trail-ele.txt,2,train,val,test,train,train
+WNL On the trail__int,onestop,WNL On the trail,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL On the trail-int.txt,2,train,val,test,train,train
+WNL On the trail__adv,onestop,WNL On the trail,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL On the trail-adv.txt,2,train,val,test,train,train
+WNL Organic Food__ele,onestop,WNL Organic Food,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Organic Food-ele.txt,3,train,train,val,test,train
+WNL Organic Food__int,onestop,WNL Organic Food,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Organic Food-int.txt,3,train,train,val,test,train
+WNL Organic Food__adv,onestop,WNL Organic Food,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Organic Food-adv.txt,3,train,train,val,test,train
+WNL Pacific Islanders__ele,onestop,WNL Pacific Islanders,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Pacific Islanders-ele.txt,1,val,test,train,train,train
+WNL Pacific Islanders__int,onestop,WNL Pacific Islanders,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Pacific Islanders-int.txt,1,val,test,train,train,train
+WNL Pacific Islanders__adv,onestop,WNL Pacific Islanders,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Pacific Islanders-adv.txt,1,val,test,train,train,train
+WNL Pizza chain__ele,onestop,WNL Pizza chain,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Pizza chain-ele.txt,0,test,train,train,train,val
+WNL Pizza chain__int,onestop,WNL Pizza chain,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Pizza chain-int.txt,0,test,train,train,train,val
+WNL Pizza chain__adv,onestop,WNL Pizza chain,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Pizza chain-adv.txt,0,test,train,train,train,val
+WNL Planet__ele,onestop,WNL Planet,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Planet-ele.txt,2,train,val,test,train,train
+WNL Planet__int,onestop,WNL Planet,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Planet-int.txt,2,train,val,test,train,train
+WNL Planet__adv,onestop,WNL Planet,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Planet-adv.txt,2,train,val,test,train,train
+WNL Poverty__ele,onestop,WNL Poverty,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Poverty-ele.txt,2,train,val,test,train,train
+WNL Poverty__int,onestop,WNL Poverty,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Poverty-int.txt,2,train,val,test,train,train
+WNL Poverty__adv,onestop,WNL Poverty,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Poverty-adv.txt,2,train,val,test,train,train
+WNL Revolution__ele,onestop,WNL Revolution,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Revolution-ele.txt,3,train,train,val,test,train
+WNL Revolution__int,onestop,WNL Revolution,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Revolution-int.txt,3,train,train,val,test,train
+WNL Revolution__adv,onestop,WNL Revolution,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Revolution-adv.txt,3,train,train,val,test,train
+WNL Rwanda__ele,onestop,WNL Rwanda,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Rwanda-ele.txt,0,test,train,train,train,val
+WNL Rwanda__int,onestop,WNL Rwanda,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Rwanda-int.txt,0,test,train,train,train,val
+WNL Rwanda__adv,onestop,WNL Rwanda,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Rwanda-adv.txt,0,test,train,train,train,val
+WNL Satnav__ele,onestop,WNL Satnav,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Satnav-ele.txt,4,train,train,train,val,test
+WNL Satnav__int,onestop,WNL Satnav,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Satnav-int.txt,4,train,train,train,val,test
+WNL Satnav__adv,onestop,WNL Satnav,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Satnav-adv.txt,4,train,train,train,val,test
+WNL Scarlett__ele,onestop,WNL Scarlett,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Scarlett-ele.txt,4,train,train,train,val,test
+WNL Scarlett__int,onestop,WNL Scarlett,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Scarlett-int.txt,4,train,train,train,val,test
+WNL Scarlett__adv,onestop,WNL Scarlett,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Scarlett-adv.txt,4,train,train,train,val,test
+WNL School__ele,onestop,WNL School,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL School-ele.txt,0,test,train,train,train,val
+WNL School__int,onestop,WNL School,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL School-int.txt,0,test,train,train,train,val
+WNL School__adv,onestop,WNL School,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL School-adv.txt,0,test,train,train,train,val
+WNL School Sports__ele,onestop,WNL School Sports,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL School Sports-ele.txt,0,test,train,train,train,val
+WNL School Sports__int,onestop,WNL School Sports,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL School Sports-int.txt,0,test,train,train,train,val
+WNL School Sports__adv,onestop,WNL School Sports,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL School Sports-adv.txt,0,test,train,train,train,val
+WNL Scientist__ele,onestop,WNL Scientist,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Scientist-ele.txt,4,train,train,train,val,test
+WNL Scientist__int,onestop,WNL Scientist,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Scientist-int.txt,4,train,train,train,val,test
+WNL Scientist__adv,onestop,WNL Scientist,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Scientist-adv.txt,4,train,train,train,val,test
+WNL Scottish referendum__ele,onestop,WNL Scottish referendum,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Scottish referendum-ele.txt,1,val,test,train,train,train
+WNL Scottish referendum__int,onestop,WNL Scottish referendum,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Scottish referendum-int.txt,1,val,test,train,train,train
+WNL Scottish referendum__adv,onestop,WNL Scottish referendum,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Scottish referendum-adv.txt,1,val,test,train,train,train
+WNL SeaWorld__ele,onestop,WNL SeaWorld,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL SeaWorld-ele.txt,3,train,train,val,test,train
+WNL SeaWorld__int,onestop,WNL SeaWorld,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL SeaWorld-int.txt,3,train,train,val,test,train
+WNL SeaWorld__adv,onestop,WNL SeaWorld,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL SeaWorld-adv.txt,3,train,train,val,test,train
+WNL Shakespeare__ele,onestop,WNL Shakespeare,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Shakespeare-ele.txt,1,val,test,train,train,train
+WNL Shakespeare__int,onestop,WNL Shakespeare,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Shakespeare-int.txt,1,val,test,train,train,train
+WNL Shakespeare__adv,onestop,WNL Shakespeare,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Shakespeare-adv.txt,1,val,test,train,train,train
+WNL Ships noise__ele,onestop,WNL Ships noise,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Ships noise-ele.txt,3,train,train,val,test,train
+WNL Ships noise__int,onestop,WNL Ships noise,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Ships noise-int.txt,3,train,train,val,test,train
+WNL Ships noise__adv,onestop,WNL Ships noise,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Ships noise-adv.txt,3,train,train,val,test,train
+WNL Shocking__ele,onestop,WNL Shocking,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Shocking-ele.txt,2,train,val,test,train,train
+WNL Shocking__int,onestop,WNL Shocking,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Shocking-int.txt,2,train,val,test,train,train
+WNL Shocking__adv,onestop,WNL Shocking,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Shocking-adv.txt,2,train,val,test,train,train
+WNL Shops__ele,onestop,WNL Shops,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Shops-ele.txt,1,val,test,train,train,train
+WNL Shops__int,onestop,WNL Shops,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Shops-int.txt,1,val,test,train,train,train
+WNL Shops__adv,onestop,WNL Shops,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Shops-adv.txt,1,val,test,train,train,train
+WNL Six year olds__ele,onestop,WNL Six year olds,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Six year olds-ele.txt,0,test,train,train,train,val
+WNL Six year olds__int,onestop,WNL Six year olds,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Six year olds-int.txt,0,test,train,train,train,val
+WNL Six year olds__adv,onestop,WNL Six year olds,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Six year olds-adv.txt,0,test,train,train,train,val
+WNL Spain Robin Hood__ele,onestop,WNL Spain Robin Hood,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Spain Robin Hood-ele.txt,3,train,train,val,test,train
+WNL Spain Robin Hood__int,onestop,WNL Spain Robin Hood,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Spain Robin Hood-int.txt,3,train,train,val,test,train
+WNL Spain Robin Hood__adv,onestop,WNL Spain Robin Hood,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Spain Robin Hood-adv.txt,3,train,train,val,test,train
+WNL Spain Wetlands__ele,onestop,WNL Spain Wetlands,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Spain Wetlands-ele.txt,3,train,train,val,test,train
+WNL Spain Wetlands__int,onestop,WNL Spain Wetlands,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Spain Wetlands-int.txt,3,train,train,val,test,train
+WNL Spain Wetlands__adv,onestop,WNL Spain Wetlands,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Spain Wetlands-adv.txt,3,train,train,val,test,train
+WNL Star Wars__ele,onestop,WNL Star Wars,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Star Wars-ele.txt,4,train,train,train,val,test
+WNL Star Wars__int,onestop,WNL Star Wars,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Star Wars-int.txt,4,train,train,train,val,test
+WNL Star Wars__adv,onestop,WNL Star Wars,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Star Wars-adv.txt,4,train,train,train,val,test
+WNL Still no flying cars__ele,onestop,WNL Still no flying cars,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Still no flying cars-ele.txt,0,test,train,train,train,val
+WNL Still no flying cars__int,onestop,WNL Still no flying cars,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Still no flying cars-int.txt,0,test,train,train,train,val
+WNL Still no flying cars__adv,onestop,WNL Still no flying cars,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Still no flying cars-adv.txt,0,test,train,train,train,val
+WNL Swarthy caveman__ele,onestop,WNL Swarthy caveman,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Swarthy caveman-ele.txt,0,test,train,train,train,val
+WNL Swarthy caveman__int,onestop,WNL Swarthy caveman,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Swarthy caveman-int.txt,0,test,train,train,train,val
+WNL Swarthy caveman__adv,onestop,WNL Swarthy caveman,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Swarthy caveman-adv.txt,0,test,train,train,train,val
+WNL Switched Babies__ele,onestop,WNL Switched Babies,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Switched Babies-ele.txt,0,test,train,train,train,val
+WNL Switched Babies__int,onestop,WNL Switched Babies,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Switched Babies-int.txt,0,test,train,train,train,val
+WNL Switched Babies__adv,onestop,WNL Switched Babies,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Switched Babies-adv.txt,0,test,train,train,train,val
+WNL Ten ideas__ele,onestop,WNL Ten ideas,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Ten ideas-ele.txt,2,train,val,test,train,train
+WNL Ten ideas__int,onestop,WNL Ten ideas,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Ten ideas-int.txt,2,train,val,test,train,train
+WNL Ten ideas__adv,onestop,WNL Ten ideas,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Ten ideas-adv.txt,2,train,val,test,train,train
+WNL The Greek island__ele,onestop,WNL The Greek island,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL The Greek island-ele.txt,2,train,val,test,train,train
+WNL The Greek island__int,onestop,WNL The Greek island,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL The Greek island-int.txt,2,train,val,test,train,train
+WNL The Greek island__adv,onestop,WNL The Greek island,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL The Greek island-adv.txt,2,train,val,test,train,train
+WNL The age of music__ele,onestop,WNL The age of music,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL The age of music-ele.txt,1,val,test,train,train,train
+WNL The age of music__int,onestop,WNL The age of music,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL The age of music-int.txt,1,val,test,train,train,train
+WNL The age of music__adv,onestop,WNL The age of music,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL The age of music-adv.txt,1,val,test,train,train,train
+WNL The last__ele,onestop,WNL The last,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL The last-ele.txt,1,val,test,train,train,train
+WNL The last__int,onestop,WNL The last,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL The last-int.txt,1,val,test,train,train,train
+WNL The last__adv,onestop,WNL The last,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL The last-adv.txt,1,val,test,train,train,train
+WNL The lightweight__ele,onestop,WNL The lightweight,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL The lightweight-ele.txt,4,train,train,train,val,test
+WNL The lightweight__int,onestop,WNL The lightweight,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL The lightweight-int.txt,4,train,train,train,val,test
+WNL The lightweight__adv,onestop,WNL The lightweight,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL The lightweight-adv.txt,4,train,train,train,val,test
+WNL The millenials__ele,onestop,WNL The millenials,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL The millenials-ele.txt,4,train,train,train,val,test
+WNL The millenials__int,onestop,WNL The millenials,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL The millenials-int.txt,4,train,train,train,val,test
+WNL The millenials__adv,onestop,WNL The millenials,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL The millenials-adv.txt,4,train,train,train,val,test
+WNL Tributes__ele,onestop,WNL Tributes,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Tributes-ele.txt,4,train,train,train,val,test
+WNL Tributes__int,onestop,WNL Tributes,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Tributes-int.txt,4,train,train,train,val,test
+WNL Tributes__adv,onestop,WNL Tributes,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Tributes-adv.txt,4,train,train,train,val,test
+WNL Use of e-cig__ele,onestop,WNL Use of e-cig,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Use of e-cig-ele.txt,1,val,test,train,train,train
+WNL Use of e-cig__int,onestop,WNL Use of e-cig,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Use of e-cig-int.txt,1,val,test,train,train,train
+WNL Use of e-cig__adv,onestop,WNL Use of e-cig,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Use of e-cig-adv.txt,1,val,test,train,train,train
+WNL Vienna__ele,onestop,WNL Vienna,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Vienna-ele.txt,3,train,train,val,test,train
+WNL Vienna__int,onestop,WNL Vienna,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Vienna-int.txt,3,train,train,val,test,train
+WNL Vienna__adv,onestop,WNL Vienna,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Vienna-adv.txt,3,train,train,val,test,train
+WNL Waiters__ele,onestop,WNL Waiters,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Waiters-ele.txt,1,val,test,train,train,train
+WNL Waiters__int,onestop,WNL Waiters,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Waiters-int.txt,1,val,test,train,train,train
+WNL Waiters__adv,onestop,WNL Waiters,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Waiters-adv.txt,1,val,test,train,train,train
+WNL Ways Facebook changed__ele,onestop,WNL Ways Facebook changed,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Ways Facebook changed-ele.txt,0,test,train,train,train,val
+WNL Ways Facebook changed__int,onestop,WNL Ways Facebook changed,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Ways Facebook changed-int.txt,0,test,train,train,train,val
+WNL Ways Facebook changed__adv,onestop,WNL Ways Facebook changed,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Ways Facebook changed-adv.txt,0,test,train,train,train,val
+WNL We must__ele,onestop,WNL We must,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL We must-ele.txt,1,val,test,train,train,train
+WNL We must__int,onestop,WNL We must,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL We must-int.txt,1,val,test,train,train,train
+WNL We must__adv,onestop,WNL We must,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL We must-adv.txt,1,val,test,train,train,train
+WNL Wealth therapy__ele,onestop,WNL Wealth therapy,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Wealth therapy-ele.txt,3,train,train,val,test,train
+WNL Wealth therapy__int,onestop,WNL Wealth therapy,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Wealth therapy-int.txt,3,train,train,val,test,train
+WNL Wealth therapy__adv,onestop,WNL Wealth therapy,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Wealth therapy-adv.txt,3,train,train,val,test,train
+WNL What does Apple__ele,onestop,WNL What does Apple,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL What does Apple-ele.txt,1,val,test,train,train,train
+WNL What does Apple__int,onestop,WNL What does Apple,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL What does Apple-int.txt,1,val,test,train,train,train
+WNL What does Apple__adv,onestop,WNL What does Apple,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL What does Apple-adv.txt,1,val,test,train,train,train
+WNL What is world's__ele,onestop,WNL What is world's,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL What is world's-ele.txt,3,train,train,val,test,train
+WNL What is world's__int,onestop,WNL What is world's,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL What is world's-int.txt,3,train,train,val,test,train
+WNL What is world's__adv,onestop,WNL What is world's,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL What is world's-adv.txt,3,train,train,val,test,train
+WNL What's the secret__ele,onestop,WNL What's the secret,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL What's the secret-ele.txt,0,test,train,train,train,val
+WNL What's the secret__int,onestop,WNL What's the secret,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL What's the secret-int.txt,0,test,train,train,train,val
+WNL What's the secret__adv,onestop,WNL What's the secret,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL What's the secret-adv.txt,0,test,train,train,train,val
+WNL Who can stop Trump__ele,onestop,WNL Who can stop Trump,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Who can stop Trump-ele.txt,1,val,test,train,train,train
+WNL Who can stop Trump__int,onestop,WNL Who can stop Trump,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Who can stop Trump-int.txt,1,val,test,train,train,train
+WNL Who can stop Trump__adv,onestop,WNL Who can stop Trump,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Who can stop Trump-adv.txt,1,val,test,train,train,train
+WNL Who invented__ele,onestop,WNL Who invented,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Who invented-ele.txt,2,train,val,test,train,train
+WNL Who invented__int,onestop,WNL Who invented,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Who invented-int.txt,2,train,val,test,train,train
+WNL Who invented__adv,onestop,WNL Who invented,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Who invented-adv.txt,2,train,val,test,train,train
+WNL Why are people so wrong__ele,onestop,WNL Why are people so wrong,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Why are people so wrong-ele.txt,0,test,train,train,train,val
+WNL Why are people so wrong__int,onestop,WNL Why are people so wrong,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Why are people so wrong-int.txt,0,test,train,train,train,val
+WNL Why are people so wrong__adv,onestop,WNL Why are people so wrong,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Why are people so wrong-adv.txt,0,test,train,train,train,val
+WNL Why we should __ele,onestop,WNL Why we should ,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Why we should -ele.txt,4,train,train,train,val,test
+WNL Why we should __int,onestop,WNL Why we should ,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Why we should -int.txt,4,train,train,train,val,test
+WNL Why we should __adv,onestop,WNL Why we should ,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Why we should -adv.txt,4,train,train,train,val,test
+WNL Why you should start work at 10__ele,onestop,WNL Why you should start work at 10,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Why you should start work at 10-ele.txt,3,train,train,val,test,train
+WNL Why you should start work at 10__int,onestop,WNL Why you should start work at 10,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Why you should start work at 10-int.txt,3,train,train,val,test,train
+WNL Why you should start work at 10__adv,onestop,WNL Why you should start work at 10,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Why you should start work at 10-adv.txt,3,train,train,val,test,train
+WNL Will drones__ele,onestop,WNL Will drones,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Will drones-ele.txt,3,train,train,val,test,train
+WNL Will drones__int,onestop,WNL Will drones,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Will drones-int.txt,3,train,train,val,test,train
+WNL Will drones__adv,onestop,WNL Will drones,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Will drones-adv.txt,3,train,train,val,test,train
+WNL Winter__ele,onestop,WNL Winter,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Winter-ele.txt,4,train,train,train,val,test
+WNL Winter__int,onestop,WNL Winter,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Winter-int.txt,4,train,train,train,val,test
+WNL Winter__adv,onestop,WNL Winter,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Winter-adv.txt,4,train,train,train,val,test
+WNL World Cup__ele,onestop,WNL World Cup,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL World Cup-ele.txt,1,val,test,train,train,train
+WNL World Cup__int,onestop,WNL World Cup,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL World Cup-int.txt,1,val,test,train,train,train
+WNL World Cup__adv,onestop,WNL World Cup,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL World Cup-adv.txt,1,val,test,train,train,train
+WNL Young Americans__ele,onestop,WNL Young Americans,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL Young Americans-ele.txt,2,train,val,test,train,train
+WNL Young Americans__int,onestop,WNL Young Americans,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL Young Americans-int.txt,2,train,val,test,train,train
+WNL Young Americans__adv,onestop,WNL Young Americans,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL Young Americans-adv.txt,2,train,val,test,train,train
+WNL are you a bad boyfriend__ele,onestop,WNL are you a bad boyfriend,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL are you a bad boyfriend-ele.txt,4,train,train,train,val,test
+WNL are you a bad boyfriend__int,onestop,WNL are you a bad boyfriend,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL are you a bad boyfriend-int.txt,4,train,train,train,val,test
+WNL are you a bad boyfriend__adv,onestop,WNL are you a bad boyfriend,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL are you a bad boyfriend-adv.txt,4,train,train,train,val,test
+WNL shark__ele,onestop,WNL shark,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL shark-ele.txt,4,train,train,train,val,test
+WNL shark__int,onestop,WNL shark,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL shark-int.txt,4,train,train,train,val,test
+WNL shark__adv,onestop,WNL shark,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL shark-adv.txt,4,train,train,train,val,test
+WNL six well paid jobs__ele,onestop,WNL six well paid jobs,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/WNL six well paid jobs-ele.txt,0,test,train,train,train,val
+WNL six well paid jobs__int,onestop,WNL six well paid jobs,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/WNL six well paid jobs-int.txt,0,test,train,train,train,val
+WNL six well paid jobs__adv,onestop,WNL six well paid jobs,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/WNL six well paid jobs-adv.txt,0,test,train,train,train,val
+Zero Hours__ele,onestop,Zero Hours,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/Zero Hours-ele.txt,4,train,train,train,val,test
+Zero Hours__int,onestop,Zero Hours,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/Zero Hours-int.txt,4,train,train,train,val,test
+Zero Hours__adv,onestop,Zero Hours,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/Zero Hours-adv.txt,4,train,train,train,val,test
+climate change __ele,onestop,climate change ,onestop/Texts-SeparatedByReadingLevel/Ele-Txt/climate change -ele.txt,0,test,train,train,train,val
+climate change __int,onestop,climate change ,onestop/Texts-SeparatedByReadingLevel/Int-Txt/Int-Txt/climate change -int.txt,0,test,train,train,train,val
+climate change __adv,onestop,climate change ,onestop/Texts-SeparatedByReadingLevel/Adv-Txt/climate change -adv.txt,0,test,train,train,train,val

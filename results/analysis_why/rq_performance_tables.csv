@@ -1,0 +1,241 @@
+table,model,dataset,phase_A,phase_B
+RQ2 test score (Macro-F1; UT Micro-F1),linear,OSE,0.7850,0.8044
+RQ2 test score (Macro-F1; UT Micro-F1),linear,HX,0.5365,0.5457
+RQ2 test score (Macro-F1; UT Micro-F1),linear,UT,0.5550,0.5836
+RQ2 test score (Macro-F1; UT Micro-F1),gam,OSE,0.7896,0.8086
+RQ2 test score (Macro-F1; UT Micro-F1),gam,HX,0.5356,0.5396
+RQ2 test score (Macro-F1; UT Micro-F1),gam,UT,0.5650,0.5891
+RQ2 test score (Macro-F1; UT Micro-F1),mlp,OSE,0.7978,0.7990
+RQ2 test score (Macro-F1; UT Micro-F1),mlp,HX,0.5604,0.5543
+RQ2 test score (Macro-F1; UT Micro-F1),mlp,UT,0.5993,0.6120
+RQ2 test score (Macro-F1; UT Micro-F1),kan1,OSE,0.7643,0.8007
+RQ2 test score (Macro-F1; UT Micro-F1),kan1,HX,0.5303,0.5347
+RQ2 test score (Macro-F1; UT Micro-F1),kan1,UT,0.5892,0.5797
+RQ2 test score (Macro-F1; UT Micro-F1),kandeep,OSE,0.7849,0.7777
+RQ2 test score (Macro-F1; UT Micro-F1),kandeep,HX,0.5504,0.5481
+RQ2 test score (Macro-F1; UT Micro-F1),kandeep,UT,0.5512,0.5186
+"RQ2 AUROC (macro), threshold-free",linear,OSE,0.9305,0.9324
+"RQ2 AUROC (macro), threshold-free",linear,HX,0.7200,0.7290
+"RQ2 AUROC (macro), threshold-free",linear,UT,0.9679,0.9798
+"RQ2 AUROC (macro), threshold-free",gam,OSE,0.9326,0.9338
+"RQ2 AUROC (macro), threshold-free",gam,HX,0.7312,0.7372
+"RQ2 AUROC (macro), threshold-free",gam,UT,0.9715,0.9793
+"RQ2 AUROC (macro), threshold-free",mlp,OSE,0.9323,0.9313
+"RQ2 AUROC (macro), threshold-free",mlp,HX,0.7508,0.7543
+"RQ2 AUROC (macro), threshold-free",mlp,UT,0.9774,0.9812
+"RQ2 AUROC (macro), threshold-free",kan1,OSE,0.9085,0.9270
+"RQ2 AUROC (macro), threshold-free",kan1,HX,0.7300,0.7328
+"RQ2 AUROC (macro), threshold-free",kan1,UT,0.9673,0.9767
+"RQ2 AUROC (macro), threshold-free",kandeep,OSE,0.9254,0.9118
+"RQ2 AUROC (macro), threshold-free",kandeep,HX,0.7515,0.7519
+"RQ2 AUROC (macro), threshold-free",kandeep,UT,0.9705,0.9676
+"RQ2 accuracy (OSE, HX only)",linear,OSE,0.7882,0.8070
+"RQ2 accuracy (OSE, HX only)",linear,HX,0.5463,0.5572
+"RQ2 accuracy (OSE, HX only)",linear,UT,,
+"RQ2 accuracy (OSE, HX only)",gam,OSE,0.7913,0.8111
+"RQ2 accuracy (OSE, HX only)",gam,HX,0.5646,0.5724
+"RQ2 accuracy (OSE, HX only)",gam,UT,,
+"RQ2 accuracy (OSE, HX only)",mlp,OSE,0.7994,0.8023
+"RQ2 accuracy (OSE, HX only)",mlp,HX,0.5830,0.5856
+"RQ2 accuracy (OSE, HX only)",mlp,UT,,
+"RQ2 accuracy (OSE, HX only)",kan1,OSE,0.7672,0.8034
+"RQ2 accuracy (OSE, HX only)",kan1,HX,0.5598,0.5653
+"RQ2 accuracy (OSE, HX only)",kan1,UT,,
+"RQ2 accuracy (OSE, HX only)",kandeep,OSE,0.7853,0.7817
+"RQ2 accuracy (OSE, HX only)",kandeep,HX,0.5759,0.5771
+"RQ2 accuracy (OSE, HX only)",kandeep,UT,,
+RQ2 paired difference: gam - linear,gam - linear,OSE,0.0046,0.0042
+RQ2 paired difference: gam - linear,gam - linear,HX,-0.0009,-0.0061
+RQ2 paired difference: gam - linear,gam - linear,UT,0.0100,0.0055
+RQ2 paired difference: kan1 - gam,kan1 - gam,OSE,-0.0253,-0.0079
+RQ2 paired difference: kan1 - gam,kan1 - gam,HX,-0.0053,-0.0049
+RQ2 paired difference: kan1 - gam,kan1 - gam,UT,0.0243,-0.0094
+RQ2 paired difference: kandeep - kan1,kandeep - kan1,OSE,0.0206,-0.0230
+RQ2 paired difference: kandeep - kan1,kandeep - kan1,HX,0.0202,0.0134
+RQ2 paired difference: kandeep - kan1,kandeep - kan1,UT,-0.0380,-0.0611
+RQ2 paired difference: kandeep - mlp,kandeep - mlp,OSE,-0.0129,-0.0213
+RQ2 paired difference: kandeep - mlp,kandeep - mlp,HX,-0.0100,-0.0062
+RQ2 paired difference: kandeep - mlp,kandeep - mlp,UT,-0.0481,-0.0934
+RQ2 paired difference: mlp - gam,mlp - gam,OSE,0.0082,-0.0096
+RQ2 paired difference: mlp - gam,mlp - gam,HX,0.0248,0.0147
+RQ2 paired difference: mlp - gam,mlp - gam,UT,0.0344,0.0229
+RQ1 aligned rate ↑,linear,OSE,0.6937,0.7063
+RQ1 aligned rate ↑,linear,HX,0.6471,0.6667
+RQ1 aligned rate ↑,linear,UT,0.9444,1.0000
+RQ1 aligned rate ↑,gam,OSE,0.6813,0.7042
+RQ1 aligned rate ↑,gam,HX,0.6471,0.5490
+RQ1 aligned rate ↑,gam,UT,0.9074,0.9815
+RQ1 aligned rate ↑,mlp,OSE,0.6937,0.7167
+RQ1 aligned rate ↑,mlp,HX,0.5882,0.5882
+RQ1 aligned rate ↑,mlp,UT,0.9630,1.0000
+RQ1 aligned rate ↑,kan1,OSE,0.6917,0.6562
+RQ1 aligned rate ↑,kan1,HX,0.3725,0.4706
+RQ1 aligned rate ↑,kan1,UT,0.8889,0.9074
+RQ1 aligned rate ↑,kandeep,OSE,0.6458,0.5167
+RQ1 aligned rate ↑,kandeep,HX,0.3922,0.4902
+RQ1 aligned rate ↑,kandeep,UT,0.9074,0.9444
+RQ1 opposite rate ↓,linear,OSE,0.3063,0.2938
+RQ1 opposite rate ↓,linear,HX,0.3529,0.3333
+RQ1 opposite rate ↓,linear,UT,0.0556,0.0000
+RQ1 opposite rate ↓,gam,OSE,0.3021,0.2708
+RQ1 opposite rate ↓,gam,HX,0.3529,0.3333
+RQ1 opposite rate ↓,gam,UT,0.0000,0.0000
+RQ1 opposite rate ↓,mlp,OSE,0.3063,0.2833
+RQ1 opposite rate ↓,mlp,HX,0.3725,0.3529
+RQ1 opposite rate ↓,mlp,UT,0.0000,0.0000
+RQ1 opposite rate ↓,kan1,OSE,0.2146,0.1729
+RQ1 opposite rate ↓,kan1,HX,0.3529,0.2745
+RQ1 opposite rate ↓,kan1,UT,0.0556,0.0370
+RQ1 opposite rate ↓,kandeep,OSE,0.2250,0.1375
+RQ1 opposite rate ↓,kandeep,HX,0.2941,0.2353
+RQ1 opposite rate ↓,kandeep,UT,0.0370,0.0185
+RQ1 flat rate,linear,OSE,0.0000,0.0000
+RQ1 flat rate,linear,HX,0.0000,0.0000
+RQ1 flat rate,linear,UT,0.0000,0.0000
+RQ1 flat rate,gam,OSE,0.0167,0.0250
+RQ1 flat rate,gam,HX,0.0000,0.1176
+RQ1 flat rate,gam,UT,0.0926,0.0185
+RQ1 flat rate,mlp,OSE,0.0000,0.0000
+RQ1 flat rate,mlp,HX,0.0392,0.0588
+RQ1 flat rate,mlp,UT,0.0370,0.0000
+RQ1 flat rate,kan1,OSE,0.0938,0.1708
+RQ1 flat rate,kan1,HX,0.2745,0.2549
+RQ1 flat rate,kan1,UT,0.0556,0.0556
+RQ1 flat rate,kandeep,OSE,0.1292,0.3458
+RQ1 flat rate,kandeep,HX,0.3137,0.2745
+RQ1 flat rate,kandeep,UT,0.0556,0.0370
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),linear,OSE,0.6000,0.6770
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),linear,HX,0.7060,0.5690
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),linear,UT,0.9440,1.0000
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),gam,OSE,0.6460,0.7040
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),gam,HX,0.6350,0.6270
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),gam,UT,0.8890,0.9810
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),mlp,OSE,0.6250,0.7000
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),mlp,HX,0.6820,0.5290
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),mlp,UT,0.9440,1.0000
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),kan1,OSE,0.7160,0.6690
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),kan1,HX,0.6470,0.5290
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),kan1,UT,0.8890,0.9070
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),kandeep,OSE,0.7060,0.6350
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),kandeep,HX,0.5290,0.5290
+RQ1 agreement with the data direction ↑ (this branch; HX Phase B = 40-epoch encoder),kandeep,UT,0.8440,0.9440
+RQ1 flat because the feature was pruned (this branch),linear,OSE,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),linear,HX,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),linear,UT,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),gam,OSE,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),gam,HX,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),gam,UT,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),mlp,OSE,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),mlp,HX,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),mlp,UT,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),kan1,OSE,0.0100,0.0790
+RQ1 flat because the feature was pruned (this branch),kan1,HX,0.1880,0.2750
+RQ1 flat because the feature was pruned (this branch),kan1,UT,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),kandeep,OSE,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),kandeep,HX,0.0000,0.0000
+RQ1 flat because the feature was pruned (this branch),kandeep,UT,0.0000,0.0000
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),linear,OSE,0.7221,0.7140
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),linear,HX,0.9760,0.9725
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),linear,UT,0.9796,0.9757
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),gam,OSE,0.7881,0.7525
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),gam,HX,0.9595,0.9435
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),gam,UT,0.9780,0.9822
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),mlp,OSE,0.7115,0.6818
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),mlp,HX,0.9610,0.9569
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),mlp,UT,0.9806,0.9870
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),kan1,OSE,0.7258,0.7803
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),kan1,HX,0.9601,0.9425
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),kan1,UT,0.9702,0.9833
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),kandeep,OSE,0.7732,0.7859
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),kandeep,HX,0.9127,0.9175
+RQ3 faithfulness: comprehensiveness ↑ (share of total effect),kandeep,UT,0.9627,0.9596
+RQ3 faithfulness: sufficiency ↓,linear,OSE,0.2991,0.2448
+RQ3 faithfulness: sufficiency ↓,linear,HX,0.0223,0.0291
+RQ3 faithfulness: sufficiency ↓,linear,UT,0.3207,0.3262
+RQ3 faithfulness: sufficiency ↓,gam,OSE,0.2005,0.2559
+RQ3 faithfulness: sufficiency ↓,gam,HX,0.0295,0.0491
+RQ3 faithfulness: sufficiency ↓,gam,UT,0.2146,0.2675
+RQ3 faithfulness: sufficiency ↓,mlp,OSE,0.2047,0.2233
+RQ3 faithfulness: sufficiency ↓,mlp,HX,0.1014,0.1465
+RQ3 faithfulness: sufficiency ↓,mlp,UT,0.2885,0.3320
+RQ3 faithfulness: sufficiency ↓,kan1,OSE,0.3259,0.2416
+RQ3 faithfulness: sufficiency ↓,kan1,HX,0.0320,0.0578
+RQ3 faithfulness: sufficiency ↓,kan1,UT,0.2668,0.2429
+RQ3 faithfulness: sufficiency ↓,kandeep,OSE,0.2705,0.2022
+RQ3 faithfulness: sufficiency ↓,kandeep,HX,0.0759,0.1313
+RQ3 faithfulness: sufficiency ↓,kandeep,UT,0.2561,0.2659
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),linear,OSE,0.1975,0.1694
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),linear,HX,0.1610,0.1552
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),linear,UT,0.2827,0.2880
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),gam,OSE,0.1773,0.1770
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),gam,HX,0.1544,0.1551
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),gam,UT,0.2439,0.2667
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),mlp,OSE,0.1683,0.1514
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),mlp,HX,0.1800,0.1861
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),mlp,UT,0.2554,0.2834
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),kan1,OSE,0.2027,0.1868
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),kan1,HX,0.1564,0.1531
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),kan1,UT,0.2460,0.2603
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),kandeep,OSE,0.1968,0.1803
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),kandeep,HX,0.1644,0.1748
+RQ3 faithfulness: comprehensiveness of a random ranking (floor),kandeep,UT,0.2282,0.2476
+RQ3 seed stability: global rank Spearman ↑,linear,OSE,,0.8158
+RQ3 seed stability: global rank Spearman ↑,linear,HX,,0.9893
+RQ3 seed stability: global rank Spearman ↑,linear,UT,,0.9887
+RQ3 seed stability: global rank Spearman ↑,gam,OSE,0.9877,0.8662
+RQ3 seed stability: global rank Spearman ↑,gam,HX,0.9963,0.9821
+RQ3 seed stability: global rank Spearman ↑,gam,UT,0.9867,0.9580
+RQ3 seed stability: global rank Spearman ↑,mlp,OSE,0.9301,0.7987
+RQ3 seed stability: global rank Spearman ↑,mlp,HX,0.9481,0.8987
+RQ3 seed stability: global rank Spearman ↑,mlp,UT,0.9846,0.9501
+RQ3 seed stability: global rank Spearman ↑,kan1,OSE,0.9454,0.7661
+RQ3 seed stability: global rank Spearman ↑,kan1,HX,0.9049,0.9351
+RQ3 seed stability: global rank Spearman ↑,kan1,UT,0.9990,0.9741
+RQ3 seed stability: global rank Spearman ↑,kandeep,OSE,0.8834,0.6703
+RQ3 seed stability: global rank Spearman ↑,kandeep,HX,0.9077,0.8675
+RQ3 seed stability: global rank Spearman ↑,kandeep,UT,0.8787,0.8776
+RQ3 seed stability: top-5 Jaccard ↑,linear,OSE,,0.7016
+RQ3 seed stability: top-5 Jaccard ↑,linear,HX,,1.0000
+RQ3 seed stability: top-5 Jaccard ↑,linear,UT,,1.0000
+RQ3 seed stability: top-5 Jaccard ↑,gam,OSE,0.9556,0.8889
+RQ3 seed stability: top-5 Jaccard ↑,gam,HX,1.0000,1.0000
+RQ3 seed stability: top-5 Jaccard ↑,gam,UT,0.7778,1.0000
+RQ3 seed stability: top-5 Jaccard ↑,mlp,OSE,0.8667,0.6556
+RQ3 seed stability: top-5 Jaccard ↑,mlp,HX,0.7778,0.7778
+RQ3 seed stability: top-5 Jaccard ↑,mlp,UT,1.0000,1.0000
+RQ3 seed stability: top-5 Jaccard ↑,kan1,OSE,0.8000,0.7841
+RQ3 seed stability: top-5 Jaccard ↑,kan1,HX,0.7778,1.0000
+RQ3 seed stability: top-5 Jaccard ↑,kan1,UT,1.0000,1.0000
+RQ3 seed stability: top-5 Jaccard ↑,kandeep,OSE,0.7175,0.5603
+RQ3 seed stability: top-5 Jaccard ↑,kandeep,HX,0.5079,0.5873
+RQ3 seed stability: top-5 Jaccard ↑,kandeep,UT,1.0000,1.0000
+RQ3 seed stability: per-sample rank Spearman ↑,linear,OSE,,0.6359
+RQ3 seed stability: per-sample rank Spearman ↑,linear,HX,,0.8679
+RQ3 seed stability: per-sample rank Spearman ↑,linear,UT,,0.8755
+RQ3 seed stability: per-sample rank Spearman ↑,gam,OSE,0.9413,0.5989
+RQ3 seed stability: per-sample rank Spearman ↑,gam,HX,0.9972,0.7736
+RQ3 seed stability: per-sample rank Spearman ↑,gam,UT,0.9894,0.7592
+RQ3 seed stability: per-sample rank Spearman ↑,mlp,OSE,0.8045,0.6088
+RQ3 seed stability: per-sample rank Spearman ↑,mlp,HX,0.9812,0.8492
+RQ3 seed stability: per-sample rank Spearman ↑,mlp,UT,0.9790,0.8453
+RQ3 seed stability: per-sample rank Spearman ↑,kan1,OSE,0.9246,0.6470
+RQ3 seed stability: per-sample rank Spearman ↑,kan1,HX,0.7582,0.7530
+RQ3 seed stability: per-sample rank Spearman ↑,kan1,UT,0.9351,0.8630
+RQ3 seed stability: per-sample rank Spearman ↑,kandeep,OSE,0.7669,0.5736
+RQ3 seed stability: per-sample rank Spearman ↑,kandeep,HX,0.9353,0.7707
+RQ3 seed stability: per-sample rank Spearman ↑,kandeep,UT,0.9472,0.5557
+RQ3 perturbation stability: top-5 Jaccard ↑,linear,OSE,,0.8819
+RQ3 perturbation stability: top-5 Jaccard ↑,linear,HX,,0.9608
+RQ3 perturbation stability: top-5 Jaccard ↑,linear,UT,,0.9753
+RQ3 perturbation stability: top-5 Jaccard ↑,gam,OSE,0.8699,0.8591
+RQ3 perturbation stability: top-5 Jaccard ↑,gam,HX,0.8742,0.9111
+RQ3 perturbation stability: top-5 Jaccard ↑,gam,UT,0.8237,0.9320
+RQ3 perturbation stability: top-5 Jaccard ↑,mlp,OSE,0.8913,0.8599
+RQ3 perturbation stability: top-5 Jaccard ↑,mlp,HX,0.9466,0.9321
+RQ3 perturbation stability: top-5 Jaccard ↑,mlp,UT,0.9564,0.9555
+RQ3 perturbation stability: top-5 Jaccard ↑,kan1,OSE,0.8700,0.8774
+RQ3 perturbation stability: top-5 Jaccard ↑,kan1,HX,0.8988,0.8891
+RQ3 perturbation stability: top-5 Jaccard ↑,kan1,UT,0.8534,0.9526
+RQ3 perturbation stability: top-5 Jaccard ↑,kandeep,OSE,0.8306,0.8587
+RQ3 perturbation stability: top-5 Jaccard ↑,kandeep,HX,0.8954,0.9026
+RQ3 perturbation stability: top-5 Jaccard ↑,kandeep,UT,0.8963,0.9303

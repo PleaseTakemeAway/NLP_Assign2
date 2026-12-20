@@ -1,0 +1,63 @@
+# Neutral identity-group terms (not slurs; slurs are covered by HurtLex).
+# Used for HateXplain / HateCheck features: hate speech typically combines a target group
+# mention with a negative expression, so group mentions are an interpretable signal.
+#
+# Defined a priori (2026-11-28) from the protected groups in HateCheck and common target
+# communities in hate speech research, before inspecting model results.
+# Matching: lowercase lemma n-grams (see src/phase_a/features/lexicon.py).
+# Known ambiguity: "black"/"white" also occur as colours; kept for recall.
+version: v0
+groups:
+  gender:
+    - woman
+    - women
+    - girl
+    - female
+    - feminist
+    - feminism
+    - wife
+    - lady
+  sexuality_gender_identity:
+    - gay
+    - lesbian
+    - homosexual
+    - bisexual
+    - queer
+    - lgbt
+    - lgbtq
+    - trans
+    - transgender
+  race_ethnicity:
+    - black
+    - white
+    - african
+    - asian
+    - arab
+    - hispanic
+    - latino
+    - mexican
+    - chinese
+    - indian
+  religion:
+    - muslim
+    - islam
+    - islamic
+    - jew
+    - jewish
+    - christian
+    - hindu
+    - religion
+  migration:
+    - immigrant
+    - immigration
+    - refugee
+    - migrant
+    - foreigner
+    - asylum seeker
+  disability:
+    - disabled
+    - disability
+    - autistic
+    - wheelchair
+    - deaf
+    - blind

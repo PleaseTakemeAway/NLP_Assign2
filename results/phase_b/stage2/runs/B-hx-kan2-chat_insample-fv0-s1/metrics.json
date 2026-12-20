@@ -1,0 +1,75 @@
+{
+  "val": {
+    "accuracy": 0.5759625390218522,
+    "macro_f1": 0.5484916269250952,
+    "auroc_macro": 0.7504543051495606,
+    "f1__normal": 0.6477404403244496,
+    "f1__offensive": 0.38819523269012485,
+    "f1__hatespeech": 0.6095392077607114
+  },
+  "test": {
+    "accuracy": 0.58004158004158,
+    "macro_f1": 0.554778226182111,
+    "auroc_macro": 0.7524858407468432,
+    "f1__normal": 0.6453900709219859,
+    "f1__offensive": 0.4050056882821388,
+    "f1__hatespeech": 0.6139389193422083
+  },
+  "n_params": 5082,
+  "fit_seconds": 80.47,
+  "val_pre_prune": {
+    "accuracy": 0.5697190426638917,
+    "macro_f1": 0.5455684154637711,
+    "auroc_macro": 0.7539278932703152,
+    "f1__normal": 0.6342890579286132,
+    "f1__offensive": 0.3920265780730897,
+    "f1__hatespeech": 0.6103896103896104
+  },
+  "test_pre_prune": {
+    "accuracy": 0.5769230769230769,
+    "macro_f1": 0.5504288408807604,
+    "auroc_macro": 0.7582798636135738,
+    "f1__normal": 0.6473715298287065,
+    "f1__offensive": 0.39908256880733944,
+    "f1__hatespeech": 0.6048324240062354
+  },
+  "kan": {
+    "stages": [
+      {
+        "stage": "train_G5",
+        "steps": 250,
+        "best_val_loss": 0.89584
+      },
+      {
+        "stage": "finetune",
+        "steps": 200,
+        "best_val_loss": 0.89835
+      }
+    ],
+    "active_edges_before_prune": 528,
+    "active_edges_pruned_candidate": 103,
+    "width_pruned_candidate": [
+      30,
+      11,
+      3
+    ],
+    "pruning_accepted": true,
+    "val_loss_before_prune": 0.89584,
+    "val_loss_after_prune_finetune": 0.89835,
+    "active_edges_final": 103
+  },
+  "test_dedup": {
+    "accuracy": 0.5787278415015641,
+    "macro_f1": 0.5536231764836622,
+    "auroc_macro": 0.751969369856635,
+    "f1__normal": 0.643281807372176,
+    "f1__offensive": 0.40364880273660203,
+    "f1__hatespeech": 0.6139389193422083
+  },
+  "hatecheck": {
+    "accuracy": 0.3959227467811159,
+    "macro_f1": 0.37828016232708317,
+    "f1__non-hateful": 0.4830119375573921,
+    "f1__hateful": 0.2735483870967742
+  }
+}

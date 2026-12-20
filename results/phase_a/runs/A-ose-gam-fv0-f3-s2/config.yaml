@@ -1,0 +1,13 @@
+exp_id: A-ose-gam-fv0-f3-s2
+dataset: onestop
+model: gam
+params:
+  learning_rate: 0.05
+  min_samples_leaf: 2
+  max_bins: 256
+fold: 3
+seed: 2
+feature_spec: configs/phase_a/features/onestop_v0.yaml
+split: split_f3
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

@@ -1,0 +1,79 @@
+{
+  "val": {
+    "accuracy": 0.5624349635796045,
+    "macro_f1": 0.5351264394282974,
+    "auroc_macro": 0.7281210329497778,
+    "f1__normal": 0.6433084434233199,
+    "f1__offensive": 0.3787375415282392,
+    "f1__hatespeech": 0.5833333333333334
+  },
+  "test": {
+    "accuracy": 0.5571725571725572,
+    "macro_f1": 0.5306029467019916,
+    "auroc_macro": 0.7303915736657495,
+    "f1__normal": 0.6326767091541136,
+    "f1__offensive": 0.3741648106904232,
+    "f1__hatespeech": 0.5849673202614379
+  },
+  "n_params": 1710,
+  "fit_seconds": 72.75,
+  "val_pre_prune": {
+    "accuracy": 0.562955254942768,
+    "macro_f1": 0.5321864727989535,
+    "auroc_macro": 0.7310516539934583,
+    "f1__normal": 0.6439522998296422,
+    "f1__offensive": 0.35909090909090907,
+    "f1__hatespeech": 0.5935162094763092
+  },
+  "test_pre_prune": {
+    "accuracy": 0.567047817047817,
+    "macro_f1": 0.5392896400514856,
+    "auroc_macro": 0.7298999920971824,
+    "f1__normal": 0.6377314814814815,
+    "f1__offensive": 0.38029782359679265,
+    "f1__hatespeech": 0.5998396150761829
+  },
+  "kan": {
+    "stages": [
+      {
+        "stage": "train_G5",
+        "steps": 350,
+        "best_val_loss": 0.92254
+      },
+      {
+        "stage": "extend_G10",
+        "steps": 200,
+        "best_val_loss": 0.92452
+      },
+      {
+        "stage": "finetune",
+        "steps": 200,
+        "best_val_loss": 0.93081
+      }
+    ],
+    "active_edges_before_prune": 90,
+    "active_edges_pruned_candidate": 32,
+    "width_pruned_candidate": [
+      30,
+      3
+    ],
+    "pruning_accepted": true,
+    "val_loss_before_prune": 0.92452,
+    "val_loss_after_prune_finetune": 0.93081,
+    "active_edges_final": 32
+  },
+  "test_dedup": {
+    "accuracy": 0.5557872784150156,
+    "macro_f1": 0.5294237693134752,
+    "auroc_macro": 0.7295296160260573,
+    "f1__normal": 0.6305361305361306,
+    "f1__offensive": 0.37276785714285715,
+    "f1__hatespeech": 0.5849673202614379
+  },
+  "hatecheck": {
+    "accuracy": 0.42247854077253216,
+    "macro_f1": 0.4101483869550114,
+    "f1__non-hateful": 0.4954300445277713,
+    "f1__hateful": 0.3248667293822515
+  }
+}

@@ -1,0 +1,13 @@
+exp_id: B-ose-mlp_matched-chat-fv0-f3-s0
+dataset: onestop
+model: mlp
+params:
+  layers: 1
+  width: 49
+  lr: 0.003
+  weight_decay: 0.0001
+fold: 3
+seed: 0
+input: chat
+train_input: crossfit
+kandeep_n_params_target: 1386.0

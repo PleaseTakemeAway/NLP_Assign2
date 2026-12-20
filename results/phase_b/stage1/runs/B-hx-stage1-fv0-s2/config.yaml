@@ -1,0 +1,60 @@
+exp_id: B-hx-stage1-fv0-s2
+dataset: hatexplain
+fold: null
+seed: 2
+split: split
+feature_spec: configs/phase_a/features/hatexplain_v0.yaml
+stage1_config: configs/phase_b/stage1.yaml
+heads:
+  task:
+  - hurtlex_ethnic_slur
+  - hurtlex_derogatory
+  - hurtlex_moral_defect
+  - hurtlex_disability
+  - hurtlex_animal
+  - hurtlex_sexual
+  - hurtlex_homophobic
+  - hurtlex_crime
+  - identity_gender
+  - identity_sexuality_gender_identity
+  - identity_race_ethnicity
+  - identity_religion
+  - identity_migration
+  - identity_disability
+  lexical_surface:
+  - emoji_ratio
+  - text_length
+  - rare_word_ratio
+  - mean_word_frequency
+  - chars_per_word
+  syntactic_discourse:
+  - third_plural_ratio
+  - first_plural_ratio
+  - second_person_ratio
+  - first_singular_ratio
+  - negation_ratio
+  - user_mention_ratio
+  - mean_dep_length
+  - adj_ratio
+  - noun_ratio
+  - verb_ratio
+  - propn_ratio
+encoder:
+  name: roberta-base
+  revision: e2da8e2f811d1448a5b465c236feacd80ffbac7b
+  chunk_tokens: 510
+  pooling: token_mean
+optim:
+  lr_encoder: 2.0e-05
+  lr_heads: 0.001
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  grad_clip: 1.0
+  precision: bf16
+train:
+  batch_size: 32
+  max_epochs: 40
+  patience: 3
+output_clip:
+- -1.0
+- 1.0

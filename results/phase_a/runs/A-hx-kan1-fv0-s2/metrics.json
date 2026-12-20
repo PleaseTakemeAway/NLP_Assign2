@@ -1,0 +1,74 @@
+{
+  "val": {
+    "accuracy": 0.5494276795005203,
+    "macro_f1": 0.514649053264591,
+    "auroc_macro": 0.7285792807615264,
+    "f1__normal": 0.6381541924592009,
+    "f1__offensive": 0.3329452852153667,
+    "f1__hatespeech": 0.5728476821192053
+  },
+  "test": {
+    "accuracy": 0.5597713097713097,
+    "macro_f1": 0.5299044738034885,
+    "auroc_macro": 0.7292485833273865,
+    "f1__normal": 0.6334478808705613,
+    "f1__offensive": 0.3748517200474496,
+    "f1__hatespeech": 0.5814138204924544
+  },
+  "n_params": 1260,
+  "fit_seconds": 26.77,
+  "val_pre_prune": {
+    "accuracy": 0.554630593132154,
+    "macro_f1": 0.5249909686194867,
+    "auroc_macro": 0.7297914756519107,
+    "f1__normal": 0.634090909090909,
+    "f1__offensive": 0.35706214689265536,
+    "f1__hatespeech": 0.5838198498748958
+  },
+  "test_pre_prune": {
+    "accuracy": 0.5561330561330561,
+    "macro_f1": 0.5269040309088663,
+    "auroc_macro": 0.7290842593683303,
+    "f1__normal": 0.6305475504322766,
+    "f1__offensive": 0.36616454229432216,
+    "f1__hatespeech": 0.584
+  },
+  "kan": {
+    "stages": [
+      {
+        "stage": "train_G5",
+        "steps": 300,
+        "best_val_loss": 0.92559
+      },
+      {
+        "stage": "finetune",
+        "steps": 500,
+        "best_val_loss": 0.92622
+      }
+    ],
+    "active_edges_before_prune": 90,
+    "active_edges_pruned_candidate": 43,
+    "width_pruned_candidate": [
+      30,
+      3
+    ],
+    "pruning_accepted": true,
+    "val_loss_before_prune": 0.92559,
+    "val_loss_after_prune_finetune": 0.92622,
+    "active_edges_final": 43
+  },
+  "test_dedup": {
+    "accuracy": 0.5583941605839416,
+    "macro_f1": 0.5287050892131769,
+    "auroc_macro": 0.728545612522995,
+    "f1__normal": 0.631336405529954,
+    "f1__offensive": 0.3733650416171225,
+    "f1__hatespeech": 0.5814138204924544
+  },
+  "hatecheck": {
+    "accuracy": 0.3830472103004292,
+    "macro_f1": 0.3630845769961695,
+    "f1__non-hateful": 0.47584320875113945,
+    "f1__hateful": 0.2503259452411995
+  }
+}

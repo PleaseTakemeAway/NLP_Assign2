@@ -1,0 +1,32 @@
+# Phase B Stage 1: encoder + concept heads regress the Phase A features (docs/PHASE_B.md §4, §6).
+# Labels are never used. Early stopping uses the validation concept MSE.
+encoder:
+  name: roberta-base
+  revision: e2da8e2f811d1448a5b465c236feacd80ffbac7b   # pinned HF snapshot
+  chunk_tokens: 510          # + <s> </s> = 512; longer texts (OneStopEnglish) are split into chunks
+  pooling: token_mean        # mean over all non-pad tokens of all chunks of a text
+
+# Concept heads: one linear head per Phase A feature group (spec `group` field).
+# OneStopEnglish has no task-specific features, so it gets K=2 heads.
+concept_groups:
+  task: [task]
+  lexical_surface: [lexical, surface]
+  syntactic_discourse: [syntactic, discourse]
+
+loss: mse                    # mean squared error over concepts and samples (targets in [-1, 1])
+output_clip: [-1.0, 1.0]     # saved ĉ is clipped to the Phase A normalized range (= KAN grid range)
+
+optim:
+  lr_encoder: 2.0e-5
+  lr_heads: 1.0e-3
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  grad_clip: 1.0
+  precision: bf16
+
+seeds: [0, 1, 2]
+
+datasets:
+  onestop:     {batch_size: 4,  max_epochs: 30, patience: 4}   # batch = documents (up to 4 chunks each)
+  hatexplain:  {batch_size: 32, max_epochs: 40, patience: 3}   # was 20: best epoch hit the cap (19–20) in every run
+  unfair_tos:  {batch_size: 32, max_epochs: 20, patience: 3}   # val MSE still falling at epoch 10 (trial run)

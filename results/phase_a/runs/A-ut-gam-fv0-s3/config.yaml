@@ -1,0 +1,13 @@
+exp_id: A-ut-gam-fv0-s3
+dataset: unfair_tos
+model: gam
+params:
+  learning_rate: 0.01
+  min_samples_leaf: 2
+  max_bins: 256
+fold: null
+seed: 3
+feature_spec: configs/phase_a/features/unfair_tos_v0.yaml
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: micro_f1

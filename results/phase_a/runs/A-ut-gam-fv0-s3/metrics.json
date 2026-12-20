@@ -1,0 +1,53 @@
+{
+  "val": {
+    "micro_f1": 0.5764023210831721,
+    "macro_f1": 0.6146984401047869,
+    "auroc_macro": 0.9543855599563016,
+    "f1__limitation_of_liability": 0.46153846153846156,
+    "f1__unilateral_termination": 0.5882352941176471,
+    "f1__unilateral_change": 0.6153846153846154,
+    "f1__content_removal": 0.5625,
+    "f1__contract_by_using": 0.6875,
+    "f1__choice_of_law": 0.8,
+    "f1__jurisdiction": 0.8947368421052632,
+    "f1__arbitration": 0.3076923076923077
+  },
+  "test": {
+    "micro_f1": 0.5639686684073107,
+    "macro_f1": 0.5398869748167229,
+    "auroc_macro": 0.9710449163396928,
+    "f1__limitation_of_liability": 0.5957446808510638,
+    "f1__unilateral_termination": 0.684931506849315,
+    "f1__unilateral_change": 0.4827586206896552,
+    "f1__content_removal": 0.4864864864864865,
+    "f1__contract_by_using": 0.3448275862068966,
+    "f1__choice_of_law": 0.6,
+    "f1__jurisdiction": 0.8484848484848485,
+    "f1__arbitration": 0.27586206896551724
+  },
+  "n_params": 33744,
+  "fit_seconds": 5.17,
+  "test_dedup": {
+    "micro_f1": 0.5631578947368421,
+    "macro_f1": 0.5375470733388903,
+    "auroc_macro": 0.9707896486361078,
+    "f1__limitation_of_liability": 0.5957446808510638,
+    "f1__unilateral_termination": 0.684931506849315,
+    "f1__unilateral_change": 0.4827586206896552,
+    "f1__content_removal": 0.4864864864864865,
+    "f1__contract_by_using": 0.3448275862068966,
+    "f1__choice_of_law": 0.5714285714285714,
+    "f1__jurisdiction": 0.8484848484848485,
+    "f1__arbitration": 0.2857142857142857
+  },
+  "thresholds": {
+    "limitation_of_liability": 0.25,
+    "unilateral_termination": 0.3,
+    "unilateral_change": 0.5,
+    "content_removal": 0.15,
+    "contract_by_using": 0.6,
+    "choice_of_law": 0.15,
+    "jurisdiction": 0.3,
+    "arbitration": 0.15
+  }
+}

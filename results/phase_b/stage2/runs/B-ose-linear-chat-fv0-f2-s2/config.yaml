@@ -1,0 +1,14 @@
+exp_id: B-ose-linear-chat-fv0-f2-s2
+dataset: onestop
+model: linear
+params:
+  C: 0.1
+  class_weight: null
+fold: 2
+seed: 2
+input: chat
+train_input: crossfit
+stage1_run: B-ose-stage1-fv0-f2-s2
+split: split_f2
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

@@ -1,0 +1,13 @@
+exp_id: A-ose-mlp_matched-fv0-f3-s2
+dataset: onestop
+model: mlp
+params:
+  layers: 1
+  width: 293
+  lr: 0.003
+  weight_decay: 0.0001
+fold: 3
+seed: 2
+input: psi
+train_input: null
+kandeep_n_params_target: 8208.0

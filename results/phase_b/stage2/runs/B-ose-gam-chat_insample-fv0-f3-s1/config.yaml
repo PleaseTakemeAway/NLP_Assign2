@@ -1,0 +1,15 @@
+exp_id: B-ose-gam-chat_insample-fv0-f3-s1
+dataset: onestop
+model: gam
+params:
+  learning_rate: 0.05
+  min_samples_leaf: 2
+  max_bins: 64
+fold: 3
+seed: 1
+input: chat
+train_input: main
+stage1_run: B-ose-stage1-fv0-f3-s1
+split: split_f3
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

@@ -1,0 +1,52 @@
+[project]
+name = "nlp-final-kan"
+version = "0.1.0"
+description = "Do Kolmogorov-Arnold Networks Give Faithful Linguistic Explanations? (UNIST NLP/NLU Final Project)"
+readme = "README.md"
+# 3.12: shap/numpy/scipy 최신 버전의 최소 요구 버전이며, LFTK·pykan 동작을 검증한 버전
+requires-python = "==3.12.*"
+dependencies = [
+    # Core numerics / data
+    "numpy>=2.5",
+    "pandas>=3.1",
+    "pyarrow>=26.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+    "datasets>=5.2",
+    # Deep learning
+    "torch>=2.15",
+    "transformers>=4.50",       # Phase B encoder (roberta-base)
+    # Linguistic features (Phase A)
+    "spacy>=3.8,<3.9",
+    "en-core-web-sm",
+    "lftk==1.0.9",
+    "wordfreq>=3.1",            # rare-word ratio 후보 (LFTK는 평균 빈도만 제공, 비율은 직접 계산)
+    # Classifiers
+    "scikit-learn>=1.9",        # Linear (logistic regression), MLP baseline 보조
+    "pykan==0.2.8",             # KAN (주의사항: docs/ENVIRONMENT.md)
+    "sympy>=1.13",              # pykan 의존성 (선언되지 않음)
+    "interpret-core>=0.7.8",    # GAM 후보: EBM (interactions=0으로 순수 additive)
+    "pygam>=0.12",              # GAM 후보: spline GAM (binary 전용)
+    # Explanation (post-hoc baselines)
+    "shap>=0.54",
+    "captum>=0.9",
+    # Visualization
+    "matplotlib>=3.11",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "pytest>=8.3",
+]
+
+[tool.uv.sources]
+en-core-web-sm = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" }
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# Shared modules (common) and per-phase code.
+packages = ["src/common", "src/phase_a", "src/phase_b"]

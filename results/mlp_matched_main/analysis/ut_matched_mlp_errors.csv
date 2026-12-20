@@ -1,0 +1,4 @@
+model,case,n,p,own_kw_top1,own_kw_share,neg_share,other_kw_active
+mlp_matched,FN,71.667,0.097,0.609,0.315,0.246,0.642
+mlp_matched,FP,82.333,0.458,0.925,0.472,0.135,0.773
+mlp_matched,TP,114.333,0.67,0.965,0.451,0.116,0.866

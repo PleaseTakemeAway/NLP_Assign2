@@ -1,0 +1,53 @@
+exp_id: B-ose-stage1-fv0-f1-s1
+dataset: onestop
+fold: 1
+seed: 1
+split: split_f1
+feature_spec: configs/phase_a/features/onestop_v0.yaml
+stage1_config: configs/phase_b/stage1.yaml
+heads:
+  lexical_surface:
+  - mean_sentence_length
+  - rare_word_ratio
+  - mean_word_aoa
+  - mean_word_frequency
+  - syllables_per_word
+  - lexical_diversity
+  - text_length
+  - stopword_ratio
+  syntactic_discourse:
+  - mean_dep_length
+  - subclause_ratio
+  - passive_ratio
+  - noun_ratio
+  - verb_ratio
+  - adj_ratio
+  - adv_ratio
+  - pron_ratio
+  - adp_ratio
+  - sconj_ratio
+  - cconj_ratio
+  - propn_ratio
+  - aux_ratio
+  - num_ratio
+  - entity_ratio
+  - negation_ratio
+encoder:
+  name: roberta-base
+  revision: e2da8e2f811d1448a5b465c236feacd80ffbac7b
+  chunk_tokens: 510
+  pooling: token_mean
+optim:
+  lr_encoder: 2.0e-05
+  lr_heads: 0.001
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  grad_clip: 1.0
+  precision: bf16
+train:
+  batch_size: 4
+  max_epochs: 30
+  patience: 4
+output_clip:
+- -1.0
+- 1.0

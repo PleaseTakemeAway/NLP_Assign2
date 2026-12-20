@@ -1,0 +1,13 @@
+exp_id: B-ose-mlp_matched-hpca-fv0-f4-s2
+dataset: onestop
+model: mlp
+params:
+  layers: 1
+  width: 40
+  lr: 0.001
+  weight_decay: 0.0001
+fold: 4
+seed: 2
+input: hpca
+train_input: crossfit
+kandeep_n_params_target: 1134.0

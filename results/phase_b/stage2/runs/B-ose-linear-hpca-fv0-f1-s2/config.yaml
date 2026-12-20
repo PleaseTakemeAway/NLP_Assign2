@@ -1,0 +1,14 @@
+exp_id: B-ose-linear-hpca-fv0-f1-s2
+dataset: onestop
+model: linear
+params:
+  C: 1
+  class_weight: null
+fold: 1
+seed: 2
+input: hpca
+train_input: crossfit
+stage1_run: B-ose-stage1-fv0-f1-s2
+split: split_f1
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

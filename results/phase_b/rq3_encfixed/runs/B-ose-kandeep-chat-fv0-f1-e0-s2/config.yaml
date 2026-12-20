@@ -1,0 +1,12 @@
+exp_id: B-ose-kandeep-chat-fv0-f1-e0-s2
+dataset: onestop
+model: kandeep
+params:
+  hidden: 16
+  lamb: 0.001
+  grid: 5->10
+fold: 1
+seed: 2
+encoder_seed: 0
+input: chat
+train_input: crossfit

@@ -1,0 +1,59 @@
+exp_id: B-ut-stage1-fv0-s1
+dataset: unfair_tos
+fold: null
+seed: 1
+split: split
+feature_spec: configs/phase_a/features/unfair_tos_v0.yaml
+stage1_config: configs/phase_b/stage1.yaml
+heads:
+  task:
+  - kw_limitation_of_liability
+  - kw_unilateral_termination
+  - kw_unilateral_change
+  - kw_content_removal
+  - kw_contract_by_using
+  - kw_choice_of_law
+  - kw_jurisdiction
+  - kw_arbitration
+  - kw_discretion
+  - kw_conditional
+  lexical_surface:
+  - text_length
+  - rare_word_ratio
+  - mean_word_frequency
+  - chars_per_word
+  syntactic_discourse:
+  - provider_pronoun_ratio
+  - user_pronoun_ratio
+  - modal_may_ratio
+  - modal_obligation_ratio
+  - negation_ratio
+  - passive_ratio
+  - mean_dep_length
+  - subclause_ratio
+  - noun_ratio
+  - verb_ratio
+  - adj_ratio
+  - adv_ratio
+  - propn_ratio
+  - entity_ratio
+  - num_ratio
+encoder:
+  name: roberta-base
+  revision: e2da8e2f811d1448a5b465c236feacd80ffbac7b
+  chunk_tokens: 510
+  pooling: token_mean
+optim:
+  lr_encoder: 2.0e-05
+  lr_heads: 0.001
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  grad_clip: 1.0
+  precision: bf16
+train:
+  batch_size: 32
+  max_epochs: 20
+  patience: 3
+output_clip:
+- -1.0
+- 1.0

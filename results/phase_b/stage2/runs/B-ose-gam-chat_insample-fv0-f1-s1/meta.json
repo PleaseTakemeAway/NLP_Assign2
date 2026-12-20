@@ -1,0 +1,16 @@
+{
+  "exp_id": "B-ose-gam-chat_insample-fv0-f1-s1",
+  "git_commit": "6c40869c1b2ac4e8ac5d5f29898002770036ca93",
+  "git_dirty": false,
+  "code_sha256": "6d9e5de3a8a57a350b99ee6a68209c9051c10f0e44721ac010ca1f4e7bc63db5",
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.24.1",
+    "numpy": "2.5.5"
+  },
+  "encoder": "roberta-base@e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "device": "cpu",
+  "timestamp": "2026-12-04T09:17:51+00:00",
+  "artifact_uri": "checkpoints/phase_b/stage2/B-ose-gam-chat_insample-fv0-f1-s1"
+}

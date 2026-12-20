@@ -1,0 +1,14 @@
+{
+  "exp_id": "A-ose-mlp2-fv0-f2-s2",
+  "git_commit": "391ffef521b5ca7ed07adbaf369861b1f67cbf47",
+  "git_dirty": false,
+  "python": "3.12.13",
+  "packages": {
+    "torch": "2.15.0",
+    "scikit-learn": "1.9.1",
+    "interpret-core": "0.7.8",
+    "numpy": "2.5.5"
+  },
+  "timestamp": "2026-11-28T10:55:57+00:00",
+  "artifact_uri": "checkpoints/phase_a/A-ose-mlp2-fv0-f2-s2"
+}

@@ -1,0 +1,14 @@
+exp_id: B-hx-linear-hpca-fv0-s2
+dataset: hatexplain
+model: linear
+params:
+  C: 0.01
+  class_weight: balanced
+fold: null
+seed: 2
+input: hpca
+train_input: crossfit
+stage1_run: B-hx-stage1-fv0-s2
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

@@ -1,0 +1,12 @@
+exp_id: A-hx-linear-fv0-s3
+dataset: hatexplain
+model: linear
+params:
+  C: 0.1
+  class_weight: balanced
+fold: null
+seed: 3
+feature_spec: configs/phase_a/features/hatexplain_v0.yaml
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

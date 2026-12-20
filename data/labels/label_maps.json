@@ -1,0 +1,43 @@
+{
+  "onestop": {
+    "type": "multiclass",
+    "classes": [
+      "ele",
+      "int",
+      "adv"
+    ]
+  },
+  "hatexplain": {
+    "type": "multiclass",
+    "classes": [
+      "normal",
+      "offensive",
+      "hatespeech"
+    ]
+  },
+  "hatecheck": {
+    "type": "binary",
+    "classes": [
+      "non-hateful",
+      "hateful"
+    ],
+    "from_hatexplain_prediction": {
+      "normal": "non-hateful",
+      "offensive": "non-hateful",
+      "hatespeech": "hateful"
+    }
+  },
+  "unfair_tos": {
+    "type": "multilabel",
+    "classes": [
+      "limitation_of_liability",
+      "unilateral_termination",
+      "unilateral_change",
+      "content_removal",
+      "contract_by_using",
+      "choice_of_law",
+      "jurisdiction",
+      "arbitration"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "val": {
+    "accuracy": 0.5556711758584808,
+    "macro_f1": 0.5249764484423628,
+    "auroc_macro": 0.7286918057308364,
+    "f1__normal": 0.6364152013613159,
+    "f1__offensive": 0.35738831615120276,
+    "f1__hatespeech": 0.5811258278145696
+  },
+  "test": {
+    "accuracy": 0.5602910602910602,
+    "macro_f1": 0.5314840273272743,
+    "auroc_macro": 0.7293918699866598,
+    "f1__normal": 0.6334478808705613,
+    "f1__offensive": 0.3829787234042553,
+    "f1__hatespeech": 0.5780254777070064
+  },
+  "n_params": 1260,
+  "fit_seconds": 25.4,
+  "val_pre_prune": {
+    "accuracy": 0.5530697190426639,
+    "macro_f1": 0.5228426531165294,
+    "auroc_macro": 0.7303693613754586,
+    "f1__normal": 0.6340352874217416,
+    "f1__offensive": 0.34949267192784667,
+    "f1__hatespeech": 0.585
+  },
+  "test_pre_prune": {
+    "accuracy": 0.5561330561330561,
+    "macro_f1": 0.5274921789735915,
+    "auroc_macro": 0.7294159081833498,
+    "f1__normal": 0.6327356853672643,
+    "f1__offensive": 0.3705408515535098,
+    "f1__hatespeech": 0.5792
+  },
+  "kan": {
+    "stages": [
+      {
+        "stage": "train_G5",
+        "steps": 300,
+        "best_val_loss": 0.92495
+      },
+      {
+        "stage": "finetune",
+        "steps": 500,
+        "best_val_loss": 0.9262
+      }
+    ],
+    "active_edges_before_prune": 90,
+    "active_edges_pruned_candidate": 45,
+    "width_pruned_candidate": [
+      30,
+      3
+    ],
+    "pruning_accepted": true,
+    "val_loss_before_prune": 0.92495,
+    "val_loss_after_prune_finetune": 0.9262,
+    "active_edges_final": 45
+  },
+  "test_dedup": {
+    "accuracy": 0.5589155370177268,
+    "macro_f1": 0.5302928236382285,
+    "auroc_macro": 0.7287684182776779,
+    "f1__normal": 0.631336405529954,
+    "f1__offensive": 0.3815165876777251,
+    "f1__hatespeech": 0.5780254777070064
+  },
+  "hatecheck": {
+    "accuracy": 0.3843884120171674,
+    "macro_f1": 0.3652702740297677,
+    "f1__non-hateful": 0.4754285714285714,
+    "f1__hateful": 0.25511197663096397
+  }
+}

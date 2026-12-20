@@ -1,0 +1,61 @@
+{
+  "val": {
+    "accuracy": 0.9035087719298246,
+    "macro_f1": 0.9024168472269739,
+    "auroc_macro": 0.9796860572483842,
+    "f1__ele": 0.9620253164556962,
+    "f1__int": 0.8533333333333334,
+    "f1__adv": 0.8918918918918919
+  },
+  "test": {
+    "accuracy": 0.8596491228070176,
+    "macro_f1": 0.8628914628914629,
+    "auroc_macro": 0.9511772853185595,
+    "f1__ele": 0.9142857142857143,
+    "f1__int": 0.8095238095238095,
+    "f1__adv": 0.8648648648648649
+  },
+  "n_params": 86352,
+  "fit_seconds": 20.52,
+  "val_pre_prune": {
+    "accuracy": 0.9035087719298246,
+    "macro_f1": 0.9024168472269739,
+    "auroc_macro": 0.9796860572483842,
+    "f1__ele": 0.9620253164556962,
+    "f1__int": 0.8533333333333334,
+    "f1__adv": 0.8918918918918919
+  },
+  "test_pre_prune": {
+    "accuracy": 0.8596491228070176,
+    "macro_f1": 0.8628914628914629,
+    "auroc_macro": 0.9511772853185595,
+    "f1__ele": 0.9142857142857143,
+    "f1__int": 0.8095238095238095,
+    "f1__adv": 0.8648648648648649
+  },
+  "kan": {
+    "stages": [
+      {
+        "stage": "train_G5",
+        "steps": 200,
+        "best_val_loss": 0.24769
+      },
+      {
+        "stage": "finetune",
+        "steps": 250,
+        "best_val_loss": 1.09861
+      }
+    ],
+    "active_edges_before_prune": 6168,
+    "active_edges_pruned_candidate": 17,
+    "width_pruned_candidate": [
+      768,
+      8,
+      3
+    ],
+    "pruning_accepted": false,
+    "val_loss_before_prune": 0.24769,
+    "val_loss_after_prune_finetune": 1.09861,
+    "active_edges_final": 6168
+  }
+}

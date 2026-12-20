@@ -1,0 +1,14 @@
+exp_id: B-ut-linear-chat-fv0-s2
+dataset: unfair_tos
+model: linear
+params:
+  C: 0.1
+  class_weight: null
+fold: null
+seed: 2
+input: chat
+train_input: crossfit
+stage1_run: B-ut-stage1-fv0-s2
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: micro_f1

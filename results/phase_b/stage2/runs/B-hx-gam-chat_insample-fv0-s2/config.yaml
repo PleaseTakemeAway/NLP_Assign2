@@ -1,0 +1,15 @@
+exp_id: B-hx-gam-chat_insample-fv0-s2
+dataset: hatexplain
+model: gam
+params:
+  learning_rate: 0.05
+  min_samples_leaf: 2
+  max_bins: 256
+fold: null
+seed: 2
+input: chat
+train_input: main
+stage1_run: B-hx-stage1-fv0-s2
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

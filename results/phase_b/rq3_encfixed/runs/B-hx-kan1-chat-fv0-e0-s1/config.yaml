@@ -1,0 +1,12 @@
+exp_id: B-hx-kan1-chat-fv0-e0-s1
+dataset: hatexplain
+model: kan1
+params:
+  hidden: null
+  lamb: 0.001
+  grid: 5->10
+fold: null
+seed: 1
+encoder_seed: 0
+input: chat
+train_input: crossfit

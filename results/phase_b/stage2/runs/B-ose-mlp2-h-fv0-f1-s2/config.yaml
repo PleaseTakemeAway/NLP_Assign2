@@ -1,0 +1,16 @@
+exp_id: B-ose-mlp2-h-fv0-f1-s2
+dataset: onestop
+model: mlp
+params:
+  layers: 2
+  width: 256
+  lr: 0.003
+  weight_decay: 0.0001
+fold: 1
+seed: 2
+input: h
+train_input: crossfit
+stage1_run: B-ose-stage1-fv0-f1-s2
+split: split_f1
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

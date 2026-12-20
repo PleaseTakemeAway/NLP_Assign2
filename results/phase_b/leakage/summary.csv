@@ -1,0 +1,13 @@
+dataset,model,metric,psi,chat,psi+chat,resid,gain_psi+chat_vs_psi,gain_std,gain_frac_positive,n_pairs
+hatexplain,linear,macro_f1,0.5365,0.5432,0.5427,0.4171,0.0062,0.0013,1.0000,3
+hatexplain,linear,auroc_macro,0.7200,0.7271,0.7267,0.5929,0.0067,0.0013,1.0000,3
+hatexplain,mlp,macro_f1,0.5571,0.5583,0.5544,0.4517,-0.0027,0.0128,0.3333,3
+hatexplain,mlp,auroc_macro,0.7515,0.7558,0.7548,0.6475,0.0034,0.0033,1.0000,3
+onestop,linear,macro_f1,0.7869,0.8044,0.8093,0.4194,0.0224,0.0525,0.6000,15
+onestop,linear,auroc_macro,0.9300,0.9324,0.9463,0.6147,0.0162,0.0187,0.8000,15
+onestop,mlp,macro_f1,0.7978,0.7990,0.8307,0.4149,0.0329,0.0346,0.8000,15
+onestop,mlp,auroc_macro,0.9323,0.9312,0.9494,0.6139,0.0171,0.0113,0.9333,15
+unfair_tos,linear,micro_f1,0.5550,0.5836,0.5750,0.1332,0.0200,0.0159,1.0000,3
+unfair_tos,linear,auroc_macro,0.9680,0.9798,0.9774,0.7488,0.0094,0.0002,1.0000,3
+unfair_tos,mlp,micro_f1,0.6011,0.6120,0.5967,0.1558,-0.0044,0.0094,0.3333,3
+unfair_tos,mlp,auroc_macro,0.9774,0.9812,0.9803,0.7850,0.0029,0.0007,1.0000,3

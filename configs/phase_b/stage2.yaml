@@ -1,0 +1,16 @@
+# Phase B Stage 2: classifiers on predicted concepts ĉ (docs/PHASE_B.md §4, §6).
+# Classifiers, grids, and fixed KAN settings are reused unchanged from Phase A
+# (configs/phase_a/models/{baselines,kan}.yaml); only the input changes from ψ to ĉ.
+#
+# Inputs (frozen Stage 1 encoder + heads):
+#   train: cross-fitted ĉ (out-of-sample, src/phase_b/crossfit.py)
+#   val / test / hatecheck: ĉ from the main Stage 1 model of the same (dataset, fold, seed)
+# Labels, splits, and dup_of_train flags come from the Phase A feature tables.
+input: chat               # chat = ĉ (Stage 2); h = encoder representation, hpca = PCA of h to #concepts dims (Reference)
+train_input: crossfit     # crossfit | main  (main = in-sample train ĉ, for the ablation only)
+
+# Seed s pairs Stage 1 encoder seed s with classifier seed s (3 runs per configuration).
+seeds: [0, 1, 2]
+# Grid search: every grid point is trained on encoder seed 0 with classifier seed 0 and scored
+# on validation (macro-F1 multiclass, micro-F1 UNFAIR-ToS); the best point is used for all seeds.
+tuning_seed: 0

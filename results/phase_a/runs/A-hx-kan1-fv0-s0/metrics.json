@@ -1,0 +1,74 @@
+{
+  "val": {
+    "accuracy": 0.5561914672216441,
+    "macro_f1": 0.5271522842149179,
+    "auroc_macro": 0.7287786202860117,
+    "f1__normal": 0.6329545454545454,
+    "f1__offensive": 0.36281179138321995,
+    "f1__hatespeech": 0.5856905158069884
+  },
+  "test": {
+    "accuracy": 0.5592515592515592,
+    "macro_f1": 0.5293972996220302,
+    "auroc_macro": 0.7315101113104164,
+    "f1__normal": 0.6364678899082569,
+    "f1__offensive": 0.370197904540163,
+    "f1__hatespeech": 0.5815261044176707
+  },
+  "n_params": 1260,
+  "fit_seconds": 52.55,
+  "val_pre_prune": {
+    "accuracy": 0.5624349635796045,
+    "macro_f1": 0.5343568313740631,
+    "auroc_macro": 0.730344787954517,
+    "f1__normal": 0.6386363636363637,
+    "f1__offensive": 0.3782559456398641,
+    "f1__hatespeech": 0.5861781848459617
+  },
+  "test_pre_prune": {
+    "accuracy": 0.5535343035343036,
+    "macro_f1": 0.5253666302520316,
+    "auroc_macro": 0.7289250854792884,
+    "f1__normal": 0.6264501160092807,
+    "f1__offensive": 0.3716608594657375,
+    "f1__hatespeech": 0.5779889152810768
+  },
+  "kan": {
+    "stages": [
+      {
+        "stage": "train_G5",
+        "steps": 900,
+        "best_val_loss": 0.92354
+      },
+      {
+        "stage": "finetune",
+        "steps": 500,
+        "best_val_loss": 0.9265
+      }
+    ],
+    "active_edges_before_prune": 90,
+    "active_edges_pruned_candidate": 40,
+    "width_pruned_candidate": [
+      30,
+      3
+    ],
+    "pruning_accepted": true,
+    "val_loss_before_prune": 0.92354,
+    "val_loss_after_prune_finetune": 0.9265,
+    "active_edges_final": 40
+  },
+  "test_dedup": {
+    "accuracy": 0.5578727841501564,
+    "macro_f1": 0.5282085404627667,
+    "auroc_macro": 0.7308219817458551,
+    "f1__normal": 0.6343713956170703,
+    "f1__offensive": 0.3687281213535589,
+    "f1__hatespeech": 0.5815261044176707
+  },
+  "hatecheck": {
+    "accuracy": 0.38599785407725323,
+    "macro_f1": 0.3653137157118361,
+    "f1__non-hateful": 0.47989093387866394,
+    "f1__hateful": 0.2507364975450082
+  }
+}

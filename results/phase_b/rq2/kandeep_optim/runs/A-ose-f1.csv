@@ -1,0 +1,4 @@
+phase,dataset,fold,seed,hidden,lamb,grid,lr,batch_size,val_score,test_score,test_auroc,n_params,steps,pruning_accepted,active_edges,fit_seconds
+A,onestop,1,0,4,0.0100,5,0.0100,128,0.8007,0.7718,0.9322,1134,"{""train_G5"": 162, ""finetune"": 102}",True,32,2.6000
+A,onestop,1,1,4,0.0100,5,0.0100,128,0.7726,0.7898,0.9276,756,"{""train_G5"": 156, ""finetune"": 99}",True,28,0.9000
+A,onestop,1,2,4,0.0100,5,0.0100,128,0.7357,0.7788,0.9283,1512,"{""train_G5"": 153, ""finetune"": 99}",False,108,0.9000

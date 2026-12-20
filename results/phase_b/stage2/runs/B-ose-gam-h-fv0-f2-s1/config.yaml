@@ -1,0 +1,15 @@
+exp_id: B-ose-gam-h-fv0-f2-s1
+dataset: onestop
+model: gam
+params:
+  learning_rate: 0.01
+  min_samples_leaf: 2
+  max_bins: 256
+fold: 2
+seed: 1
+input: h
+train_input: crossfit
+stage1_run: B-ose-stage1-fv0-f2-s1
+split: split_f2
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

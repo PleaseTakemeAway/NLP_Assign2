@@ -1,0 +1,37 @@
+# Phase A KAN search spaces (decided 2026-11-28, docs/PHASE_A.md §6).
+# Same protocol as baselines.yaml: grid points with seed 0 -> best by validation -> seeds 0-4.
+# kan1 ([d, C]) and kandeep ([d, h, C]) are tuned separately because RQ2 compares them.
+models:
+  kan1:
+    hidden: [null]
+    lamb: [0.0001, 0.001, 0.01]       # overall sparsity strength (L1 : entropy = 1 : 2)
+    grid: ["5", "5->10"]              # "5->10" = train at G=5, then grid extension to G=10
+  kandeep:
+    hidden: [4, 8, 16]
+    lamb: [0.001, 0.01]
+    grid: ["5", "5->10"]
+
+# Multilabel (UNFAIR-ToS) loss: BCE summed over labels per sample (= per-sample NLL), so that
+# lamb has a comparable relative strength across datasets (src/phase_a/models/kan.py).
+#
+# Fixed settings. The first two are compatibility requirements found on 2026-11-28
+# (docs/ENVIRONMENT.md §5.1a): with zero-inflated inputs, pykan's adaptive grid update
+# collapses knots (NaN loss from step 0), and refine() on CUDA returns NaN because
+# torch's CUDA least squares assumes full rank.
+fixed:
+  update_grid: false     # uniform grid on [-1, 1] (inputs are quantile-normalized)
+  device: cpu
+  k: 3                   # cubic B-splines (proposal)
+  optimizer: adam
+  lr: 0.01
+  lamb_l1: 1.0           # pykan / Liu et al. defaults
+  lamb_entropy: 2.0
+  # Caps only: early stopping ends each stage once validation loss stops improving.
+  # 600/300/300 stopped UNFAIR-ToS before convergence (val loss still improving at the cap).
+  max_steps: {train: 1500, extension: 500, finetune: 500}
+  eval_every: 50         # validation loss check; best state is kept (early stopping)
+  patience_evals: 3      # stop after 3 checks (150 steps) without improvement
+  # node_th/edge_th: pykan defaults. Pruning is kept only if the fine-tuned pruned model's
+  # validation loss is at most 2% (relative) worse than before pruning; otherwise the
+  # unpruned model is used (sparse decisive features are pruned by magnitude otherwise).
+  prune: {node_th: 0.01, edge_th: 0.03, max_val_loss_increase: 0.02}

@@ -1,0 +1,14 @@
+exp_id: A-ut-mlp2-fv0-s2
+dataset: unfair_tos
+model: mlp
+params:
+  layers: 2
+  width: 256
+  lr: 0.001
+  weight_decay: 0.0001
+fold: null
+seed: 2
+feature_spec: configs/phase_a/features/unfair_tos_v0.yaml
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: micro_f1

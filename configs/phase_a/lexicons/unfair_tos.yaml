@@ -1,0 +1,86 @@
+# UNFAIR-ToS keyword lexicons.
+#
+# Defined a priori (2026-11-28) from the eight LexGLUE/UNFAIR-ToS category names and typical
+# Terms-of-Service wording, before inspecting texts or model results. Not tuned on data.
+#
+# Caveat for interpretation (docs/PHASE_A.md §4): category keywords are close to the label
+# definitions, so their importance for the matching label is expected by construction.
+# Linguistic-alignment results on these features must be reported with that caveat.
+#
+# Matching: lowercase lemma n-grams (see src/phase_a/features/lexicon.py).
+version: v0
+categories:            # one feature per category: kw_<category>
+  limitation_of_liability:
+    - liable
+    - liability
+    - damage
+    - responsible
+    - responsibility
+    - own risk
+    - as is
+    - warranty
+    - disclaim
+    - indemnify
+  unilateral_termination:
+    - terminate
+    - termination
+    - suspend
+    - suspension
+    - deactivate
+    - disable
+    - close your account
+  unilateral_change:
+    - modify
+    - modification
+    - amend
+    - amendment
+    - change
+    - revise
+    - update
+    - from time to time
+  content_removal:
+    - remove
+    - removal
+    - delete
+    - deletion
+    - take down
+    - content
+  contract_by_using:
+    - by use
+    - by access
+    - by register
+    - continue use
+    - agree
+    - acceptance
+    - accept
+  choice_of_law:
+    - govern by
+    - governing law
+    - law of
+    - construe
+  jurisdiction:
+    - jurisdiction
+    - court
+    - venue
+    - forum
+  arbitration:
+    - arbitration
+    - arbitrator
+    - arbitral
+    - class action
+    - dispute resolution
+general:               # one feature per group: kw_<group>
+  discretion:
+    - sole discretion
+    - absolute discretion
+    - at any time
+    - without notice
+    - without prior notice
+    - reserve the right
+    - for any reason
+    - in our discretion
+    - at our discretion
+  conditional:
+    - if
+    - unless
+    - provide that

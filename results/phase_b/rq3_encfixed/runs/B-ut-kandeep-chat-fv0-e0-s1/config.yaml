@@ -1,0 +1,12 @@
+exp_id: B-ut-kandeep-chat-fv0-e0-s1
+dataset: unfair_tos
+model: kandeep
+params:
+  hidden: 16
+  lamb: 0.001
+  grid: '5'
+fold: null
+seed: 1
+encoder_seed: 0
+input: chat
+train_input: crossfit

@@ -1,0 +1,568 @@
+sample_id,label,label_name
+Amazon__ele,0,ele
+Amazon__int,1,int
+Amazon__adv,2,adv
+Amsterdam__ele,0,ele
+Amsterdam__int,1,int
+Amsterdam__adv,2,adv
+Anita__ele,0,ele
+Anita__int,1,int
+Anita__adv,2,adv
+Arctic mapping__ele,0,ele
+Arctic mapping__int,1,int
+Arctic mapping__adv,2,adv
+Banksy__ele,0,ele
+Banksy__int,1,int
+Banksy__adv,2,adv
+Billionaires__ele,0,ele
+Billionaires__int,1,int
+Billionaires__adv,2,adv
+Blackberry__ele,0,ele
+Blackberry__int,1,int
+Blackberry__adv,2,adv
+Bolivia__ele,0,ele
+Bolivia__int,1,int
+Bolivia__adv,2,adv
+Bonus pay__ele,0,ele
+Bonus pay__int,1,int
+Bonus pay__adv,2,adv
+Brazil__ele,0,ele
+Brazil__int,1,int
+Brazil__adv,2,adv
+Cigarettes__ele,0,ele
+Cigarettes__int,1,int
+Cigarettes__adv,2,adv
+Coal to challenge oil__ele,0,ele
+Coal to challenge oil__int,1,int
+Coal to challenge oil__adv,2,adv
+Copyright__ele,0,ele
+Copyright__int,1,int
+Copyright__adv,2,adv
+Crowdfunding__ele,0,ele
+Crowdfunding__int,1,int
+Crowdfunding__adv,2,adv
+Denmark__ele,0,ele
+Denmark__int,1,int
+Denmark__adv,2,adv
+Everest__ele,0,ele
+Everest__int,1,int
+Everest__adv,2,adv
+Exercise__ele,0,ele
+Exercise__int,1,int
+Exercise__adv,2,adv
+Facebook deserted by millions of users__ele,0,ele
+Facebook deserted by millions of users__int,1,int
+Facebook deserted by millions of users__adv,2,adv
+False memory__ele,0,ele
+False memory__int,1,int
+False memory__adv,2,adv
+Ferguson__ele,0,ele
+Ferguson__int,1,int
+Ferguson__adv,2,adv
+Fitness__ele,0,ele
+Fitness__int,1,int
+Fitness__adv,2,adv
+Food shortages__ele,0,ele
+Food shortages__int,1,int
+Food shortages__adv,2,adv
+Gangs__ele,0,ele
+Gangs__int,1,int
+Gangs__adv,2,adv
+Gorillas and oil__ele,0,ele
+Gorillas and oil__int,1,int
+Gorillas and oil__adv,2,adv
+Greeks and drugs__ele,0,ele
+Greeks and drugs__int,1,int
+Greeks and drugs__adv,2,adv
+Hillsborough__ele,0,ele
+Hillsborough__int,1,int
+Hillsborough__adv,2,adv
+Insects__ele,0,ele
+Insects__int,1,int
+Insects__adv,2,adv
+Japan__ele,0,ele
+Japan__int,1,int
+Japan__adv,2,adv
+Japan menu__ele,0,ele
+Japan menu__int,1,int
+Japan menu__adv,2,adv
+Kashmir__ele,0,ele
+Kashmir__int,1,int
+Kashmir__adv,2,adv
+Kate and William__ele,0,ele
+Kate and William__int,1,int
+Kate and William__adv,2,adv
+Kenya__ele,0,ele
+Kenya__int,1,int
+Kenya__adv,2,adv
+Liberia__ele,0,ele
+Liberia__int,1,int
+Liberia__adv,2,adv
+Lie detector__ele,0,ele
+Lie detector__int,1,int
+Lie detector__adv,2,adv
+Life expectancy__ele,0,ele
+Life expectancy__int,1,int
+Life expectancy__adv,2,adv
+Life on Mars__ele,0,ele
+Life on Mars__int,1,int
+Life on Mars__adv,2,adv
+Loterry__ele,0,ele
+Loterry__int,1,int
+Loterry__adv,2,adv
+Malala__ele,0,ele
+Malala__int,1,int
+Malala__adv,2,adv
+Meteorite__ele,0,ele
+Meteorite__int,1,int
+Meteorite__adv,2,adv
+Midlife crisis__ele,0,ele
+Midlife crisis__int,1,int
+Midlife crisis__adv,2,adv
+Murderers beware__ele,0,ele
+Murderers beware__int,1,int
+Murderers beware__adv,2,adv
+NSA 2__ele,0,ele
+NSA 2__int,1,int
+NSA 2__adv,2,adv
+NSA scandal__ele,0,ele
+NSA scandal__int,1,int
+NSA scandal__adv,2,adv
+Nelson Mandela__ele,0,ele
+Nelson Mandela__int,1,int
+Nelson Mandela__adv,2,adv
+Nepal__ele,0,ele
+Nepal__int,1,int
+Nepal__adv,2,adv
+Norwegian sun__ele,0,ele
+Norwegian sun__int,1,int
+Norwegian sun__adv,2,adv
+Obama__ele,0,ele
+Obama__int,1,int
+Obama__adv,2,adv
+Old age__ele,0,ele
+Old age__int,1,int
+Old age__adv,2,adv
+Organs__ele,0,ele
+Organs__int,1,int
+Organs__adv,2,adv
+Pope__ele,0,ele
+Pope__int,1,int
+Pope__adv,2,adv
+Prince Harry__ele,0,ele
+Prince Harry__int,1,int
+Prince Harry__adv,2,adv
+Rats__ele,0,ele
+Rats__int,1,int
+Rats__adv,2,adv
+Richard III__ele,0,ele
+Richard III__int,1,int
+Richard III__adv,2,adv
+Royal Baby__ele,0,ele
+Royal Baby__int,1,int
+Royal Baby__adv,2,adv
+Skydiver__ele,0,ele
+Skydiver__int,1,int
+Skydiver__adv,2,adv
+Spain__ele,0,ele
+Spain__int,1,int
+Spain__adv,2,adv
+Starbucks__ele,0,ele
+Starbucks__int,1,int
+Starbucks__adv,2,adv
+Superbugs__ele,0,ele
+Superbugs__int,1,int
+Superbugs__adv,2,adv
+Swedish prisons__ele,0,ele
+Swedish prisons__int,1,int
+Swedish prisons__adv,2,adv
+Syria__ele,0,ele
+Syria__int,1,int
+Syria__adv,2,adv
+Teff__ele,0,ele
+Teff__int,1,int
+Teff__adv,2,adv
+Thatcher__ele,0,ele
+Thatcher__int,1,int
+Thatcher__adv,2,adv
+US shutdown__ele,0,ele
+US shutdown__int,1,int
+US shutdown__adv,2,adv
+Violence__ele,0,ele
+Violence__int,1,int
+Violence__adv,2,adv
+WNL 101 year old bottle message__ele,0,ele
+WNL 101 year old bottle message__int,1,int
+WNL 101 year old bottle message__adv,2,adv
+WNL A good night sleep__ele,0,ele
+WNL A good night sleep__int,1,int
+WNL A good night sleep__adv,2,adv
+WNL Apple__ele,0,ele
+WNL Apple__int,1,int
+WNL Apple__adv,2,adv
+WNL Arctic Ramadan__ele,0,ele
+WNL Arctic Ramadan__int,1,int
+WNL Arctic Ramadan__adv,2,adv
+WNL Are MOOCs the future__ele,0,ele
+WNL Are MOOCs the future__int,1,int
+WNL Are MOOCs the future__adv,2,adv
+WNL Bangladesh factory owners__ele,0,ele
+WNL Bangladesh factory owners__int,1,int
+WNL Bangladesh factory owners__adv,2,adv
+WNL Bangladeshi organization__ele,0,ele
+WNL Bangladeshi organization__int,1,int
+WNL Bangladeshi organization__adv,2,adv
+WNL Barack Obama__ele,0,ele
+WNL Barack Obama__int,1,int
+WNL Barack Obama__adv,2,adv
+WNL Basic phone logs__ele,0,ele
+WNL Basic phone logs__int,1,int
+WNL Basic phone logs__adv,2,adv
+WNL Billionaires__ele,0,ele
+WNL Billionaires__int,1,int
+WNL Billionaires__adv,2,adv
+WNL Black Friday__ele,0,ele
+WNL Black Friday__int,1,int
+WNL Black Friday__adv,2,adv
+WNL Bogus Allergy__ele,0,ele
+WNL Bogus Allergy__int,1,int
+WNL Bogus Allergy__adv,2,adv
+WNL Bright Future__ele,0,ele
+WNL Bright Future__int,1,int
+WNL Bright Future__adv,2,adv
+WNL Brown bears__ele,0,ele
+WNL Brown bears__int,1,int
+WNL Brown bears__adv,2,adv
+WNL Calais Migrants__ele,0,ele
+WNL Calais Migrants__int,1,int
+WNL Calais Migrants__adv,2,adv
+WNL Can the US__ele,0,ele
+WNL Can the US__int,1,int
+WNL Can the US__adv,2,adv
+WNL Canadian Pair__ele,0,ele
+WNL Canadian Pair__int,1,int
+WNL Canadian Pair__adv,2,adv
+WNL Castaway__ele,0,ele
+WNL Castaway__int,1,int
+WNL Castaway__adv,2,adv
+WNL Changing India__ele,0,ele
+WNL Changing India__int,1,int
+WNL Changing India__adv,2,adv
+WNL Coloring Books__ele,0,ele
+WNL Coloring Books__int,1,int
+WNL Coloring Books__adv,2,adv
+WNL Criminal Links__ele,0,ele
+WNL Criminal Links__int,1,int
+WNL Criminal Links__adv,2,adv
+WNL Cuba__ele,0,ele
+WNL Cuba__int,1,int
+WNL Cuba__adv,2,adv
+WNL David Bowie__ele,0,ele
+WNL David Bowie__int,1,int
+WNL David Bowie__adv,2,adv
+WNL David Mitchell__ele,0,ele
+WNL David Mitchell__int,1,int
+WNL David Mitchell__adv,2,adv
+WNL Drowning in rubbish__ele,0,ele
+WNL Drowning in rubbish__int,1,int
+WNL Drowning in rubbish__adv,2,adv
+WNL EU Pollution__ele,0,ele
+WNL EU Pollution__int,1,int
+WNL EU Pollution__adv,2,adv
+WNL Experience__ele,0,ele
+WNL Experience__int,1,int
+WNL Experience__adv,2,adv
+WNL Extinction__ele,0,ele
+WNL Extinction__int,1,int
+WNL Extinction__adv,2,adv
+WNL Extreme heat__ele,0,ele
+WNL Extreme heat__int,1,int
+WNL Extreme heat__adv,2,adv
+WNL FIFA__ele,0,ele
+WNL FIFA__int,1,int
+WNL FIFA__adv,2,adv
+WNL Fifth of young adults__ele,0,ele
+WNL Fifth of young adults__int,1,int
+WNL Fifth of young adults__adv,2,adv
+WNL First female coach__ele,0,ele
+WNL First female coach__int,1,int
+WNL First female coach__adv,2,adv
+WNL First high resolution images__ele,0,ele
+WNL First high resolution images__int,1,int
+WNL First high resolution images__adv,2,adv
+WNL Five jobs__ele,0,ele
+WNL Five jobs__int,1,int
+WNL Five jobs__adv,2,adv
+WNL Four new elements__ele,0,ele
+WNL Four new elements__int,1,int
+WNL Four new elements__adv,2,adv
+WNL Glastonbury__ele,0,ele
+WNL Glastonbury__int,1,int
+WNL Glastonbury__adv,2,adv
+WNL Goodbye fish and chips__ele,0,ele
+WNL Goodbye fish and chips__int,1,int
+WNL Goodbye fish and chips__adv,2,adv
+WNL Google boss__ele,0,ele
+WNL Google boss__int,1,int
+WNL Google boss__adv,2,adv
+WNL Google car__ele,0,ele
+WNL Google car__int,1,int
+WNL Google car__adv,2,adv
+WNL How downtown Abbey__ele,0,ele
+WNL How downtown Abbey__int,1,int
+WNL How downtown Abbey__adv,2,adv
+WNL I confused my numbers__ele,0,ele
+WNL I confused my numbers__int,1,int
+WNL I confused my numbers__adv,2,adv
+WNL Icebucket challenge__ele,0,ele
+WNL Icebucket challenge__int,1,int
+WNL Icebucket challenge__adv,2,adv
+WNL Icelandic names__ele,0,ele
+WNL Icelandic names__int,1,int
+WNL Icelandic names__adv,2,adv
+WNL In flight__ele,0,ele
+WNL In flight__int,1,int
+WNL In flight__adv,2,adv
+WNL India's rich__ele,0,ele
+WNL India's rich__int,1,int
+WNL India's rich__adv,2,adv
+WNL Inky the octopus__ele,0,ele
+WNL Inky the octopus__int,1,int
+WNL Inky the octopus__adv,2,adv
+WNL Inventions__ele,0,ele
+WNL Inventions__int,1,int
+WNL Inventions__adv,2,adv
+WNL JMW Turner__ele,0,ele
+WNL JMW Turner__int,1,int
+WNL JMW Turner__adv,2,adv
+WNL Japan__ele,0,ele
+WNL Japan__int,1,int
+WNL Japan__adv,2,adv
+WNL John Lewis__ele,0,ele
+WNL John Lewis__int,1,int
+WNL John Lewis__adv,2,adv
+WNL Kate Bush__ele,0,ele
+WNL Kate Bush__int,1,int
+WNL Kate Bush__adv,2,adv
+WNL Kiruna__ele,0,ele
+WNL Kiruna__int,1,int
+WNL Kiruna__adv,2,adv
+WNL Lego movie__ele,0,ele
+WNL Lego movie__int,1,int
+WNL Lego movie__adv,2,adv
+WNL Loneliness__ele,0,ele
+WNL Loneliness__int,1,int
+WNL Loneliness__adv,2,adv
+WNL Love hormonw__ele,0,ele
+WNL Love hormonw__int,1,int
+WNL Love hormonw__adv,2,adv
+WNL Making a killing__ele,0,ele
+WNL Making a killing__int,1,int
+WNL Making a killing__adv,2,adv
+WNL Man falls__ele,0,ele
+WNL Man falls__int,1,int
+WNL Man falls__adv,2,adv
+WNL Mars__ele,0,ele
+WNL Mars__int,1,int
+WNL Mars__adv,2,adv
+WNL Men in black__ele,0,ele
+WNL Men in black__int,1,int
+WNL Men in black__adv,2,adv
+WNL Mirrors__ele,0,ele
+WNL Mirrors__int,1,int
+WNL Mirrors__adv,2,adv
+WNL Morocco__ele,0,ele
+WNL Morocco__int,1,int
+WNL Morocco__adv,2,adv
+WNL Music__ele,0,ele
+WNL Music__int,1,int
+WNL Music__adv,2,adv
+WNL Mystery Shopper__ele,0,ele
+WNL Mystery Shopper__int,1,int
+WNL Mystery Shopper__adv,2,adv
+WNL NASA Astronaut__ele,0,ele
+WNL NASA Astronaut__int,1,int
+WNL NASA Astronaut__adv,2,adv
+WNL Neuroscientists__ele,0,ele
+WNL Neuroscientists__int,1,int
+WNL Neuroscientists__adv,2,adv
+WNL New Orleans__ele,0,ele
+WNL New Orleans__int,1,int
+WNL New Orleans__adv,2,adv
+WNL Nigerian low tech__ele,0,ele
+WNL Nigerian low tech__int,1,int
+WNL Nigerian low tech__adv,2,adv
+WNL Noise pollution __ele,0,ele
+WNL Noise pollution __int,1,int
+WNL Noise pollution __adv,2,adv
+WNL Novel way__ele,0,ele
+WNL Novel way__int,1,int
+WNL Novel way__adv,2,adv
+WNL On the trail__ele,0,ele
+WNL On the trail__int,1,int
+WNL On the trail__adv,2,adv
+WNL Organic Food__ele,0,ele
+WNL Organic Food__int,1,int
+WNL Organic Food__adv,2,adv
+WNL Pacific Islanders__ele,0,ele
+WNL Pacific Islanders__int,1,int
+WNL Pacific Islanders__adv,2,adv
+WNL Pizza chain__ele,0,ele
+WNL Pizza chain__int,1,int
+WNL Pizza chain__adv,2,adv
+WNL Planet__ele,0,ele
+WNL Planet__int,1,int
+WNL Planet__adv,2,adv
+WNL Poverty__ele,0,ele
+WNL Poverty__int,1,int
+WNL Poverty__adv,2,adv
+WNL Revolution__ele,0,ele
+WNL Revolution__int,1,int
+WNL Revolution__adv,2,adv
+WNL Rwanda__ele,0,ele
+WNL Rwanda__int,1,int
+WNL Rwanda__adv,2,adv
+WNL Satnav__ele,0,ele
+WNL Satnav__int,1,int
+WNL Satnav__adv,2,adv
+WNL Scarlett__ele,0,ele
+WNL Scarlett__int,1,int
+WNL Scarlett__adv,2,adv
+WNL School__ele,0,ele
+WNL School__int,1,int
+WNL School__adv,2,adv
+WNL School Sports__ele,0,ele
+WNL School Sports__int,1,int
+WNL School Sports__adv,2,adv
+WNL Scientist__ele,0,ele
+WNL Scientist__int,1,int
+WNL Scientist__adv,2,adv
+WNL Scottish referendum__ele,0,ele
+WNL Scottish referendum__int,1,int
+WNL Scottish referendum__adv,2,adv
+WNL SeaWorld__ele,0,ele
+WNL SeaWorld__int,1,int
+WNL SeaWorld__adv,2,adv
+WNL Shakespeare__ele,0,ele
+WNL Shakespeare__int,1,int
+WNL Shakespeare__adv,2,adv
+WNL Ships noise__ele,0,ele
+WNL Ships noise__int,1,int
+WNL Ships noise__adv,2,adv
+WNL Shocking__ele,0,ele
+WNL Shocking__int,1,int
+WNL Shocking__adv,2,adv
+WNL Shops__ele,0,ele
+WNL Shops__int,1,int
+WNL Shops__adv,2,adv
+WNL Six year olds__ele,0,ele
+WNL Six year olds__int,1,int
+WNL Six year olds__adv,2,adv
+WNL Spain Robin Hood__ele,0,ele
+WNL Spain Robin Hood__int,1,int
+WNL Spain Robin Hood__adv,2,adv
+WNL Spain Wetlands__ele,0,ele
+WNL Spain Wetlands__int,1,int
+WNL Spain Wetlands__adv,2,adv
+WNL Star Wars__ele,0,ele
+WNL Star Wars__int,1,int
+WNL Star Wars__adv,2,adv
+WNL Still no flying cars__ele,0,ele
+WNL Still no flying cars__int,1,int
+WNL Still no flying cars__adv,2,adv
+WNL Swarthy caveman__ele,0,ele
+WNL Swarthy caveman__int,1,int
+WNL Swarthy caveman__adv,2,adv
+WNL Switched Babies__ele,0,ele
+WNL Switched Babies__int,1,int
+WNL Switched Babies__adv,2,adv
+WNL Ten ideas__ele,0,ele
+WNL Ten ideas__int,1,int
+WNL Ten ideas__adv,2,adv
+WNL The Greek island__ele,0,ele
+WNL The Greek island__int,1,int
+WNL The Greek island__adv,2,adv
+WNL The age of music__ele,0,ele
+WNL The age of music__int,1,int
+WNL The age of music__adv,2,adv
+WNL The last__ele,0,ele
+WNL The last__int,1,int
+WNL The last__adv,2,adv
+WNL The lightweight__ele,0,ele
+WNL The lightweight__int,1,int
+WNL The lightweight__adv,2,adv
+WNL The millenials__ele,0,ele
+WNL The millenials__int,1,int
+WNL The millenials__adv,2,adv
+WNL Tributes__ele,0,ele
+WNL Tributes__int,1,int
+WNL Tributes__adv,2,adv
+WNL Use of e-cig__ele,0,ele
+WNL Use of e-cig__int,1,int
+WNL Use of e-cig__adv,2,adv
+WNL Vienna__ele,0,ele
+WNL Vienna__int,1,int
+WNL Vienna__adv,2,adv
+WNL Waiters__ele,0,ele
+WNL Waiters__int,1,int
+WNL Waiters__adv,2,adv
+WNL Ways Facebook changed__ele,0,ele
+WNL Ways Facebook changed__int,1,int
+WNL Ways Facebook changed__adv,2,adv
+WNL We must__ele,0,ele
+WNL We must__int,1,int
+WNL We must__adv,2,adv
+WNL Wealth therapy__ele,0,ele
+WNL Wealth therapy__int,1,int
+WNL Wealth therapy__adv,2,adv
+WNL What does Apple__ele,0,ele
+WNL What does Apple__int,1,int
+WNL What does Apple__adv,2,adv
+WNL What is world's__ele,0,ele
+WNL What is world's__int,1,int
+WNL What is world's__adv,2,adv
+WNL What's the secret__ele,0,ele
+WNL What's the secret__int,1,int
+WNL What's the secret__adv,2,adv
+WNL Who can stop Trump__ele,0,ele
+WNL Who can stop Trump__int,1,int
+WNL Who can stop Trump__adv,2,adv
+WNL Who invented__ele,0,ele
+WNL Who invented__int,1,int
+WNL Who invented__adv,2,adv
+WNL Why are people so wrong__ele,0,ele
+WNL Why are people so wrong__int,1,int
+WNL Why are people so wrong__adv,2,adv
+WNL Why we should __ele,0,ele
+WNL Why we should __int,1,int
+WNL Why we should __adv,2,adv
+WNL Why you should start work at 10__ele,0,ele
+WNL Why you should start work at 10__int,1,int
+WNL Why you should start work at 10__adv,2,adv
+WNL Will drones__ele,0,ele
+WNL Will drones__int,1,int
+WNL Will drones__adv,2,adv
+WNL Winter__ele,0,ele
+WNL Winter__int,1,int
+WNL Winter__adv,2,adv
+WNL World Cup__ele,0,ele
+WNL World Cup__int,1,int
+WNL World Cup__adv,2,adv
+WNL Young Americans__ele,0,ele
+WNL Young Americans__int,1,int
+WNL Young Americans__adv,2,adv
+WNL are you a bad boyfriend__ele,0,ele
+WNL are you a bad boyfriend__int,1,int
+WNL are you a bad boyfriend__adv,2,adv
+WNL shark__ele,0,ele
+WNL shark__int,1,int
+WNL shark__adv,2,adv
+WNL six well paid jobs__ele,0,ele
+WNL six well paid jobs__int,1,int
+WNL six well paid jobs__adv,2,adv
+Zero Hours__ele,0,ele
+Zero Hours__int,1,int
+Zero Hours__adv,2,adv
+climate change __ele,0,ele
+climate change __int,1,int
+climate change __adv,2,adv

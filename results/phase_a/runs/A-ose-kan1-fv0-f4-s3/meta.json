@@ -1,0 +1,14 @@
+{
+  "exp_id": "A-ose-kan1-fv0-f4-s3",
+  "git_commit": "4d32c2d6fa5ff1843cb3a8dd3869a9b2fc717d06",
+  "git_dirty": false,
+  "python": "3.12.13",
+  "packages": {
+    "torch": "2.15.0",
+    "scikit-learn": "1.9.1",
+    "interpret-core": "0.7.8",
+    "numpy": "2.5.5"
+  },
+  "timestamp": "2026-11-28T11:41:51+00:00",
+  "artifact_uri": "checkpoints/phase_a/A-ose-kan1-fv0-f4-s3"
+}

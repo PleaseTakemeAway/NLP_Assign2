@@ -1,0 +1,79 @@
+{
+  "val": {
+    "accuracy": 0.5515088449531738,
+    "macro_f1": 0.5255047513753982,
+    "auroc_macro": 0.7300793423317522,
+    "f1__normal": 0.6296296296296297,
+    "f1__offensive": 0.37142857142857144,
+    "f1__hatespeech": 0.5754560530679934
+  },
+  "test": {
+    "accuracy": 0.5618503118503119,
+    "macro_f1": 0.5389446268913326,
+    "auroc_macro": 0.7350264421510125,
+    "f1__normal": 0.6353361094586556,
+    "f1__offensive": 0.39956331877729256,
+    "f1__hatespeech": 0.5819344524380495
+  },
+  "n_params": 1710,
+  "fit_seconds": 55.6,
+  "val_pre_prune": {
+    "accuracy": 0.5598335067637877,
+    "macro_f1": 0.5308876947279235,
+    "auroc_macro": 0.7328312892929384,
+    "f1__normal": 0.6382978723404256,
+    "f1__offensive": 0.3677639046538025,
+    "f1__hatespeech": 0.5866013071895425
+  },
+  "test_pre_prune": {
+    "accuracy": 0.568087318087318,
+    "macro_f1": 0.5442925473401975,
+    "auroc_macro": 0.7337269352445492,
+    "f1__normal": 0.6419161676646706,
+    "f1__offensive": 0.3964950711938664,
+    "f1__hatespeech": 0.5944664031620553
+  },
+  "kan": {
+    "stages": [
+      {
+        "stage": "train_G5",
+        "steps": 250,
+        "best_val_loss": 0.91554
+      },
+      {
+        "stage": "extend_G10",
+        "steps": 200,
+        "best_val_loss": 0.92121
+      },
+      {
+        "stage": "finetune",
+        "steps": 200,
+        "best_val_loss": 0.92821
+      }
+    ],
+    "active_edges_before_prune": 90,
+    "active_edges_pruned_candidate": 33,
+    "width_pruned_candidate": [
+      30,
+      3
+    ],
+    "pruning_accepted": true,
+    "val_loss_before_prune": 0.92121,
+    "val_loss_after_prune_finetune": 0.92821,
+    "active_edges_final": 33
+  },
+  "test_dedup": {
+    "accuracy": 0.5604796663190824,
+    "macro_f1": 0.5377792351705954,
+    "auroc_macro": 0.7341168797070133,
+    "f1__normal": 0.6331538001196888,
+    "f1__offensive": 0.3982494529540481,
+    "f1__hatespeech": 0.5819344524380495
+  },
+  "hatecheck": {
+    "accuracy": 0.40987124463519314,
+    "macro_f1": 0.3936366746898022,
+    "f1__non-hateful": 0.49285384970032275,
+    "f1__hateful": 0.2944194996792816
+  }
+}

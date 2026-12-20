@@ -1,0 +1,14 @@
+exp_id: B-ose-linear-chat_insample-fv0-f4-s0
+dataset: onestop
+model: linear
+params:
+  C: 1
+  class_weight: null
+fold: 4
+seed: 0
+input: chat
+train_input: main
+stage1_run: B-ose-stage1-fv0-f4-s0
+split: split_f4
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

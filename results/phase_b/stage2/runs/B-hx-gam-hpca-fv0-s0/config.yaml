@@ -1,0 +1,15 @@
+exp_id: B-hx-gam-hpca-fv0-s0
+dataset: hatexplain
+model: gam
+params:
+  learning_rate: 0.01
+  min_samples_leaf: 2
+  max_bins: 64
+fold: null
+seed: 0
+input: hpca
+train_input: crossfit
+stage1_run: B-hx-stage1-fv0-s0
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

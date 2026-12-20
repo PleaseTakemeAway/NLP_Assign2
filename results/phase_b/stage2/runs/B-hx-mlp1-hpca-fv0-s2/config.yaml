@@ -1,0 +1,16 @@
+exp_id: B-hx-mlp1-hpca-fv0-s2
+dataset: hatexplain
+model: mlp
+params:
+  layers: 1
+  width: 256
+  lr: 0.001
+  weight_decay: 0.0001
+fold: null
+seed: 2
+input: hpca
+train_input: crossfit
+stage1_run: B-hx-stage1-fv0-s2
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1

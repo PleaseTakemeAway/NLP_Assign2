@@ -1,0 +1,42 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Secrets and credentials (never commit)
+.env
+.env.*
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# Data: raw/processed datasets are reproduced from data/README.md
+data/raw/
+data/processed/
+
+# Model checkpoints and large artifacts (store externally or via Git LFS)
+checkpoints/
+# pykan default ckpt_path (see docs/ENVIRONMENT.md)
+model/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Experiment tracker caches
+wandb/
+mlruns/
+lightning_logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Run logs
+logs/

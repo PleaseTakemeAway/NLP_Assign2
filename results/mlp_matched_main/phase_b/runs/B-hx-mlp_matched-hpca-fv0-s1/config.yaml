@@ -1,0 +1,13 @@
+exp_id: B-hx-mlp_matched-hpca-fv0-s1
+dataset: hatexplain
+model: mlp
+params:
+  layers: 1
+  width: 104
+  lr: 0.001
+  weight_decay: 0.0001
+fold: null
+seed: 1
+input: hpca
+train_input: crossfit
+kandeep_n_params_target: 3542.0

@@ -1,0 +1,14 @@
+exp_id: A-hx-mlp1-fv0-s2
+dataset: hatexplain
+model: mlp
+params:
+  layers: 1
+  width: 256
+  lr: 0.001
+  weight_decay: 0.0001
+fold: null
+seed: 2
+feature_spec: configs/phase_a/features/hatexplain_v0.yaml
+split: split
+model_config: configs/phase_a/models/baselines.yaml
+selection_metric: macro_f1
